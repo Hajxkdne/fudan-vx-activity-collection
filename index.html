@@ -35,13 +35,16 @@
 <body>
 <header>
   <h1>复旦公众号活动收集</h1>
-  <div class="meta"><span id="updated">加载中…</span><br>公开只读页面</div>
+  <div class="meta"><span id="updated">加载中…</span></div>
 </header>
 <main>
   <section class="card">
     <div class="row" style="justify-content:space-between">
       <span id="activity-count" class="muted"></span>
-      <button id="btn-refresh">刷新</button>
+      <div class="row">
+        <button id="btn-accounts">查看公众号</button>
+        <button id="btn-refresh">刷新</button>
+      </div>
     </div>
     <p class="muted" style="margin:10px 0 0">点击标签切换：不限 → 只看 → 屏蔽。浏览筛选不会保存。</p>
     <h3>公众号类型</h3>
@@ -50,6 +53,10 @@
     <div id="filter-categories"></div>
     <h3>学科</h3>
     <div id="filter-disciplines"></div>
+  </section>
+  <section id="accounts-card" class="card" style="display:none">
+    <h2>已收录公众号 <span class="muted" id="accounts-count"></span></h2>
+    <div id="accounts-list"></div>
   </section>
   <div id="activities"><p class="muted">加载中…</p></div>
 </main>
@@ -165,11 +172,35 @@ async function loadActivities() {
     renderAllChips();
     document.getElementById('updated').textContent = '更新于 ' + activities.generated_at.replace('T', ' ').slice(0, 16);
     renderActivities();
+    if (document.getElementById('accounts-card').style.display !== 'none') renderAccounts();
   } catch (e) {
     wrap.innerHTML = `<section class="card"><p class="err">加载失败：${esc(e.message)}</p></section>`;
   }
 }
 
+function renderAccounts() {
+  if (!activities || !activities.accounts) return;
+  const counts = {};
+  for (const account of activities.accounts) counts[account.kind] = (counts[account.kind] || 0) + 1;
+  document.getElementById('accounts-count').textContent = `${activities.accounts.length} 个`;
+  document.getElementById('accounts-list').innerHTML = activities.taxonomy.kinds
+    .filter(kind => counts[kind])
+    .map(kind => `<h3>${esc(kind)} <span class="muted">${counts[kind]}</span></h3>`
+      + `<div>${activities.accounts.filter(account => account.kind === kind)
+        .map(account => `<span class="chip">${esc(account.name)}</span>`).join('')}</div>`)
+    .join('');
+}
+
+document.getElementById('btn-accounts').onclick = () => {
+  const card = document.getElementById('accounts-card');
+  const show = card.style.display === 'none';
+  card.style.display = show ? '' : 'none';
+  document.getElementById('btn-accounts').textContent = show ? '收起公众号' : '查看公众号';
+  if (show) {
+    renderAccounts();
+    card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+};
 document.getElementById('btn-refresh').onclick = loadActivities;
 loadActivities();
 </script>
