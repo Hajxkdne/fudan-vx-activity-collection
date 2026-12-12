@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复旦公众号活动收集</title>
+<style>
+  :root { --fg:#1f2328; --muted:#656d76; --line:#d0d7de; --bg:#f6f8fa; --accent:#0969da; --ok:#1a7f37; --warn:#9a6700; --bad:#cf222e; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif; color:var(--fg); background:var(--bg); }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 22px; background:#fff; border-bottom:1px solid var(--line); }
+  header h1 { font-size:17px; margin:0; }
+  header .meta { color:var(--muted); font-size:12px; text-align:right; }
+  main { max-width:860px; margin:18px auto 60px; padding:0 16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-bottom:14px; }
+  .card h2 { font-size:15px; margin:0 0 10px; }
+  .card h3 { font-size:13px; margin:14px 0 6px; color:var(--muted); font-weight:600; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  button { font:inherit; padding:6px 14px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; color:var(--fg); }
+  .muted { color:var(--muted); font-size:12px; }
+  .err { color:var(--bad); font-size:13px; min-height:18px; }
+  .chip { font-size:12px; padding:3px 10px; border-radius:999px; margin:0 6px 6px 0; background:#fff; }
+  .chip.include { background:#dafbe1; border-color:#4ac26b; color:var(--ok); }
+  .chip.exclude { background:#ffebe9; border-color:#ff8182; color:var(--bad); }
+  .badge { display:inline-block; font-size:11px; font-weight:500; padding:1px 7px; border-radius:10px; background:#ddf4ff; color:var(--accent); vertical-align:2px; margin-left:4px; }
+  .badge.kind { background:#f6f8fa; color:var(--muted); }
+  .event { border-top:1px solid #eaeef2; padding:12px 2px; }
+  .event:first-of-type { border-top:0; }
+  .event-title { font-weight:600; }
+  .event-title a { color:var(--fg); text-decoration:none; }
+  .event-title a:hover { color:var(--accent); }
+  footer { text-align:center; color:var(--muted); font-size:12px; padding:0 16px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>复旦公众号活动收集</h1>
+  <div class="meta"><span id="updated">加载中…</span><br>公开只读页面</div>
+</header>
+<main>
+  <section class="card">
+    <div class="row" style="justify-content:space-between">
+      <span id="activity-count" class="muted"></span>
+      <button id="btn-refresh">刷新</button>
+    </div>
+    <p class="muted" style="margin:10px 0 0">点击标签切换：不限 → 只看 → 屏蔽。浏览筛选不会保存。</p>
+    <h3>公众号类型</h3>
+    <div id="filter-kinds"></div>
+    <h3>活动类型</h3>
+    <div id="filter-categories"></div>
+    <h3>学科</h3>
+    <div id="filter-disciplines"></div>
+  </section>
+  <div id="activities"><p class="muted">加载中…</p></div>
+</main>
+<footer>数据由公众号文章自动抽取，可能存在误差；活动信息以原文为准。</footer>
+<script>
+const DIM_KEYS = ['kinds', 'categories', 'disciplines'];
+const LINK_TARGET = '_blank';
+let activities = null;
+let browseState = {};
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function safeUrl(u) {
+  const s = String(u || '');
+  return /^https?:\/\//i.test(s) ? s : '';
+}
+
+function emptyState() {
+  const state = {};
+  for (const dim of DIM_KEYS) {
+    state[dim] = {};
+    for (const value of activities.taxonomy[dim]) state[dim][value] = 0;
+  }
+  return state;
+}
+
+function renderChips(container, dim) {
+  const values = activities.taxonomy[dim];
+  container.innerHTML = values.map(value => {
+    const mode = browseState[dim][value] || 0;
+    const cls = mode === 1 ? 'include' : mode === 2 ? 'exclude' : '';
+    const mark = mode === 1 ? '✓ ' : mode === 2 ? '✕ ' : '';
+    return `<button class="chip ${cls}" data-value="${esc(value)}">${mark}${esc(value)}</button>`;
+  }).join('');
+  container.querySelectorAll('.chip').forEach(btn => {
+    btn.onclick = () => {
+      const value = btn.dataset.value;
+      browseState[dim][value] = (browseState[dim][value] + 1) % 3;
+      renderChips(container, dim);
+      renderActivities();
+    };
+  });
+}
+
+function renderAllChips() {
+  for (const dim of DIM_KEYS) {
+    renderChips(document.getElementById('filter-' + dim), dim);
+  }
+}
+
+function passesBrowse(tags) {
+  for (const dim of DIM_KEYS) {
+    const state = browseState[dim] || {};
+    const values = (tags && tags[dim]) || [];
+    const include = Object.keys(state).filter(key => state[key] === 1);
+    const exclude = Object.keys(state).filter(key => state[key] === 2);
+    if (include.length && !include.some(value => values.includes(value))) return false;
+    if (exclude.some(value => values.includes(value))) return false;
+  }
+  return true;
+}
+
+function eventCard(e) {
+  const url = safeUrl(e.url);
+  const title = url
+    ? `<a href="${esc(url)}" target="${LINK_TARGET}" rel="noopener">${esc(e.title)}</a>`
+    : esc(e.title);
+  const tags = [e.category, e.discipline].filter(Boolean)
+    .map(value => `<span class="badge">${esc(value)}</span>`).join('');
+  const kinds = ((e.tags && e.tags.kinds) || [])
+    .map(value => `<span class="badge kind">${esc(value)}</span>`).join('');
+  const meta = [];
+  if (e.start_text) meta.push('时间：' + esc(e.start_text));
+  if (e.location) meta.push('地点：' + esc(e.location));
+  const reg = [];
+  if (e.deadline_text) reg.push('报名截止：' + esc(e.deadline_text));
+  if (e.fee) reg.push('费用：' + esc(e.fee));
+  if (e.registration_method) reg.push('报名方式：' + esc(e.registration_method));
+  const regUrl = safeUrl(e.registration_url);
+  return `<div class="event">
+    <div class="event-title">${title} ${tags}${kinds}${e.is_new ? '<span class="badge">新</span>' : ''}</div>
+    ${meta.length ? `<div class="muted">${meta.join(' ｜ ')}</div>` : ''}
+    ${reg.length ? `<div>${reg.join(' ｜ ')}</div>` : ''}
+    ${e.summary ? `<div>${esc(e.summary)}</div>` : ''}
+    <div class="muted">来源：${esc((e.sources || []).join('、'))}${regUrl ? ` ｜ <a href="${esc(regUrl)}" target="${LINK_TARGET}" rel="noopener">报名链接</a>` : ''}</div>
+  </div>`;
+}
+
+function renderActivities() {
+  if (!activities) return;
+  document.getElementById('activity-count').textContent =
+    `可报名 ${activities.total} 个 · 今日新增 ${activities.new_count} 个`;
+  const wrap = document.getElementById('activities');
+  const html = activities.groups.map(group => {
+    const items = group.events.filter(event => passesBrowse(event.tags));
+    if (!items.length) return '';
+    return `<h3 style="font-size:14px;margin:18px 0 8px">${esc(group.title)} <span class="muted">${items.length}</span></h3>`
+      + `<section class="card">${items.map(eventCard).join('')}</section>`;
+  }).join('');
+  wrap.innerHTML = html || '<section class="card"><p class="muted">没有匹配的活动。试试放宽筛选。</p></section>';
+}
+
+async function loadActivities() {
+  const wrap = document.getElementById('activities');
+  wrap.innerHTML = '<p class="muted">加载中…</p>';
+  try {
+    const r = await fetch('activities.json?t=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    activities = await r.json();
+    browseState = emptyState();
+    renderAllChips();
+    document.getElementById('updated').textContent = '更新于 ' + activities.generated_at.replace('T', ' ').slice(0, 16);
+    renderActivities();
+  } catch (e) {
+    wrap.innerHTML = `<section class="card"><p class="err">加载失败：${esc(e.message)}</p></section>`;
+  }
+}
+
+document.getElementById('btn-refresh').onclick = loadActivities;
+loadActivities();
+</script>
+</body>
+</html>

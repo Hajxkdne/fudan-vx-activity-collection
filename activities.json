@@ -1,0 +1,491 @@
+{
+ "generated_at": "2026-12-13T00:19:52+08:00",
+ "new_count": 9,
+ "total": 13,
+ "taxonomy": {
+  "kinds": [
+   "官方",
+   "团委",
+   "学院",
+   "竞赛社团",
+   "休闲社团",
+   "其他"
+  ],
+  "categories": [
+   "讲座",
+   "比赛",
+   "展览",
+   "演出",
+   "招募",
+   "会议",
+   "课程",
+   "其他"
+  ],
+  "disciplines": [
+   "理工",
+   "文社",
+   "医科",
+   "综合",
+   "其他"
+  ]
+ },
+ "groups": [
+  {
+   "title": "⏰ 3 天内截止",
+   "events": [
+    {
+     "article_key": "id:MzcwNjE3NTI4NQ==-2247485021-1",
+     "manual_edited": false,
+     "title": "复旦大学学生科学技术协会2026—2027学年春季学期部长竞聘",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjE3NTI4NQ==&mid=2247485021&idx=1&sn=6b4706ad993ac9adf9abfa689415098d&chksm=f5ad68fd4933471a36e18bdf1f949b77a4aa054b7e823e17d8a2eeaf3c05782629383159262f",
+     "category": "招募",
+     "discipline": "综合",
+     "start_text": "",
+     "start_at": null,
+     "end_at": null,
+     "deadline_text": "【2026年12月15日 12:00】",
+     "deadline": "2026-12-15",
+     "location": "",
+     "registration_url": "",
+     "registration_method": "扫描二维码填写报名问卷，并下载填写报名表提交材料",
+     "fee": "未注明",
+     "summary": "复旦学生科协面向全校全日制学生公开竞聘七大部门部长及副部长，12月15日12:00报名截止。",
+     "sources": [
+      "复旦大学学生科协"
+     ],
+     "confidence": 0.8,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "官方"
+      ],
+      "categories": [
+       "招募"
+      ],
+      "disciplines": [
+       "综合"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "📅 未来 7 天开始",
+   "events": [
+    {
+     "article_key": "id:Mzg3Njk3MjExNA==-2247493345-1",
+     "manual_edited": false,
+     "title": "聚焦植物表观遗传：Claudia Köhler、Frédéric Berger 教授生命科学前沿学术报告",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Njk3MjExNA==&mid=2247493345&idx=1&sn=0d9dafba36c2f91810ea74540485c954&chksm=ce9e116181de60d90971522195e777bafccddda50e748a611a6d5a192a2bdc1e3b2ebccded63",
+     "category": "讲座",
+     "discipline": "理工",
+     "start_text": "12月14日（周一）上午 9:30、10:30",
+     "start_at": "2026-12-14T09:30:00+08:00",
+     "end_at": null,
+     "deadline_text": "",
+     "deadline": null,
+     "location": "复旦大学江湾校区生科楼 G209会议室",
+     "registration_url": "",
+     "registration_method": "",
+     "fee": "未注明",
+     "summary": "复旦大学生命科学学院于12月14日上午举办植物表观遗传前沿学术报告，两位外籍教授主讲。",
+     "sources": [
+      "复旦大学生命科学学院"
+     ],
+     "confidence": 0.7,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "理工"
+      ]
+     }
+    },
+    {
+     "article_key": "id:MzA4NjY4NTQxNg==-2651597757-1",
+     "manual_edited": false,
+     "title": "On Error and Knowledge in the Xunzi",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597757&idx=1&sn=f225c58d7957ce4cba8d747ea4edac6b&chksm=85836472c5ac0355c253d3b30d316ed49b9eb7c8343cff236a918166255083d247da50cde556",
+     "category": "讲座",
+     "discipline": "文社",
+     "start_text": "2026年12月14日 15:30-17:30",
+     "start_at": "2026-12-14T15:30:00+08:00",
+     "end_at": "2026-12-14T17:30:00+08:00",
+     "deadline_text": "",
+     "deadline": null,
+     "location": "光华楼西主楼2401",
+     "registration_url": "",
+     "registration_method": "",
+     "fee": "未注明",
+     "summary": "复旦大学哲学学院举办Eric L. Hutton主讲的荀子认识论英文学术讲座，12月14日下午在光华楼西主楼2401举行。",
+     "sources": [
+      "复旦大学哲学学院"
+     ],
+     "confidence": 0.8,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "文社"
+      ]
+     }
+    },
+    {
+     "article_key": "id:MjM5ODQ3MjI4MQ==-2649666516-4",
+     "manual_edited": false,
+     "title": "数学科学学院一周学术活动预览(2026.12.14-2026.12.20)",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666516&idx=4&sn=483174531273a22f5e68c07424bc1719&chksm=bf382726f5d737e63a5938db8565d970d7205b75750a2203161b68304f775c78f9bd4e366b7d",
+     "category": "讲座",
+     "discipline": "理工",
+     "start_text": "2026-12-14 星期一 15:30-16:30",
+     "start_at": "2026-12-14T15:30:00+08:00",
+     "end_at": "2026-12-23T00:00:00+08:00",
+     "deadline_text": "",
+     "deadline": null,
+     "location": "光华楼东主楼2201等（多场，含腾讯会议）",
+     "registration_url": "",
+     "registration_method": "",
+     "fee": "未注明",
+     "summary": "复旦数院发布2026年12月14日至20日一周学术报告与专题讨论会安排，含多场讲座。",
+     "sources": [
+      "复旦大数院帝国"
+     ],
+     "confidence": 0.75,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "理工"
+      ]
+     }
+    },
+    {
+     "article_key": "id:MzA4NjY4NTQxNg==-2651597742-1",
+     "manual_edited": false,
+     "title": "出生作为开端：母性伦理的哲学奠基",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597742&idx=1&sn=4e5c2cf4582c21ba665aee4894614f93&chksm=85ab75ef655a09ae7bd3673e2abc5ccf39bacec4ff224a85fdbd3c1025cf5d3170410478468e",
+     "category": "讲座",
+     "discipline": "文社",
+     "start_text": "12月14日 18:30-20:30",
+     "start_at": "2026-12-14T18:30:00+08:00",
+     "end_at": "2026-12-14T20:30:00+08:00",
+     "deadline_text": "",
+     "deadline": null,
+     "location": "线上（Zoom会议号：890 4363 1838）",
+     "registration_url": "https://us06web.zoom.us/j/89043631838",
+     "registration_method": "",
+     "fee": "未注明",
+     "summary": "复旦大学哲学学院系列讲座第三讲，王歌主讲母性伦理的哲学奠基，12月14日晚线上Zoom举行。",
+     "sources": [
+      "复旦大学哲学学院"
+     ],
+     "confidence": 0.65,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "文社"
+      ]
+     }
+    },
+    {
+     "article_key": "id:MjM5ODQ3MjI4MQ==-2649666346-5",
+     "manual_edited": false,
+     "title": "2027年复旦大学「卓越杯」创新创业大赛项目双选会",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666346&idx=5&sn=f31ba45d6bc6ea3a955fbca5b6e82b8c&chksm=bf3bd3dfb98dcaf920ca241d66b017da9e237078afd829eb0d85ac7e7a1537998c74afb9b01c",
+     "category": "其他",
+     "discipline": "综合",
+     "start_text": "12月15日（周二）13:30-15:00",
+     "start_at": "2026-12-15T13:30:00+08:00",
+     "end_at": "2026-12-15T17:00:00+08:00",
+     "deadline_text": "",
+     "deadline": null,
+     "location": "管理学院国顺院区史带楼204（科创沙龙）、史带楼一楼大厅（双选会）",
+     "registration_url": "",
+     "registration_method": "扫码填写报名问卷后进入项目群/队员群",
+     "fee": "未注明",
+     "summary": "12月15日举办卓越杯创新创业大赛项目双选会及科创沙龙，含项目招募队员与队员招募，需扫码报名。",
+     "sources": [
+      "复旦大数院帝国"
+     ],
+     "confidence": 0.9,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "其他"
+      ],
+      "disciplines": [
+       "综合"
+      ]
+     }
+    },
+    {
+     "article_key": "id:MzUxODA3Mzk1Mg==-2247510628-1",
+     "manual_edited": false,
+     "title": "复旦环境前沿讲堂：全生命周期碳管理与减污降碳协同 / 大气环境计算化学",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510628&idx=1&sn=86897cb155a17ad6e6df877cedeaa8b8&chksm=f88c675e0427da799d1ab85b6056966e1fc8ab0709be04b14c1f8fbe3c430d664ca0f00dd77e",
+     "category": "讲座",
+     "discipline": "理工",
+     "start_text": "2026年12月15日下午1:30-3:00",
+     "start_at": "2026-12-15T13:30:00+08:00",
+     "end_at": "2026-12-15T15:00:00+08:00",
+     "deadline_text": "",
+     "deadline": null,
+     "location": "江湾校区林太珏环境楼1021室",
+     "registration_url": "",
+     "registration_method": "",
+     "fee": "未注明",
+     "summary": "复旦环境前沿讲堂于2026年12月15日下午在江湾校区环境楼1021室举办，彭林、谢宏彬两位教授分别作报告。",
+     "sources": [
+      "复旦环境人"
+     ],
+     "confidence": 0.9,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "理工"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "🗓 更远或长期",
+   "events": [
+    {
+     "article_key": "id:MzI2Mjg4NTA3Mw==-2247535388-1",
+     "manual_edited": false,
+     "title": "经典照青春——2027年寒假复旦文学素养研学营",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzI2Mjg4NTA3Mw==&mid=2247535388&idx=1&sn=caeeea97a008f967fb2d928215481eb1&chksm=eb3fdcd4b0730ef785f44bee37fde36f7f4bcc6a0effe09fb83c49433266385843a3fc45bc4d",
+     "category": "课程",
+     "discipline": "文社",
+     "start_text": "2027年1月27日—1月30日（4天）",
+     "start_at": "2027-01-27T00:00:00+08:00",
+     "end_at": "2027-01-30T00:00:00+08:00",
+     "deadline_text": "即日起至2027年1月22日",
+     "deadline": "2027-01-22",
+     "location": "复旦大学邯郸校区",
+     "registration_url": "",
+     "registration_method": "扫描二维码在线提交报名表",
+     "fee": "4200元/人（优惠价3800元/人）",
+     "summary": "复旦中文系主办寒假文学素养研学营，2027年1月27-30日在邯郸校区举办，面向全国高中生，1月22日截止报名。",
+     "sources": [
+      "复旦中文"
+     ],
+     "confidence": 0.55,
+     "is_new": false,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "课程"
+      ],
+      "disciplines": [
+       "文社"
+      ]
+     }
+    },
+    {
+     "article_key": "id:WR18Gm1LU1BuEEDCL6Eod8hQ0ib2a60kP9rJ8hA8Ck0qq1pNEu91oR6heFPDBgo84e1wk37B7aP",
+     "manual_edited": false,
+     "title": "2027 XbotPark宁波科创冬令营",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjE3NTI4NQ==&mid=2247484947&idx=1&sn=be9399e78b24073ef8044c07aa14f374&chksm=f543f5715846bee62dbd787677777d89bf92757b85ed8283b68bd44593a12c0075f783efd783#rd",
+     "category": "其他",
+     "discipline": "其他",
+     "start_text": "这个冬天",
+     "start_at": null,
+     "end_at": null,
+     "deadline_text": "",
+     "deadline": null,
+     "location": "XbotPark宁波基地",
+     "registration_url": "",
+     "registration_method": "点击下方图片或文章最末阅读原文即可报名",
+     "fee": "未注明",
+     "summary": "XbotPark宁波基地招募2027年科创冬令营营员，为期两三周，进行产品创新实践。",
+     "sources": [
+      "复旦大学学生科协"
+     ],
+     "confidence": 0.85,
+     "is_new": false,
+     "tags": {
+      "kinds": [
+       "官方"
+      ],
+      "categories": [
+       "其他"
+      ],
+      "disciplines": [
+       "其他"
+      ]
+     }
+    },
+    {
+     "article_key": "id:WR18Gm1LU1BuEEDCL6Eod8hQ0ib4D2FpX2S78Ah0MU1xV8dZGou7RA21dGAC7a85mc6HfCh2E1e",
+     "manual_edited": false,
+     "title": "2027 XbotPark宁波科创冬令营",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjE3NTI4NQ==&mid=2247484947&idx=2&sn=798032d9c096e01d50c2af761fc3d9f7&chksm=f51e4f88c48ecb8a75cee612ec22c5140000cde6c89c77c3316fff23339182e23f72ecb5e108#rd",
+     "category": "其他",
+     "discipline": "其他",
+     "start_text": "拟于2027年1月上旬举办",
+     "start_at": null,
+     "end_at": null,
+     "deadline_text": "",
+     "deadline": null,
+     "location": "宁波智能技术研究院(浙江省宁波市海曙区文化路88号)",
+     "registration_url": "",
+     "registration_method": "点击图片跳转报名入口填写申请",
+     "fee": "免费",
+     "summary": "XbotPark宁波科创冬令营招募答疑，面向有创业意愿的青年，2027年1月上旬举办，不收取营费。",
+     "sources": [
+      "复旦大学学生科协"
+     ],
+     "confidence": 0.85,
+     "is_new": false,
+     "tags": {
+      "kinds": [
+       "官方"
+      ],
+      "categories": [
+       "其他"
+      ],
+      "disciplines": [
+       "其他"
+      ]
+     }
+    },
+    {
+     "article_key": "id:MjM5MDMzNDQzMg==-2654566851-2",
+     "manual_edited": false,
+     "title": "复旦大学建校121周年年度捐赠",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDMzNDQzMg==&mid=2654566851&idx=2&sn=04fb4935f81002929c89925f3fb872ad&chksm=bcc6012459283b25f66e098f1252400552c9195d576a830b7da299872c896e7dfd3c17a9dbc0",
+     "category": "其他",
+     "discipline": "综合",
+     "start_text": "",
+     "start_at": null,
+     "end_at": null,
+     "deadline_text": "进入倒计时",
+     "deadline": null,
+     "location": "线上",
+     "registration_url": "",
+     "registration_method": "扫码",
+     "fee": "捐赠金额倡导以121元的倍数进行",
+     "summary": "复旦大学校友总会发起建校121周年年度捐赠，倡导121元倍数捐赠，扫码参与，年末收官倒计时。",
+     "sources": [
+      "复旦大学校友总会"
+     ],
+     "confidence": 0.65,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "官方"
+      ],
+      "categories": [
+       "其他"
+      ],
+      "disciplines": [
+       "综合"
+      ]
+     }
+    },
+    {
+     "article_key": "id:WR1Dmm6jq7uI4xH6nDB8F21aDEr2UB0qWDgfFV9EgcBWbFnf5Bl7q8BcsC1H10B4zB5hbCrJ6X5",
+     "manual_edited": false,
+     "title": "星空讲坛 | 刷过不等于学过：短视频时代的注意力与记忆",
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1MTgyMA==&mid=2650344644&idx=1&sn=30c7d1ac58732ab13cfc65f1ee58696f&chksm=bf91fa9918013726e5321122eda50dc5a080934078510ab2dc9b5037b42371f321ecf1c27867#rd",
+     "category": "讲座",
+     "discipline": "其他",
+     "start_text": "",
+     "start_at": null,
+     "end_at": null,
+     "deadline_text": "",
+     "deadline": null,
+     "location": "",
+     "registration_url": "",
+     "registration_method": "",
+     "fee": "",
+     "summary": "复旦大学学生会星空讲坛邀请张学新教授主讲短视频时代的注意力与记忆。",
+     "sources": [
+      "复旦大学学生会"
+     ],
+     "confidence": 0.4,
+     "is_new": false,
+     "tags": {
+      "kinds": [
+       "官方"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "其他"
+      ]
+     }
+    },
+    {
+     "article_key": "id:Mzg5MjQyNjU5NQ==-2247510503-2",
+     "manual_edited": false,
+     "title": "联合国教科文组织公约与建议委员会人权运行机制及其完善",
+     "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510503&idx=2&sn=c9de978d8f2cce28782077f5197d5d9a&chksm=c1ee0338563f68c5aa38d0899a040d0f43be97883f5c3fc34a504897f676c2300dc1c95aab17",
+     "category": "讲座",
+     "discipline": "文社",
+     "start_text": "",
+     "start_at": null,
+     "end_at": null,
+     "deadline_text": "",
+     "deadline": null,
+     "location": "",
+     "registration_url": "",
+     "registration_method": "",
+     "fee": "",
+     "summary": "复旦大学法学院发布讲座预告，主题为联合国教科文组织公约与建议委员会人权运行机制及其完善。",
+     "sources": [
+      "复旦大学法学院"
+     ],
+     "confidence": 0.5,
+     "is_new": true,
+     "tags": {
+      "kinds": [
+       "学院"
+      ],
+      "categories": [
+       "讲座"
+      ],
+      "disciplines": [
+       "文社"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
