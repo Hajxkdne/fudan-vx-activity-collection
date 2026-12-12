@@ -2,7 +2,7 @@
 
 复旦大学相关微信公众号文章中的活动 / 讲座 / 比赛信息，自动抽取后以公开只读页面展示。
 
-- 页面：`https://hajxkdne.github.io/复旦公众号活动收集/`（GitHub Pages）
+- 页面：`https://hajxkdne.github.io/fudan-vx-activity-collection/`（GitHub Pages）
 - 数据：`activities.json`（由本地采集程序定期导出）
 - 活动信息由程序自动抽取，可能存在误差；报名要求请以原文链接为准
 - 本仓库只有静态页面和生成的数据，不含订阅、登录或推送功能
