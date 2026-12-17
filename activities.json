@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T18:55:16+08:00",
+  "generated_at": "2026-12-17T19:15:30+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -903,9 +903,17 @@
       }
     }
   ],
-  "new_count": 3,
-  "total": 7,
+  "new_count": 4,
+  "total": 8,
   "articles": [
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
+      "title": "讲座预告|Dina Emundts:康德“力学的崇高”理论中的道德自我意识",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597848&idx=2&sn=fb547fbceb928eb87dfd1a2d65c9deb8&chksm=85c1b5aef4c34f279b515338385753181e9c0a61c4936b775627484671d994198b2dd1b12663",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-17T19:02:18+08:00",
+      "is_activity": true
+    },
     {
       "article_key": "id:MzA5MjQ4NTYzOQ==-2649657644-1",
       "title": "问道苍穹丨水星与金星——极境双星的双重奏",
@@ -2165,7 +2173,9 @@
           "fee": "未注明",
           "organizer": "复旦大学数学科学学院",
           "audience": "学术报告听众",
-          "departments": [],
+          "departments": [
+            "数学科学学院"
+          ],
           "summary": "（公众号原文已被删除）复旦数院发布2026年12月14日至20日一周学术报告与专题讨论会安排，含多场讲座。",
           "sources": [
             "复旦大数院帝国"
@@ -2188,7 +2198,7 @@
         },
         {
           "article_key": "id:MzUxODA3Mzk1Mg==-2247510672-2",
-          "manual_edited": false,
+          "manual_edited": true,
           "title": "环境前沿讲堂|全球气候变化背景下森林碳氮循环的转变",
           "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510672&idx=2&sn=b01e50618740cd9876a7d08a855b4a0d&chksm=f83c8ed23c87ee1dce0486f5921d2cacf99d84886b3e1c939ba40e3d5bf91dabf60b793a946a",
           "category": "讲座",
@@ -2205,7 +2215,9 @@
           "fee": "未注明",
           "organizer": "复旦环境人",
           "audience": "",
-          "departments": [],
+          "departments": [
+            "环境科学与工程系"
+          ],
           "summary": "澳大利亚格里菲斯大学Zhihong Xu教授主讲森林碳氮循环转变的学术讲座，12月18日在江湾校区环境楼1015会议室举行。",
           "sources": [
             "复旦环境人"
@@ -2265,6 +2277,48 @@
               "综合"
             ]
           }
+        },
+        {
+          "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
+          "manual_edited": false,
+          "title": "Moral Self-Awareness in Kant’s Theory of the Dynamically Sublime 康德“力学的崇高”理论中的道德自我意识",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597848&idx=2&sn=fb547fbceb928eb87dfd1a2d65c9deb8&chksm=85c1b5aef4c34f279b515338385753181e9c0a61c4936b775627484671d994198b2dd1b12663",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "12月21日 18:30-20:30",
+          "start_at": "2026-12-21T18:30:00+08:00",
+          "end_at": "2026-12-21T20:30:00+08:00",
+          "end_text": "12月21日 18:30-20:30",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "线上（Zoom会议号：824 2533 0687）",
+          "registration_url": "",
+          "registration_method": "",
+          "fee": "未注明",
+          "organizer": "复旦大学哲学学院、复旦大学全球伦理研究中心",
+          "audience": "",
+          "departments": [
+            "哲学学院"
+          ],
+          "summary": "柏林自由大学Dina Emundts主讲康德“力学的崇高”理论中的道德自我意识，12月21日线上举行。",
+          "sources": [
+            "复旦大学哲学学院"
+          ],
+          "confidence": 0.95,
+          "is_new": true,
+          "review_status": "approved",
+          "review_reason": "讲座预告信息完整，时间、地点、主办方与原文一致，可公开。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
         }
       ]
     },
@@ -2290,7 +2344,9 @@
           "fee": "4200元/人（优惠价3800元/人）",
           "organizer": "复旦大学中国语言文学系",
           "audience": "全国高中在读学生",
-          "departments": [],
+          "departments": [
+            "中国语言文学系"
+          ],
           "summary": "（对象为高中生）复旦中文系主办寒假文学素养研学营，2027年1月27-30日在邯郸校区举办，面向全国高中生，1月22日截止报名。",
           "sources": [
             "复旦中文"
@@ -2410,7 +2466,9 @@
           "fee": "",
           "organizer": "复旦大学法学院",
           "audience": "",
-          "departments": [],
+          "departments": [
+            "法学院"
+          ],
           "summary": "（已结束）复旦大学法学院发布讲座预告，主题为联合国教科文组织公约与建议委员会人权运行机制及其完善。",
           "sources": [
             "复旦大学法学院"
