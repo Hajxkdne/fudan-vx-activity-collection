@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T00:01:44+08:00",
+  "generated_at": "2026-12-18T00:32:24+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
-      "kind": "学院",
+      "kind": "团委",
       "audience": {
         "departments": [
           "计算与智能创新学院"
@@ -65,7 +65,7 @@
     },
     {
       "name": "复旦大学学生会",
-      "kind": "官方",
+      "kind": "团委",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -283,7 +283,7 @@
     },
     {
       "name": "复旦大数院帝国",
-      "kind": "学院",
+      "kind": "团委",
       "audience": {
         "departments": [
           "数学科学学院"
@@ -374,7 +374,7 @@
     },
     {
       "name": "复旦高材生",
-      "kind": "学院",
+      "kind": "团委",
       "audience": {
         "departments": [
           "高分子科学系"
@@ -682,7 +682,7 @@
     },
     {
       "name": "格物明理",
-      "kind": "学院",
+      "kind": "团委",
       "audience": {
         "departments": [
           "物理学系"
@@ -954,7 +954,7 @@
     },
     {
       "name": "和风沐雨光华复旦",
-      "kind": "学院",
+      "kind": "团委",
       "audience": {
         "departments": [
           "大气与海洋科学系"
@@ -978,7 +978,7 @@
     },
     {
       "name": "生物医学工程与技术创新学院",
-      "kind": "学院",
+      "kind": "团委",
       "audience": {
         "departments": [
           "生物医学工程与技术创新学院"
@@ -1124,7 +1124,7 @@
     },
     {
       "name": "旦夕茶语",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1135,7 +1135,7 @@
     },
     {
       "name": "复旦国护",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1146,7 +1146,7 @@
     },
     {
       "name": "FDU军协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1157,7 +1157,7 @@
     },
     {
       "name": "复旦学生党建",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1168,7 +1168,7 @@
     },
     {
       "name": "FDU爱牙",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1179,7 +1179,7 @@
     },
     {
       "name": "复旦白桦俄语社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1190,7 +1190,7 @@
     },
     {
       "name": "本草心",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1201,7 +1201,7 @@
     },
     {
       "name": "博雅学社1990",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1212,7 +1212,7 @@
     },
     {
       "name": "复旦东坡讲堂",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1223,7 +1223,7 @@
     },
     {
       "name": "FDU法律实践协会",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1234,7 +1234,7 @@
     },
     {
       "name": "复旦大学翻译社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1245,7 +1245,7 @@
     },
     {
       "name": "旦问风云",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1256,7 +1256,7 @@
     },
     {
       "name": "复群学社FQXS",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1267,7 +1267,7 @@
     },
     {
       "name": "古籍保护学社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1278,7 +1278,7 @@
     },
     {
       "name": "FDU人形机器人创新小组",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1289,7 +1289,7 @@
     },
     {
       "name": "复旦大学计算社会科学协会（复小旦的ACSS）",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1300,7 +1300,7 @@
     },
     {
       "name": "家谱学社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1311,7 +1311,7 @@
     },
     {
       "name": "金融协会",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1322,7 +1322,7 @@
     },
     {
       "name": "FDU金庸社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1333,7 +1333,7 @@
     },
     {
       "name": "复旦经世书局",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1344,7 +1344,7 @@
     },
     {
       "name": "FDU-开放原子开源社团",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1355,7 +1355,7 @@
     },
     {
       "name": "理辩社",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1366,7 +1366,7 @@
     },
     {
       "name": "fDu欧协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1377,7 +1377,7 @@
     },
     {
       "name": "FDU青年法学会",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1388,7 +1388,7 @@
     },
     {
       "name": "青年禹贡学社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1399,7 +1399,7 @@
     },
     {
       "name": "FDUETA",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "复旦大学区块链协会",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1421,7 +1421,7 @@
     },
     {
       "name": "复旦国协FDG2IO",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1432,7 +1432,7 @@
     },
     {
       "name": "润物 遗产",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1443,7 +1443,7 @@
     },
     {
       "name": "FDU三维纸桥创研社",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1454,7 +1454,7 @@
     },
     {
       "name": "FDU史翼社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1465,7 +1465,7 @@
     },
     {
       "name": "复旦文理学社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1476,7 +1476,7 @@
     },
     {
       "name": "复旦吴语",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1487,7 +1487,7 @@
     },
     {
       "name": "旦复旦的校史",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1498,7 +1498,7 @@
     },
     {
       "name": "FDUbrain",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1509,7 +1509,7 @@
     },
     {
       "name": "有一个废弃公众号",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1520,7 +1520,7 @@
     },
     {
       "name": "FDU医学可视化",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1531,7 +1531,7 @@
     },
     {
       "name": "复旦翼缘",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1542,7 +1542,7 @@
     },
     {
       "name": "复旦英语辩论与演说",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1553,7 +1553,7 @@
     },
     {
       "name": "FDU舆图社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1564,7 +1564,7 @@
     },
     {
       "name": "FISCA复旦",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1575,7 +1575,7 @@
     },
     {
       "name": "FDUAim",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1586,7 +1586,7 @@
     },
     {
       "name": "复旦大学中医学社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1597,7 +1597,7 @@
     },
     {
       "name": "复旦自然生态科考社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1608,7 +1608,7 @@
     },
     {
       "name": "FDU产学实践",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1619,7 +1619,7 @@
     },
     {
       "name": "枫林书屋 SHMC",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1630,7 +1630,7 @@
     },
     {
       "name": "复旦互联网连麦",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1641,7 +1641,7 @@
     },
     {
       "name": "复旦科创STI",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1652,7 +1652,7 @@
     },
     {
       "name": "香韵雅集社团",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1663,7 +1663,7 @@
     },
     {
       "name": "FDU证投协",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1674,7 +1674,7 @@
     },
     {
       "name": "BreathTrix 声息维度",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1685,7 +1685,7 @@
     },
     {
       "name": "复旦大学回声Echo学生合唱团",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1696,7 +1696,7 @@
     },
     {
       "name": "复旦Enie风车西语社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1707,7 +1707,7 @@
     },
     {
       "name": "fdu网络文学研究社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1718,7 +1718,7 @@
     },
     {
       "name": "复旦滑板",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1729,7 +1729,7 @@
     },
     {
       "name": "复旦hiphop社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1740,7 +1740,7 @@
     },
     {
       "name": "OSEC Crew",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1751,7 +1751,7 @@
     },
     {
       "name": "复旦棒垒FBA",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1762,7 +1762,7 @@
     },
     {
       "name": "博物万里心",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1773,7 +1773,7 @@
     },
     {
       "name": "旦旦城定",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1784,7 +1784,7 @@
     },
     {
       "name": "FDU垂钓社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1795,7 +1795,7 @@
     },
     {
       "name": "大众印社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1806,7 +1806,7 @@
     },
     {
       "name": "旦口喜剧",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1817,7 +1817,7 @@
     },
     {
       "name": "FD刀笔油画",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1828,7 +1828,7 @@
     },
     {
       "name": "复旦大学登山探险协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1839,7 +1839,7 @@
     },
     {
       "name": "复旦电子竞技联盟",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1850,7 +1850,7 @@
     },
     {
       "name": "旦帆sailing",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1861,7 +1861,7 @@
     },
     {
       "name": "复旦大学非遗传承社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1872,7 +1872,7 @@
     },
     {
       "name": "沸点漫画社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1883,7 +1883,7 @@
     },
     {
       "name": "复旦Fun Yoga",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1894,7 +1894,7 @@
     },
     {
       "name": "枫林篮球",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1905,7 +1905,7 @@
     },
     {
       "name": "旦旦赛协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1916,7 +1916,7 @@
     },
     {
       "name": "FDU主持人队",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1927,7 +1927,7 @@
     },
     {
       "name": "复旦大学钢琴协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1938,7 +1938,7 @@
     },
     {
       "name": "复E高协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1949,7 +1949,7 @@
     },
     {
       "name": "复旦歌社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1960,7 +1960,7 @@
     },
     {
       "name": "复旦古琴",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1971,7 +1971,7 @@
     },
     {
       "name": "复旦大学国标舞协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1982,7 +1982,7 @@
     },
     {
       "name": "fduchesskingdom",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -1993,7 +1993,7 @@
     },
     {
       "name": "Fudan Floorball Association",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2004,7 +2004,7 @@
     },
     {
       "name": "复旦红石榴社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2015,7 +2015,7 @@
     },
     {
       "name": "复旦冰协FDSA",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2026,7 +2026,7 @@
     },
     {
       "name": "复旦雪协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2037,7 +2037,7 @@
     },
     {
       "name": "基岩社的小喇叭",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2048,7 +2048,7 @@
     },
     {
       "name": "复旦吉他社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2059,7 +2059,7 @@
     },
     {
       "name": "fdu飞盘社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2070,7 +2070,7 @@
     },
     {
       "name": "复旦剑道社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2081,7 +2081,7 @@
     },
     {
       "name": "复旦毽球",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2092,7 +2092,7 @@
     },
     {
       "name": "复旦科幻协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2103,7 +2103,7 @@
     },
     {
       "name": "复旦空协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2114,7 +2114,7 @@
     },
     {
       "name": "空想花庭",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2125,7 +2125,7 @@
     },
     {
       "name": "FduHarmonica",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2136,7 +2136,7 @@
     },
     {
       "name": "复旦昆曲研习社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2147,7 +2147,7 @@
     },
     {
       "name": "复旦篮协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2158,7 +2158,7 @@
     },
     {
       "name": "复旦狼协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2169,7 +2169,7 @@
     },
     {
       "name": "乐手联盟",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2180,7 +2180,7 @@
     },
     {
       "name": "FDU零零舍社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2191,7 +2191,7 @@
     },
     {
       "name": "復旦龍獅DL",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2202,7 +2202,7 @@
     },
     {
       "name": "复旦大学龙舟队",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2213,7 +2213,7 @@
     },
     {
       "name": "复旦马赛克协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2224,7 +2224,7 @@
     },
     {
       "name": "麦田剧社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2235,7 +2235,7 @@
     },
     {
       "name": "FDU美研社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2246,7 +2246,7 @@
     },
     {
       "name": "复旦魔术社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2257,7 +2257,7 @@
     },
     {
       "name": "复旦木槿韩语社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2268,7 +2268,7 @@
     },
     {
       "name": "复旦攀岩",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2279,7 +2279,7 @@
     },
     {
       "name": "Fudan跑步爱好者",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2290,7 +2290,7 @@
     },
     {
       "name": "乒乓复旦",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2301,7 +2301,7 @@
     },
     {
       "name": "FDU七艺画社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2312,7 +2312,7 @@
     },
     {
       "name": "奇点Singularity",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2323,7 +2323,7 @@
     },
     {
       "name": "fdubridge",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2334,7 +2334,7 @@
     },
     {
       "name": "青鸟日语社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2345,7 +2345,7 @@
     },
     {
       "name": "FDU卿云弓社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2356,7 +2356,7 @@
     },
     {
       "name": "FDU柔术社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2367,7 +2367,7 @@
     },
     {
       "name": "上医辩论社",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2378,7 +2378,7 @@
     },
     {
       "name": "复旦少龙拳术俱乐部",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2389,7 +2389,7 @@
     },
     {
       "name": "复旦射箭射击俱乐部",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2400,7 +2400,7 @@
     },
     {
       "name": "FDU摄协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2411,7 +2411,7 @@
     },
     {
       "name": "在复旦写诗",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2422,7 +2422,7 @@
     },
     {
       "name": "复旦大学守望剧社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2433,7 +2433,7 @@
     },
     {
       "name": "Lumos合唱团-乔老师",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2444,7 +2444,7 @@
     },
     {
       "name": "复旦索引学社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2455,7 +2455,7 @@
     },
     {
       "name": "FDU 太极推手小生",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2466,7 +2466,7 @@
     },
     {
       "name": "复旦陶艺",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2477,7 +2477,7 @@
     },
     {
       "name": "FDU花样跳绳",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2488,7 +2488,7 @@
     },
     {
       "name": "FDU徒手健身社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2499,7 +2499,7 @@
     },
     {
       "name": "FDU推理社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2510,7 +2510,7 @@
     },
     {
       "name": "FD网协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2521,7 +2521,7 @@
     },
     {
       "name": "复旦大学围棋协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2532,7 +2532,7 @@
     },
     {
       "name": "FDUinfinity",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2543,7 +2543,7 @@
     },
     {
       "name": "复旦武协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2554,7 +2554,7 @@
     },
     {
       "name": "曦社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2565,7 +2565,7 @@
     },
     {
       "name": "复旦弦墨藏书",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2576,7 +2576,7 @@
     },
     {
       "name": "复旦大学心舞舞蹈团",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2587,7 +2587,7 @@
     },
     {
       "name": "行知史社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2598,7 +2598,7 @@
     },
     {
       "name": "复旦学生",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2609,7 +2609,7 @@
     },
     {
       "name": "演讲与口才协会",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2620,7 +2620,7 @@
     },
     {
       "name": "FDU燕曦汉服协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2631,7 +2631,7 @@
     },
     {
       "name": "FDU燕园剧社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2642,7 +2642,7 @@
     },
     {
       "name": "復旦楊協",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2653,7 +2653,7 @@
     },
     {
       "name": "复旦宜家社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2664,7 +2664,7 @@
     },
     {
       "name": "复旦音乐剧社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2675,7 +2675,7 @@
     },
     {
       "name": "砚之ACG",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2686,7 +2686,7 @@
     },
     {
       "name": "复旦悠悠球社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2697,7 +2697,7 @@
     },
     {
       "name": "复旦尤克里里社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2708,7 +2708,7 @@
     },
     {
       "name": "复旦泳协FDUSA",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2719,7 +2719,7 @@
     },
     {
       "name": "友声民乐",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2730,7 +2730,7 @@
     },
     {
       "name": "fdu余音戏曲社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2741,7 +2741,7 @@
     },
     {
       "name": "复旦羽协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2752,7 +2752,7 @@
     },
     {
       "name": "FDU战略游戏社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2763,7 +2763,7 @@
     },
     {
       "name": "复旦象协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2774,7 +2774,7 @@
     },
     {
       "name": "FDU中德交流社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2785,7 +2785,7 @@
     },
     {
       "name": "FISCA 复旦",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2796,7 +2796,7 @@
     },
     {
       "name": "复旦桌协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2807,7 +2807,7 @@
     },
     {
       "name": "桌游复旦",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2818,7 +2818,7 @@
     },
     {
       "name": "复旦大学足球协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2829,7 +2829,7 @@
     },
     {
       "name": "旦愿君至",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2840,7 +2840,7 @@
     },
     {
       "name": "复旦大学爱和猫协",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2851,7 +2851,7 @@
     },
     {
       "name": "彩云支南协小精灵",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2862,7 +2862,7 @@
     },
     {
       "name": "FDU地方发展研究笔记",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2873,7 +2873,7 @@
     },
     {
       "name": "在枫林吸猫",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2884,7 +2884,7 @@
     },
     {
       "name": "FD孵蛋喵",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2895,7 +2895,7 @@
     },
     {
       "name": "复旦梦行社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2906,7 +2906,7 @@
     },
     {
       "name": "FDU南山谷",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2917,7 +2917,7 @@
     },
     {
       "name": "复旦青苗社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2928,7 +2928,7 @@
     },
     {
       "name": "复旦仁己社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2939,7 +2939,7 @@
     },
     {
       "name": "复旦大学博医团",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2950,7 +2950,7 @@
     },
     {
       "name": "复旦生命关怀",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2961,7 +2961,7 @@
     },
     {
       "name": "fd司南",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2972,7 +2972,7 @@
     },
     {
       "name": "旦复旦兮TECC",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2983,7 +2983,7 @@
     },
     {
       "name": "FDU糖心旦",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -2994,7 +2994,7 @@
     },
     {
       "name": "复旦法援",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3005,7 +3005,7 @@
     },
     {
       "name": "微远征",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3016,7 +3016,7 @@
     },
     {
       "name": "烛心社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3027,7 +3027,7 @@
     },
     {
       "name": "FDiCareer",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3038,7 +3038,7 @@
     },
     {
       "name": "复旦iJob协会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3049,7 +3049,7 @@
     },
     {
       "name": "复旦爱九公寓",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3060,7 +3060,7 @@
     },
     {
       "name": "复旦北苑",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3071,7 +3071,7 @@
     },
     {
       "name": "复旦基层就业",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3082,7 +3082,7 @@
     },
     {
       "name": "复旦江湾生活园区",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3093,7 +3093,7 @@
     },
     {
       "name": "FDU财协",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3104,7 +3104,7 @@
     },
     {
       "name": "量化投资QIA",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3115,7 +3115,7 @@
     },
     {
       "name": "FD生涯",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3126,7 +3126,7 @@
     },
     {
       "name": "读者之友社团",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3137,7 +3137,7 @@
     },
     {
       "name": "复旦西苑委员会",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3148,7 +3148,7 @@
     },
     {
       "name": "复旦生音",
-      "kind": "其他",
+      "kind": "团委",
       "audience": {
         "departments": [
           "生命科学学院"
@@ -3161,7 +3161,7 @@
     },
     {
       "name": "医路职引",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3172,7 +3172,7 @@
     },
     {
       "name": "复旦语馨社",
-      "kind": "其他",
+      "kind": "休闲社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -3183,7 +3183,7 @@
     },
     {
       "name": "英语辩论与演说协会辩论部",
-      "kind": "其他",
+      "kind": "竞赛社团",
       "audience": {
         "departments": [],
         "educationLevels": [],
@@ -5804,7 +5804,7 @@
           "review_reason": "确认为可报名活动，但原文未明确主办院系，organizer与departments需人工复核。",
           "tags": {
             "kinds": [
-              "学院"
+              "团委"
             ],
             "categories": [
               "其他"
@@ -5846,7 +5846,7 @@
           "review_reason": "确认是元旦晚会节目征集与观众报名活动；截止时间应为12月20日（节目/主持）与12月22日（观众），学科归属需人工确认。",
           "tags": {
             "kinds": [
-              "学院"
+              "团委"
             ],
             "categories": [
               "演出"
@@ -5893,7 +5893,7 @@
           "review_reason": "",
           "tags": {
             "kinds": [
-              "学院"
+              "团委"
             ],
             "categories": [
               "讲座"
@@ -6057,7 +6057,7 @@
           "review_reason": "活动信息基本明确，但报名截止时间未提及，报名方式仅写填写问卷，需人工确认。",
           "tags": {
             "kinds": [
-              "其他"
+              "休闲社团"
             ],
             "categories": [
               "其他"
@@ -6144,7 +6144,7 @@
           "review_reason": "确认为可报名的重装徒步活动，但报名链接为图片无法提取，需人工复核报名入口。",
           "tags": {
             "kinds": [
-              "其他"
+              "休闲社团"
             ],
             "categories": [
               "其他"
@@ -6184,7 +6184,7 @@
           "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
           "tags": {
             "kinds": [
-              "其他"
+              "休闲社团"
             ],
             "categories": [
               "其他"
