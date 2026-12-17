@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:32:53+08:00",
+  "generated_at": "2026-12-18T00:01:44+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,8 +3577,8 @@
       }
     }
   ],
-  "new_count": 16,
-  "total": 19,
+  "new_count": 0,
+  "total": 17,
   "articles": [
     {
       "article_key": "id:MzIwMTE0MzU5NA==-2671327016-2",
@@ -4058,7 +4058,7 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666630&idx=2&sn=985da6f82946d9e5ba952041f0ee49a6&chksm=bfe1aa5b4ee4300dad4c47bafc1e859ddf0b59e18ee5f37ffa7f644c708e4f90cbba8cd3f019",
       "account": "复旦大数院帝国",
       "published_at": "2026-12-14T21:11:53+08:00",
-      "is_activity": true
+      "is_activity": false
     },
     {
       "article_key": "id:MjM5ODQ3MjI4MQ==-2649666630-1",
@@ -5773,48 +5773,6 @@
       "title": "⏰ 3 天内截止",
       "events": [
         {
-          "article_key": "id:MzUxODA3Mzk1Mg==-2247510650-1",
-          "manual_edited": false,
-          "title": "情暖冬至，师生共品饺香",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510650&idx=1&sn=d5c8e62256225b5a7062f1b970cb3700&chksm=f8757bbcb466ad47fb3ce0cfe5182f7c99670e799b76ac84bb2dc652118a96eba3024776e1e6",
-          "category": "其他",
-          "discipline": "综合",
-          "start_text": "12月19日（周六）15:00",
-          "start_at": "2026-12-19T15:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "报名截止时间12月17日周四下午15：00",
-          "deadline": "2026-12-17",
-          "location": "旦苑食堂一楼餐厅",
-          "registration_url": "",
-          "registration_method": "扫描下方二维码，填写问卷",
-          "fee": "未注明",
-          "organizer": "环境科学与工程系",
-          "audience": "老师和同学们",
-          "departments": [
-            "环境科学与工程系"
-          ],
-          "summary": "环境科学与工程系邀请师生12月19日在旦苑食堂包饺子、参与冬至趣味问答，需扫码问卷报名。",
-          "sources": [
-            "复旦环境人"
-          ],
-          "confidence": 0.85,
-          "is_new": true,
-          "review_status": "approved",
-          "review_reason": "原文明确为面向师生的冬至包饺子活动，时间、地点、报名方式与截止时间均有依据，字段准确。",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
           "article_key": "id:MjM5ODQ3MjI4MQ==-2649666692-2",
           "manual_edited": true,
           "title": "一年一度，冬至一起包饺子",
@@ -5841,7 +5799,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.85,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为可报名活动，但原文未明确主办院系，organizer与departments需人工复核。",
           "tags": {
@@ -5883,7 +5841,7 @@
             "和风沐雨光华复旦"
           ],
           "confidence": 0.8,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认是元旦晚会节目征集与观众报名活动；截止时间应为12月20日（节目/主持）与12月22日（观众），学科归属需人工确认。",
           "tags": {
@@ -5903,46 +5861,6 @@
     {
       "title": "📅 未来 7 天开始",
       "events": [
-        {
-          "article_key": "id:MzIwMTE0MzU5NA==-2671326902-2",
-          "manual_edited": false,
-          "title": "华山医院医直播下周预告（12.14-12.18）",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326902&idx=2&sn=eff4b9980dbe1f30cd14593bb1871f06&chksm=8dc92ccc019e1853991c3f8cd21d7206c2b138576912506fc2549c82b563292314da665d967e",
-          "category": "讲座",
-          "discipline": "医科",
-          "start_text": "12.14-12.18",
-          "start_at": "2026-12-14T00:00:00+08:00",
-          "end_at": "2026-12-18T00:00:00+08:00",
-          "end_text": "12.14-12.18",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "线上",
-          "registration_url": "",
-          "registration_method": "戳直播预约链接",
-          "fee": "",
-          "organizer": "复旦大学附属华山医院",
-          "audience": "公众（“花粉”们）",
-          "departments": [],
-          "summary": "华山医院医直播12月14日至18日每天一场线上科普直播，涵盖夜尿、疼痛治疗、腹透护理、腰突症、儿童发热等主题。",
-          "sources": [
-            "复旦大学附属华山医院订阅号"
-          ],
-          "confidence": 0.85,
-          "is_new": true,
-          "review_status": "needs_review",
-          "review_reason": "确认为线上科普直播活动，但原文未给出具体直播时间、预约链接及费用，需人工复核。",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "医科"
-            ]
-          }
-        },
         {
           "article_key": "id:MjM5ODQ3MjI4MQ==-2649666516-4",
           "manual_edited": true,
@@ -5969,10 +5887,10 @@
           "sources": [
             "复旦大数院帝国"
           ],
-          "confidence": 0.85,
-          "is_new": true,
-          "review_status": "needs_review",
-          "review_reason": "确认为一周学术报告预览，含四场讲座；但原文未明确主办院系，且多场活动时间地点不同，需人工复核。",
+          "confidence": 0.75,
+          "is_new": false,
+          "review_status": "",
+          "review_reason": "",
           "tags": {
             "kinds": [
               "学院"
@@ -6012,7 +5930,7 @@
             "复旦环境人"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "原文明确为学术讲座，时间、地点、主讲人均有依据，字段与原文一致。",
           "tags": {
@@ -6054,7 +5972,7 @@
             "复旦国务学院"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为学术研讨会，时间地点主办方均有依据；但原文未说明是否面向读者开放报名，需人工复核参与方式。",
           "tags": {
@@ -6094,7 +6012,7 @@
             "复旦大学校友总会"
           ],
           "confidence": 0.85,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为直播讲座活动，但原文未提供直播链接、地点及报名方式，需人工复核。",
           "tags": {
@@ -6134,7 +6052,7 @@
             "复旦大学非遗传承社"
           ],
           "confidence": 0.95,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "活动信息基本明确，但报名截止时间未提及，报名方式仅写填写问卷，需人工确认。",
           "tags": {
@@ -6176,7 +6094,7 @@
             "复旦大学哲学学院"
           ],
           "confidence": 0.95,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "讲座预告信息完整，时间、地点、主办方与原文一致，可公开。",
           "tags": {
@@ -6221,7 +6139,7 @@
             "复旦大学登山探险协会"
           ],
           "confidence": 0.75,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为可报名的重装徒步活动，但报名链接为图片无法提取，需人工复核报名入口。",
           "tags": {
@@ -6261,7 +6179,7 @@
             "复旦大学登山探险协会"
           ],
           "confidence": 0.65,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
           "tags": {
@@ -6303,7 +6221,7 @@
             "复旦国务学院"
           ],
           "confidence": 0.8,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为招募活动，但报名截止应为12月25日24:00，且有两个报名链接，需人工确认。",
           "tags": {
@@ -6387,7 +6305,7 @@
             "复旦大学国际金融学院"
           ],
           "confidence": 0.75,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为校友新春大会预告，但具体时间、地点、报名方式均未公布，需人工复核。",
           "tags": {
@@ -6427,7 +6345,7 @@
             "复旦团委实践部"
           ],
           "confidence": 0.55,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为寒假社会实践招募活动，但实践起止时间仅写“寒假期间”，无法确定具体日期，需人工复核。",
           "tags": {
@@ -6507,7 +6425,7 @@
             "复旦大学高等教育研究所"
           ],
           "confidence": 0.75,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为可报名旁听的论坛活动，但原文未给出时间、地点及报名链接，需人工复核。",
           "tags": {
