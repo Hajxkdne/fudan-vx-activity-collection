@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:15:30+08:00",
+  "generated_at": "2026-12-17T22:06:47+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -901,11 +901,2715 @@
         "majors": [],
         "grades": []
       }
+    },
+    {
+      "name": "复旦国务学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "国际关系与公共事务学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学社会发展与公共政策学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "社会发展与公共政策学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学国际金融学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "国际金融学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦核旦微",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "和风沐雨光华复旦",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "大气与海洋科学系"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学微电子学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "生物医学工程与技术创新学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "生物医学工程与技术创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "智能机器人与先进制造创新学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "智能机器人与先进制造创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦智能材料与未来能源创新学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "智能材料与未来能源创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学附属中山医院",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学附属华山医院订阅号",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "上海市口腔医院 复旦口腔",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "口腔医学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学法庭科学",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "法医学与法庭科学学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学卓越工程师学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学国际传播与全球领导力学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学生物技术学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "生物技术学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学艺术教育中心",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学体育教学部",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "体育教学部"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦夕茶语",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦国护",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU军协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦学生党建",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU爱牙",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦白桦俄语社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "本草心",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "博雅学社1990",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦东坡讲堂",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU法律实践协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学翻译社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦问风云",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复群学社FQXS",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "古籍保护学社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU人形机器人创新小组",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学计算社会科学协会（复小旦的ACSS）",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "家谱学社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "金融协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU金庸社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦经世书局",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU-开放原子开源社团",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "理辩社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fDu欧协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU青年法学会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "青年禹贡学社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDUETA",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学区块链协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦国协FDG2IO",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "润物 遗产",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU三维纸桥创研社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU史翼社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦文理学社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦吴语",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦复旦的校史",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDUbrain",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "有一个废弃公众号",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU医学可视化",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦翼缘",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦英语辩论与演说",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU舆图社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FISCA复旦",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDUAim",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学中医学社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦自然生态科考社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU产学实践",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "枫林书屋 SHMC",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦互联网连麦",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦科创STI",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "香韵雅集社团",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU证投协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "BreathTrix 声息维度",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学回声Echo学生合唱团",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦Enie风车西语社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fdu网络文学研究社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦滑板",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦hiphop社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "OSEC Crew",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦棒垒FBA",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "博物万里心",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦旦城定",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU垂钓社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "大众印社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦口喜剧",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FD刀笔油画",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学登山探险协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦电子竞技联盟",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦帆sailing",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学非遗传承社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "沸点漫画社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦Fun Yoga",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "枫林篮球",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦旦赛协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU主持人队",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学钢琴协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复E高协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦歌社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦古琴",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学国标舞协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fduchesskingdom",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "Fudan Floorball Association",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦红石榴社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦冰协FDSA",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦雪协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "基岩社的小喇叭",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦吉他社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fdu飞盘社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦剑道社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦毽球",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦科幻协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦空协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "空想花庭",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FduHarmonica",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦昆曲研习社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦篮协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦狼协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "乐手联盟",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU零零舍社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "復旦龍獅DL",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学龙舟队",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦马赛克协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "麦田剧社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU美研社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦魔术社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦木槿韩语社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦攀岩",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "Fudan跑步爱好者",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "乒乓复旦",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU七艺画社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "奇点Singularity",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fdubridge",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "青鸟日语社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU卿云弓社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU柔术社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "上医辩论社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦少龙拳术俱乐部",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦射箭射击俱乐部",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU摄协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "在复旦写诗",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学守望剧社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "Lumos合唱团-乔老师",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦索引学社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU 太极推手小生",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦陶艺",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU花样跳绳",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU徒手健身社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU推理社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FD网协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学围棋协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDUinfinity",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦武协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "曦社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦弦墨藏书",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学心舞舞蹈团",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "行知史社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦学生",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "演讲与口才协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU燕曦汉服协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU燕园剧社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "復旦楊協",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦宜家社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦音乐剧社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "砚之ACG",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦悠悠球社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦尤克里里社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦泳协FDUSA",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "友声民乐",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fdu余音戏曲社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦羽协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU战略游戏社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦象协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU中德交流社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FISCA 复旦",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦桌协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "桌游复旦",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学足球协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦愿君至",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学爱和猫协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "彩云支南协小精灵",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU地方发展研究笔记",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "在枫林吸猫",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FD孵蛋喵",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦梦行社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU南山谷",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦青苗社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦仁己社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学博医团",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦生命关怀",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "fd司南",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦复旦兮TECC",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU糖心旦",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦法援",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "微远征",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "烛心社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDiCareer",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦iJob协会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦爱九公寓",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦北苑",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦基层就业",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦江湾生活园区",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU财协",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "量化投资QIA",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FD生涯",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "读者之友社团",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦西苑委员会",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦生音",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "医路职引",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦语馨社",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "英语辩论与演说协会辩论部",
+      "kind": "其他",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学航空航天系",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学大数据学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "大数据学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "集成电路与微纳电子创新学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "集成电路与微纳电子创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学公共卫生学院",
+      "kind": "学院",
+      "audience": {
+        "departments": [
+          "公共卫生学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学教务处",
+      "kind": "学院",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "惠风钟文",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "中国语言文学系"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦哲学青年",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "哲学学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦法学青年",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "法学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "烹小鲜的复旦国务青年",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "国际关系与公共事务学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "社象",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "社会发展与公共政策学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "经生经视",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "经济学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦观远",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "管理学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复小马",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "马克思主义学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU青春国交",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "国际文化交流学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "核科青年",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "核科学与技术系"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦化里化外",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "化学系"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦环境学生",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "环境科学与工程系"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦芯青年",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "集成电路与微纳电子创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦航空航天系学生会",
+      "kind": "团委",
+      "audience": {
+        "departments": [],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "据说有数",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "大数据学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "CIRAM青年",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "智能机器人与先进制造创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "有料材说",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "智能材料与未来能源创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦信院学生",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "未来信息创新学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDU医小生",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "基础医学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学附属中山医院团委",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "临床医学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学附属华山医院团委",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "临床医学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "卫鸣",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "公共卫生学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "FDUpharmacy",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "药学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "旦护旦兮",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "护理学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
+    },
+    {
+      "name": "复旦大学口腔医学院",
+      "kind": "团委",
+      "audience": {
+        "departments": [
+          "口腔医学院"
+        ],
+        "educationLevels": [],
+        "campuses": [],
+        "majors": [],
+        "grades": []
+      }
     }
   ],
-  "new_count": 4,
-  "total": 8,
+  "new_count": 16,
+  "total": 19,
   "articles": [
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671327016-2",
+      "title": "华山医院抗生素研究所胡付品研究员受邀在LANCET子刊发表细菌耐药综述",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671327016&idx=2&sn=00274c68ed747b20913b0907c92aa101&chksm=8dad8f141b818891beb8ea8c752eda2c771b9f5b8f5e6e78489c862d5b0882987e269e696552",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-17T21:35:18+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671327016-1",
+      "title": "共探国际前沿,华山风湿免疫科30年交出亮眼答卷",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671327016&idx=1&sn=11a5c5b42d92c5c1a69c2052cbcfa10f&chksm=8d909e7b778621ab742b045d7a4bdec639b37873d4740192da46ffbc298a145045b050b68b7d",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-17T21:35:18+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5MTM5NjYzMA==-2650745760-1",
+      "title": "实施新时代立德树人工程!习近平总书记重要指示激励复旦上医广大师生砥砺前行",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745760&idx=1&sn=303a8da99af512c431dfe980fbd88862&chksm=8928e46fe89313e966c0bb24b72cb4d890489251e38cb0a24f23a9b2bb49a5d0fd7ab7a1cae1",
+      "account": "复旦上医",
+      "published_at": "2026-12-17T21:09:19+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506731-1",
+      "title": "10.17-18 搁船尖人物志 | 欠你一颗流星",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506731&idx=1&sn=f522ab41982e60eb0b0b2dd341b6ff38&chksm=cf46b607ae73ddb9964e3b862cad6c03421d43dcecdd6615c504fc5de37f6520e6ace5540d68",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-17T19:20:23+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
       "title": "讲座预告|Dina Emundts:康德“力学的崇高”理论中的道德自我意识",
@@ -913,6 +3617,22 @@
       "account": "复旦大学哲学学院",
       "published_at": "2026-12-17T19:02:18+08:00",
       "is_activity": true
+    },
+    {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707557-1",
+      "title": "【九叙惟歌,元启新章】GBF:拾光承旧序,聚力启新程丨元旦特辑(二)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707557&idx=1&sn=2149c80283657c06c8f14e459e9becce&chksm=eb7b78983bc8b1f6f20951ec39735a524c2329e322442da48ae6240eecce9fc8c4a9d7112242",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-17T18:45:31+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707557-3",
+      "title": "就在明天:未来领航·卓识学者项目开学模块即将启程丨资讯",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707557&idx=3&sn=e3397a950ceacc23142d09ad298d44e4&chksm=eb71c6c1cf753b34ce8637731efd9afb95a2ba3b9af03130f238ee44debd1577e1d77d155b0d",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-17T18:45:31+08:00",
+      "is_activity": false
     },
     {
       "article_key": "id:MzA5MjQ4NTYzOQ==-2649657644-1",
@@ -947,6 +3667,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzAxNTAzMzkwNQ==-2652451895-3",
+      "title": "议程 | 《复旦国际关系评论》稿件讨论暨“人工智能与全球治理”专题学术研讨会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451895&idx=3&sn=4e34c30f6def7b35be1c0f205007892c&chksm=812aa3bf09f26abb48e4f43ace1ea4672f8fb9ae9602880e03b75eaa1d32bbfa8c07d1151899",
+      "account": "复旦国务学院",
+      "published_at": "2026-12-17T15:59:06+08:00",
+      "is_activity": true
+    },
+    {
       "article_key": "url:da39a3ee5e6b4b0d3255bfef95601890afd80709",
       "title": "未命名文章",
       "url": "",
@@ -968,6 +3696,46 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzkyODE2ODYzNg==&mid=2247487070&idx=1&sn=14a46b26e128f0b26bc7004c0980516c&chksm=c38d8b0d42971b7a77b6e1451751bf460c83b9ae284445ecd8a1e6ab1dc44136d592a4b5e6e2",
       "account": "复旦大学护理学院",
       "published_at": "2026-12-17T12:45:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
+      "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506726&idx=1&sn=d000b2abf01c18ec121f96dc43642ae6&chksm=cf27c431e96408bf1bc5c80a584d92a2fdd9ca78bd42b60cd79f3e0ffb82ce199b125c101052",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-17T12:00:35+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzkzMjY3NjIxMw==-2247486392-1",
+      "title": "深切缅怀胡三多教授——赓续西迁精神,传承育人薪火",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMjY3NjIxMw==&mid=2247486392&idx=1&sn=ecd44bcdf800e1c10966cc5e8ae3de5f&chksm=c30d3bf2042f909a9ab2a835e5e18cecc7ac80bafee2fd7dc7ae19d4b1db7ee989869dd81674",
+      "account": "复旦大学法庭科学",
+      "published_at": "2026-12-17T09:00:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzU4MTQ4NDA0NQ==-2247495012-1",
+      "title": "喜报丨我系博士生李沛获得2026年国家自然科学基金青年学生基础研究项目(博士研究生)资助",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTQ4NDA0NQ==&mid=2247495012&idx=1&sn=1d80b4c76cdf8729d4b1456490c32e89&chksm=fc66766260a33bf561651ae929641af1244bd310592fb026b8bfb6130531efa0eb686396bc7d",
+      "account": "旦核旦微",
+      "published_at": "2026-12-17T00:01:24+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506712-1",
+      "title": "大明山一队人物贴 | 秋天很短,想念很长",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506712&idx=1&sn=ed962341bfff2467fe645b1a78b8bc17&chksm=cfd159d8410dde8b74a9ab28974c53b677e3dbe5aac1d2816117a0aa43716c3509780bb6269b",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-16T23:59:07+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597825-1",
+      "title": "每周书介 | 《现象学方法与马克思主义(增订版)》",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597825&idx=1&sn=a56b56b7d16d8623ea19bd50156eff7b&chksm=85baff514f18500972e4916b410a1337c973c55f5d42f93cf186344dde7837f3572d645dac7f",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-16T21:41:36+08:00",
       "is_activity": false
     },
     {
@@ -1011,6 +3779,22 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707518-3",
+      "title": "AI时代的品牌营销:从“卖什么”到“下一步做什么”丨FMBA",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707518&idx=3&sn=b6ef04f90fa3553f043f3562411a4625&chksm=ebe0b3682f9ce45988e2630058b9ea94fad003d765407a1d2d9ae33a6ae798d5feaf1c05fe59",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-16T18:40:39+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707518-1",
+      "title": "【九叙惟歌,元启新章】复旦MTT 2026年度回顾:生态聚合力,转化启未来丨元旦特辑(一)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707518&idx=1&sn=12d3b00cdd6236df1058aac9852b5984&chksm=ebea1b1d6c55a00d5b1c2fe5b16d06e2ac7f7bfef62697612aca67c33680b65ec8fa92cad6b4",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-16T18:40:39+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzA5MjQ4NTYzOQ==-2649657643-1",
       "title": "问道苍穹丨九天揽月,万里问天——中国深空探测的漫漫征途",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjQ4NTYzOQ==&mid=2649657643&idx=1&sn=826b845ddfb590139e8e0c2f475d2dfd&chksm=89ec1ce4a27b87a28d01288b8d7c3e5bead516ec38b8787088ded730bb9b85e6df195237c4e7",
@@ -1024,6 +3808,22 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804658&idx=2&sn=8aee6c6f096a0afe975bf84b4778fc8b&chksm=858c0f73278fd577d6eb52d5f6832cfb6b90f763b4d093c218de4d2a0ad12834d4fbb979a366",
       "account": "计苑菁英",
       "published_at": "2026-12-16T17:55:57+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247510048-1",
+      "title": "海洋:滋养万物,启迪未来 | 我系杨海军教授走进吴江中学开展“海洋与气候”专题科普讲座",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247510048&idx=1&sn=7addc1bd526f53dcebe46aa2616d9013&chksm=c0f8d78d2d47412f54b6716a20214e55b1768df0bfdca507a34bfb368a02932d46105795a2b7",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-16T17:55:26+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg5MjQyNjU5NQ==-2247510587-1",
+      "title": "会议回顾 | 数智时代全球人权治理现代化学术研讨会",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510587&idx=1&sn=4407fd65401e667f01ea72d4f80c9e7e&chksm=c13ee7587e75f5986c8793434c4845fce695fe66aac53122a28debf06952ba27975828b8ec82",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-16T17:00:21+08:00",
       "is_activity": false
     },
     {
@@ -1059,12 +3859,356 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzU1MDc2MjI4Mg==-2247489128-1",
+      "title": "廿载同袍,烽烟共赴|复旦 × 同济军协联合激光对抗活动纪实",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDc2MjI4Mg==&mid=2247489128&idx=1&sn=bfaf82a8cc2abe0f7647b239ffdfb390&chksm=fa66312773177f01f60f0e175527c916f937b3a149375dfe44b13f7bcd5b954b2f77409f76e3",
+      "account": "FDU军协",
+      "published_at": "2026-12-16T11:04:54+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzU4MTQ4NDA0NQ==-2247495007-1",
+      "title": "我所沈成平教授与合作者首次获得奇特强子 χc₁(3872) 新衰变模式的实验证据",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTQ4NDA0NQ==&mid=2247495007&idx=1&sn=0827d042710027376052790babdcac52&chksm=fce0ef0b57b58d8e9625dfaccc389c2119d76fdc595ca49032dadc957b7e4cf60052a7158687",
+      "account": "旦核旦微",
+      "published_at": "2026-12-16T09:00:38+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzUxODA3Mzk1Mg==-2247510672-2",
       "title": "环境前沿讲堂|全球气候变化背景下森林碳氮循环的转变",
       "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510672&idx=2&sn=b01e50618740cd9876a7d08a855b4a0d&chksm=f83c8ed23c87ee1dce0486f5921d2cacf99d84886b3e1c939ba40e3d5bf91dabf60b793a946a",
       "account": "复旦环境人",
       "published_at": "2026-12-16T09:00:28+08:00",
       "is_activity": true
+    },
+    {
+      "article_key": "id:MzI5OTYyOTU5NA==-2247489043-1",
+      "title": "复旦优秀作业| 成为女人的女人 ——张爱玲《流言》中的女性主体意识与生命精神探析",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5OTYyOTU5NA==&mid=2247489043&idx=1&sn=58a5fa987cd6ccb6c99d926ca3b87f13&chksm=ed5ca1c7b6460d014c39a0a273377492c988111151bd818aadf83f1af925ea8f55e4d528e5af",
+      "account": "复旦文理学社",
+      "published_at": "2026-12-16T07:00:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MjM5ODQ3MjI4MQ==-2649666692-2",
+      "title": "活动报名丨一年一度,冬至一起包饺子",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666692&idx=2&sn=4d55950a2bb550796ecfe61bfafe7a03&chksm=bfa7b6c7e836750166eaa4d4ddbe8826a1ba4aa46944c9827a828790af5e09430f9f073ba591",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-15T22:35:42+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MjM5ODQ3MjI4MQ==-2649666692-1",
+      "title": "复旦大学数学科学学院举行2025-2026学年奖学金颁奖仪式",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666692&idx=1&sn=c67b09a5c9e9a4fb04acd2a83bb6eaa0&chksm=bf95b4d9cbce5444b541bf0f1d4a88719ec68e5362893ddd917843c26bc7cc4a2d044e08c3f8",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-15T22:35:42+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzU3MzEwNTkxOQ==-2247498225-1",
+      "title": "【“弘学撷影”系列报道之五】淬炼同心本领 凝聚奋进力量 | 潍坊市新阶层人士统战能力提升研修班在复旦大学成功举办",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkxOQ==&mid=2247498225&idx=1&sn=482ff764bbe3b116442701e960389f0a&chksm=fdaf55808d80eaad146802abd69e1ed623798cb7d86e4501057e8d10ece18c50e7aecf78c381",
+      "account": "复旦大学终身教育学院",
+      "published_at": "2026-12-15T21:37:02+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA3OTI1MTEwMA==-2650804649-2",
+      "title": "述职评议丨复旦大学计算与智能创新学院团委、学生会2026—2027学年第一学期工作圆满完成",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804649&idx=2&sn=1359a930cea2632e105d47b9add406fa&chksm=85a5ef7db896c032aa1613854c5f6ea3dff790324e9242cb686f7cd69db55ecc9499481ab73c",
+      "account": "计苑菁英",
+      "published_at": "2026-12-15T21:36:39+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA3OTI1MTEwMA==-2650804649-1",
+      "title": "突破自我,再创辉煌丨第七届火焰杯王者荣耀电竞赛圆满落幕!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804649&idx=1&sn=09418a0b3c08484cf74e78f7cb08e8a4&chksm=85ea12b11c8f98b7233866c849df926cbfb826365a4b7545a3feba73f04fa00f11f302d7a45a",
+      "account": "计苑菁英",
+      "published_at": "2026-12-15T21:36:39+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzAwNDM5Mjg4OA==-2652540692-1",
+      "title": "青春向党 逐梦前行|共青团复旦大学体育教学部总支部第一次团员大会圆满举行",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNDM5Mjg4OA==&mid=2652540692&idx=1&sn=3207601db2929b5ce9cea27559351b43&chksm=810fd1897217fbdc84fc090e20372233ba5bbfa7c80b523c9b8c23b236955d570c7dd7e5d363",
+      "account": "复旦大学体育教学部",
+      "published_at": "2026-12-15T20:17:54+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707477-4",
+      "title": "【九叙惟歌,元启新章】FISF年度回顾明日开启丨元旦特辑(序)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707477&idx=4&sn=96a3f66ff008410b2be05920ec192087&chksm=ebab93635aedf448e352e20771f27d00d7ee1c6aef38c00c06b0ecec1d2d24bf8bd838d0d66f",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-15T18:20:41+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707477-2",
+      "title": "校企协同育新篇:复旦国金“职场引路人”首讲走进渣打(中国)丨职场",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707477&idx=2&sn=0c44b113fe027a08eb4bd522ed6440af&chksm=eb95cb44d76bb89d3ed5f76b68882a0678caffda466ed11639637bb31720183b4e6acb771b91",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-15T18:20:41+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzAxNTAzMzkwNQ==-2652451817-2",
+      "title": "2027年复旦国务学院第六、七期“比较治理”海外讲习班",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451817&idx=2&sn=e03fc8854a8acd47c530d7d659ea1d6a&chksm=814d59ef5ed95176ba3c041a98a8c60658c982126adc11117d7c733a69181888b9fde473cd95",
+      "account": "复旦国务学院",
+      "published_at": "2026-12-15T18:17:59+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326917-1",
+      "title": "一个切口,两台大手术 | 华山医院胸心外科完成机器人辅助搭桥联合肺癌根治同期手术",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326917&idx=1&sn=a1900ab10aa4440b8e9a772f544d4f19&chksm=8d37551a4aac861a90513612bcd76e20c3b77be9f3b5a198d0182ece297c5209123a95262ae1",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-15T17:31:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg5MjQyNjU5NQ==-2247510572-1",
+      "title": "论坛回顾 | 江湾刑事法博士系列论坛(2026):AI时代刑事法面临的挑战与应对",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510572&idx=1&sn=b5c10f9bd56e2986dddcc917386087fa&chksm=c14e763f7f92293851a5677d1a152832a3c5f7923e81b9fa80be3b0f7bc47817d5edf132f2ff",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-15T17:01:30+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA3OTUyOTMyNA==-2650274926-1",
+      "title": "喜报!复旦学子在第九届“外教社杯”全国高校学生跨文化能力大赛中再度夺魁",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTUyOTMyNA==&mid=2650274926&idx=1&sn=02668f7647cfe2de68e4e2ec370dc1e3&chksm=86e5315673f0adee3cf368378e344e71b75186be17bc8eb2f9542edd5fa3852df75f7be9888d",
+      "account": "复旦外文",
+      "published_at": "2026-12-15T16:08:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzU1MDc2MjI4Mg==-2247489124-1",
+      "title": "志愿传薪,国防筑梦|复旦军协亮相一二・五国际志愿者日志愿文化集市",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDc2MjI4Mg==&mid=2247489124&idx=1&sn=fbeed3c737dc5208c85b4b7de58ddf98&chksm=fa13e8f1218abf77f07c19fea7d18e59a642c7bd8f657776f79931558ee52a917eeff23247de",
+      "account": "FDU军协",
+      "published_at": "2026-12-15T15:27:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5MTM5NjYzMA==-2650745646-1",
+      "title": "漂洋过海半世纪,他把最后的“物证”和一颗中国心留在复旦上医",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745646&idx=1&sn=dffad4c3121dd269d434c8399368411a&chksm=89c12d81b54c18b1bacd4d34ad049fe828a4a28b55ab2fe44914b8383d8e2f56b8c9600934a9",
+      "account": "复旦上医",
+      "published_at": "2026-12-15T15:20:59+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkzMjY3NjIxMw==-2247486381-1",
+      "title": "“复旦大学法庭科学研究院创新发展项目”捐赠签约仪式举行",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMjY3NjIxMw==&mid=2247486381&idx=1&sn=8775cdd2c79607ae78de8b9e49dcf1c9&chksm=c32571c015c03e3427c7502018cf7321d2c6429fec1af15358a620b1890a4b8a146ce76fff90",
+      "account": "复旦大学法庭科学",
+      "published_at": "2026-12-15T13:35:22+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzUxODA3Mzk1Mg==-2247510650-1",
+      "title": "情暖冬至,师生共品饺香",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510650&idx=1&sn=d5c8e62256225b5a7062f1b970cb3700&chksm=f8757bbcb466ad47fb3ce0cfe5182f7c99670e799b76ac84bb2dc652118a96eba3024776e1e6",
+      "account": "复旦环境人",
+      "published_at": "2026-12-15T09:05:16+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzcwNjE3NTI4NQ==-2247485026-1",
+      "title": "招贤纳士丨复旦iGEM2027代表队招新",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjE3NTI4NQ==&mid=2247485026&idx=1&sn=86f076702628c7ec71b67026ffa87dba&chksm=f574b3d7753a03829bba590a35a2ffdafed104edb1963a84a8e2f6e94de61c438504ef24dc03",
+      "account": "复旦大学学生科协",
+      "published_at": "2026-12-15T09:01:09+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NDA0MjY2Mw==-2650775495-1",
+      "title": "计算与智能创新学院三门本科课程获2026年度上海高校市级重点课程立项",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDA0MjY2Mw==&mid=2650775495&idx=1&sn=a184a633e8a068015b0668c42ce5b21f&chksm=86cdacdd2af3d48902ddfc8ddee85abdd2034d4ee52dc815e17c62a4632ac8d4d841564d4121",
+      "account": "复旦大学计算与智能创新学院",
+      "published_at": "2026-12-15T09:00:23+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzU4MTQ4NDA0NQ==-2247495001-1",
+      "title": "领航科创启蒙,筑梦强核未来丨核科学与技术系开展“新生分方向座谈会”系列活动",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTQ4NDA0NQ==&mid=2247495001&idx=1&sn=c78fcd31144996373901c1305dc8ab00&chksm=fc3ede70ff3a1f830365205ee9009bd7a3644df9dd3d4a2277ef9f5fcc6aed17fb09c283871b",
+      "account": "旦核旦微",
+      "published_at": "2026-12-15T09:00:21+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5MTM5NjYzMA==-2650745636-1",
+      "title": "科研速递丨复旦上医2026年11月科研成果一览",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745636&idx=1&sn=1bbad5a582e7eb6ee7bdb4b0efaa8736&chksm=89adf3cb22f0565c3081774f37ad42031ab240942b49997b6ad4c2b54d8ae46b44906823e070",
+      "account": "复旦上医",
+      "published_at": "2026-12-14T21:43:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MjM5ODQ3MjI4MQ==-2649666630-2",
+      "title": "数学科学学院一周学术活动预览(2026.12.14-2026.12.20)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666630&idx=2&sn=985da6f82946d9e5ba952041f0ee49a6&chksm=bfe1aa5b4ee4300dad4c47bafc1e859ddf0b59e18ee5f37ffa7f644c708e4f90cbba8cd3f019",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-14T21:11:53+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MjM5ODQ3MjI4MQ==-2649666630-1",
+      "title": "显然易证秋冬院服|梧桐落尽,数向山海",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666630&idx=1&sn=887b4f8bae3ab954e211fdaea806f9d4&chksm=bfdbbf68325b92664fcc13c5383f8748494220e32d2ebb94bf095f3bb16a3e9ce61825b4974d",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-14T21:11:53+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597800-1",
+      "title": "周一谈治学第292期 | 吴猛:在AI时代,如何像马克思那样思考?",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597800&idx=1&sn=59282108cfb3f01296a626fd4cd568ee&chksm=85e14dfaf01e24013209f5e8641b313ace1effd69a3277e2e67e619f1c50a7992f525bd4ed1f",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-14T20:05:13+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597800-2",
+      "title": "讲座预告|Alexandre Lefebvre:Liberalism as a Way of Life",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597800&idx=2&sn=cf39704a2a47d879c5264b96e41dc25b&chksm=850f7e1b00f545271b75879fb1852a972283f38c04bc82df7828e0376bf5cc444a3416564099",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-14T20:05:13+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247510039-1",
+      "title": "以练筑防 平安同行 | 林太珏环境楼开展消防疏散演练活动",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247510039&idx=1&sn=e8072790f6f52c05241b157c67097c7c&chksm=c02d575b29fccf24a1e1ef4f8ffa0b1a52451f3146e448f57ee1f0f351f4426d71b8e87d0b25",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-14T18:16:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326913-2",
+      "title": "16个“金点子”同台竞技,华山医院举行医疗质量安全持续改进分享赛",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326913&idx=2&sn=99ff501744a3d64bfcd0c727e4c0469e&chksm=8d9105e9b44803981a013edd30429a6945a46dc1203dbbc1e6536f7c3ae660079e0590e8eaf0",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-14T17:50:04+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326913-1",
+      "title": "媒体视点丨德国患者分享在中国“清醒开颅”视频火了,医生就在上海华山医院",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326913&idx=1&sn=9642521cad8b73bc0e5bb66845531f02&chksm=8d025035f20c77cc571ada795c9090c9965727726f991e400d44ac92b7e757f31ab4f79ee655",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-14T17:50:04+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzAxNTAzMzkwNQ==-2652451762-2",
+      "title": "讲座预告 | 国际秩序的转变与华人全球移民",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451762&idx=2&sn=72784adefdc324f69236553aed8f0b10&chksm=8129911b6d677de42d393c68adef0526559f59628df587d6ca11fe2da38950700baf36e78959",
+      "account": "复旦国务学院",
+      "published_at": "2026-12-14T16:40:36+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI5OTYyOTU5NA==-2247489034-1",
+      "title": "复旦优秀作业| 历史与文学的交汇与分岔 ——对比历史的玄奘与文学的三藏",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5OTYyOTU5NA==&mid=2247489034&idx=1&sn=124d83fd1a02c699a676eef690397590&chksm=ed5cac4979c0363388ec19e8a60722d7dc6f7d1f0089693deee4499fb45077c9c1692fffeb2e",
+      "account": "复旦文理学社",
+      "published_at": "2026-12-14T13:46:07+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA3OTI1MTEwMA==-2650804627-1",
+      "title": "码上辅导丨期末复习讲座—C语言",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804627&idx=1&sn=57170db599024357ee356b16579ddb12&chksm=8517bf354f581268de58fb13c33211446ffa0f49fd783e0d9b5e065487cea9c6aa3f79ffb9fc",
+      "account": "计苑菁英",
+      "published_at": "2026-12-14T12:59:35+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MjM5OTAzNzg0MA==-2650642683-1",
+      "title": "国内首个数字经济反垄断智能分析系统,复旦管院教授探索平台竞争治理新路径|学术风向标",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAzNzg0MA==&mid=2650642683&idx=1&sn=f2c952be3bb80f1f2e563dc50dd85fbe&chksm=bfc02f2599eb3e316de3190e56471d62c2f614e50a737383c59aec6d9c761a8fca528145006a",
+      "account": "复旦管院",
+      "published_at": "2026-12-14T12:27:37+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI2NTQ5Mjc4Ng==-2247502608-1",
+      "title": "回声丨本周歌单(12.14-12.18)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTQ5Mjc4Ng==&mid=2247502608&idx=1&sn=d3659581429d400f2a1899ea7aae4ffd&chksm=eb93f498b483d03bfd78d012b7f2c19f13acca861f046ad8d3ef1e43ac3e46da7b029c51fd6c",
+      "account": "复旦大学广播台",
+      "published_at": "2026-12-14T10:33:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NDA0MjY2Mw==-2650775476-1",
+      "title": "点亮课堂 情系永平 复旦大学计算与智能创新学院 携手校友企业赴永平捐建绿色电脑教室",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDA0MjY2Mw==&mid=2650775476&idx=1&sn=fd9151caafc47798dfb0a506b58b317e&chksm=86812af4e7fdb76514449aa13a68efded353609671f9f74b75f49a8dc28c607eb8bfad8e033d",
+      "account": "复旦大学计算与智能创新学院",
+      "published_at": "2026-12-14T09:01:10+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597785-2",
+      "title": "相伯研讨班第四十五期|Sebastian SUNDAY GRÈVE:Groundwork for Machine Psychology",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597785&idx=2&sn=813bc4f005e97c2d78cf24e38879a8e0&chksm=853c079ee5617d2e7d040ac20089a99529fc3b51d3c26a02e870a52b12c133a6e374836893b4",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-13T20:31:33+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597785-1",
+      "title": "讲座预告|李忠伟:神经电子与感知行动论:以人工耳蜗和听觉为例",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597785&idx=1&sn=b47062f49c0e3720d22c1877450e1031&chksm=85baf59d9108c441cf3bf6cd3ae7948e1b55381f0f46a7cd2f02b036ba24a73ee52ef4e87447",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-13T20:31:33+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:Mzg5MjQyNjU5NQ==-2247510564-2",
+      "title": "讲座回顾 | 人工智能等新技术赋能数字法院建设的实践与探索",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510564&idx=2&sn=155f83a1ed8522f9729b2b203a086b00&chksm=c1755d66ab606d6add7294cb4a006b050fd3d0262a3a1c2f84055ec788f6b064852760e91d93",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-13T17:02:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg2MjU2NjM1NQ==-2247499248-1",
+      "title": "活动回顾|舆图社v4.0城市定向选手谈",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MjU2NjM1NQ==&mid=2247499248&idx=1&sn=be59e3e9c52f7c6b5e24bca3e51a68ae&chksm=cf99748ffff2bd7e041bc3ee8f2a2355c2c91459a0a72944a8356ce0bba8ffbe8bc00cfa3977",
+      "account": "FDU舆图社",
+      "published_at": "2026-12-13T13:12:11+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzUxODA3Mzk1Mg==-2247510629-1",
+      "title": "陈建民教授团队JACS:揭示三氟乙酸在微液滴气液界面自发降解机理",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510629&idx=1&sn=ff4183122aa3c036b5b8630c8260a53d&chksm=f82a0ef24cf9ede9db9c33358e71e9a42d0954babf7ab3bf0a372ed15cddac09b32556c31c6f",
+      "account": "复旦环境人",
+      "published_at": "2026-12-13T09:01:02+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247510029-1",
+      "title": "讲座预告 | 大气与海洋科学系一周学术报告一览(2026.12.14-12.18)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247510029&idx=1&sn=65025f89ef97a0a6c1101695bdfe4fd4&chksm=c00b2f858fd4be83e602f4ec1a5049fbefb17dbbf2ad49be410290e6fae72b68a727a808bdf0",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-13T09:00:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzYyMzE5MDE4MA==-2247485193-1",
+      "title": "循八卦哲思,串中医脉络|中医药基础复习讲座回顾",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYyMzE5MDE4MA==&mid=2247485193&idx=1&sn=0a9ac1e30abee39f938d62aea49c5b81&chksm=feaa8110714464eebaab362a412e3b991e3bbe765daecbf283dc7a8b2ab69cc3177776f3eefa",
+      "account": "FDUAim",
+      "published_at": "2026-12-13T08:11:31+08:00",
+      "is_activity": false
     },
     {
       "article_key": "id:Mzg3Njk3MjExNA==-2247493345-1",
@@ -1187,6 +4331,30 @@
       "is_activity": true
     },
     {
+      "article_key": "id:Mzg3Njk3MjExNA==-2247493315-1",
+      "title": "复旦生科院这些课程获2026年度上海高校市级重点课程立项",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Njk3MjExNA==&mid=2247493315&idx=1&sn=876bff6abbce04c21ddf63455b59a88f&chksm=ce9d0b189ae09827d952e0234a05e6d8666427636c80668bfd91348dc4cb79d8464cd5de9bf8",
+      "account": "复旦大学生命科学学院",
+      "published_at": "2026-12-11T17:05:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326902-2",
+      "title": "孩子发烧,要立刻吃退烧药吗?麻醉科疼痛治疗,打针前要注意什么?播下周预告12.14-18",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326902&idx=2&sn=eff4b9980dbe1f30cd14593bb1871f06&chksm=8dc92ccc019e1853991c3f8cd21d7206c2b138576912506fc2549c82b563292314da665d967e",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-11T16:40:17+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326902-1",
+      "title": "华山医院刘继勇与吴文育团队合作构建NK细胞载药平台,探索黑色素瘤分级靶向递药与化学免疫协同治疗新策略丨华山科研",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326902&idx=1&sn=cf2f50f75131933321559231e0570653&chksm=8de643526bf7e58bdfefd112abcf93f0fe4b4c22a21d3e57163ebba2f0780245d262f5e120bf",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-11T16:40:17+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzAwNjA1ODE4Mw==-2651925839-2",
       "title": "九秩凯歌传薪火,师生一德赴新程|纪念“一二·九”运动主题歌会纪念册内容放送!",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925839&idx=2&sn=6765d0954dd8e1406b57029a8c4c74ce&chksm=81805d240f91b681783767be2cbb11fe2c891ec75ff433edae8a2fb12a6cea48afd17ded874e",
@@ -1211,6 +4379,22 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzUzNzY1NTc0OQ==-2247493350-1",
+      "title": "微电子学院举办青年人才成长座谈会 共话人才项目申报与职业发展规划",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzNzY1NTc0OQ==&mid=2247493350&idx=1&sn=833e8941fb2b9c6ee915d6d9e90dc21b&chksm=fb51383cb8251d4fc4c38fc78db5b0921a1393cb141021749b5815b50a845d1f8987fcbca9b7",
+      "account": "复旦大学微电子学院",
+      "published_at": "2026-12-11T15:27:13+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506706-1",
+      "title": "12.31-1.3重装千八|新的一年继续拉练!",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf2c2a03eb28ac9de4061783dae6599de4b29ee1cb4e56b8e9ff86b75e2a2e0026ae0fb453fe",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-11T14:53:26+08:00",
+      "is_activity": true
+    },
+    {
       "article_key": "id:MjM5MTg1MjgyOA==-2451850424-2",
       "title": "听心声,焕新味!食堂满意度调研进行中,你的美食心愿写了吗?",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTg1MjgyOA==&mid=2451850424&idx=2&sn=4260f869a8477005ad853972a54acf4d&chksm=b0dace445f650f1e06271a42505559a3ff22ef61da5fc7c07d20f3825e061b9874b233c94521",
@@ -1224,6 +4408,14 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjM5Mjk3OA==&mid=2651501591&idx=1&sn=346dd21c5efc44dc7fc4a6defde219bc&chksm=856a1a0fbfef7f72a33645cbfa0b50a24bd9df9db92c48fd3d0012658c9dee31ffdcd61b771f",
       "account": "复旦北方社笑友会",
       "published_at": "2026-12-11T12:39:33+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI3NTcxNDI2Mg==-2247501136-1",
+      "title": "复旦大学基础医学院举办2026基础医学教育教学研讨会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTcxNDI2Mg==&mid=2247501136&idx=1&sn=926a9bae2c6fc3a1c6ac6b1e3b652165&chksm=ea54303ae71189a03dc5b47bce820334886402c69ed5763183dff5535e071adcd8efeb638c82",
+      "account": "复旦大学基础医学院",
+      "published_at": "2026-12-11T10:49:08+08:00",
       "is_activity": false
     },
     {
@@ -1256,6 +4448,22 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745597&idx=1&sn=2c95ebec67a2d2c006642b1f63a1a4af&chksm=89ce314ed88324f8cf4bde76385bb7519233a827a13b4901e0365840600b696ce299c499bea6",
       "account": "复旦上医",
       "published_at": "2026-12-11T08:12:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkxNjI4ODk0Nw==-2247499233-1",
+      "title": "预告 | 第六届复旦大学教育研究国际博士生论坛即将召开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNjI4ODk0Nw==&mid=2247499233&idx=1&sn=f20ce2a5785742a4941da30cafba487c&chksm=c0e565149ca2185d7ae7f9a46a6bf0557507393862f3d39c018ae810c9bd7c0eef1df2844915",
+      "account": "复旦大学高等教育研究所",
+      "published_at": "2026-12-11T08:00:37+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzkzNDk1MDYzNQ==-2247484380-1",
+      "title": "解码天空,拥抱阴晴——“解码天空”天气经验分享沙龙成功举办",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNDk1MDYzNQ==&mid=2247484380&idx=1&sn=600d0702ca56de9b3a54b2cc08155fbc&chksm=c337485d705e34e157e593c08431ace2b032e85ffc92bfe45d8e2f7edcfcd62b86f41c53b901",
+      "account": "旦问风云",
+      "published_at": "2026-12-10T21:16:11+08:00",
       "is_activity": false
     },
     {
@@ -1299,6 +4507,22 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzA5MzA5MjgwMA==-2651215201-1",
+      "title": "牙防·科普丨智齿一定要拔吗?",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzA5MjgwMA==&mid=2651215201&idx=1&sn=8072a6b3c5641534b7ca7c9cc0a128bc&chksm=8af2ba9c24b743af8df0752c17a8f8e5ea71498215a30f3c76220d6086b385bcf90dce6e0f49",
+      "account": "上海市口腔医院 复旦口腔",
+      "published_at": "2026-12-10T19:56:28+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707329-1",
+      "title": "Save the Date!2027FISF校友新春大会已定档!丨校友",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707329&idx=1&sn=4cd71fb12510bfcf2dc5b5d72b5c7ace&chksm=eb3b2ab660a06d6bdc428014acc3d7c3826df180696f12b6475a1a3c27dadaef818385299a17",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-10T18:10:30+08:00",
+      "is_activity": true
+    },
+    {
       "article_key": "id:MzA5MjQ4NTYzOQ==-2649657370-1",
       "title": "问道苍穹丨人类为什么要奔向月球?",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjQ4NTYzOQ==&mid=2649657370&idx=1&sn=483ce84a4c5e93c9bc336d49b8e4383b&chksm=896e5f97169154f857ccb188595b4a3e0933c03fe48573498f0eadd92f7a49a91a7c03a5d799",
@@ -1312,6 +4536,30 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTQ5Mjc4Ng==&mid=2247502602&idx=1&sn=fc3425385c51f97950bc1b2b72021647&chksm=eb849b3b53958e9eb9ca489b4775e269182d4269bd10b50b8217a7c9c48a1da3e278f9cfcbd7",
       "account": "复旦大学广播台",
       "published_at": "2026-12-10T18:00:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3Njk3MjExNA==-2247493303-1",
+      "title": "生命科学学院2027年博士研究生招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Njk3MjExNA==&mid=2247493303&idx=1&sn=33610e51824386a2e1fdb2ab8812a282&chksm=ce9f00d7a669dd2e7c4b61478c18bd4cc403329ff15bc74609bc27c7851b9a0608ae6ea32527",
+      "account": "复旦大学生命科学学院",
+      "published_at": "2026-12-10T17:41:14+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg5MjQyNjU5NQ==-2247510514-2",
+      "title": "讲座预告 | 论习近平法治思想中的人权观:以《摘编》为例",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510514&idx=2&sn=838b12f874c1803a28c6bd7aa3f095b8&chksm=c192b11bf7efd3ff8d9f0ceaaeed2d1f6ec8cc5c1c20630b9bcb0eebac84e12834d89303922b",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-10T17:40:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI2Mjg4NTA3Mw==-2247535476-1",
+      "title": "复旦大学中国语言文学系2027年博士研究生招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2Mjg4NTA3Mw==&mid=2247535476&idx=1&sn=6b60dae527a0e5c49dbc163daed678e7&chksm=eb94069ff429729e39d09fc53151eb59ef1553fea96dcef622337a20651b3871565d3493deca",
+      "account": "复旦中文",
+      "published_at": "2026-12-10T15:00:36+08:00",
       "is_activity": false
     },
     {
@@ -1355,6 +4603,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:Mzk4ODIwNjM1MA==-2247492638-1",
+      "title": "复旦大学智能机器人与先进制造创新学院2027年博士研究生招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk4ODIwNjM1MA==&mid=2247492638&idx=1&sn=946f859495daca8129c4a31a16e1b14d&chksm=c4f6aa6799244c4d7429004fe5cf6f06c0f66a7a29090dee8c2118ceef59df13b8352ae33349",
+      "account": "智能机器人与先进制造创新学院",
+      "published_at": "2026-12-10T13:22:56+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzAwNjA1ODE4Mw==-2651925830-1",
       "title": "声动山河!“一二·九”主题教育系列活动圆满落幕",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925830&idx=1&sn=f7ec179e801ec90c07f3a2c728479895&chksm=8158c32a1b12537d54414b6dcdc6bcc39da1aa5be6ba6f9df31e1c3e5bb867c14578eb490090",
@@ -1385,6 +4641,22 @@
       "account": "复旦大学计算与智能创新学院",
       "published_at": "2026-12-10T10:00:00+08:00",
       "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506697-1",
+      "title": "12.20 轻装米堆山半日线|把冬至前的最后一抹橘子海,装进半天里",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506697&idx=1&sn=554bb97267734ce0cfdb94d314e883dc&chksm=cf551953365361ea76c7b68f394c949b33b9ff778bbd56816bde066800c1eca873ad50ca68e8",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-10T09:01:19+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzkyODk5OTQ1Ng==-2247486726-1",
+      "title": "活动报名| 【螺光嵌彩 · 钿拾芳华】非遗螺钿体验",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyODk5OTQ1Ng==&mid=2247486726&idx=1&sn=d487d533492a2720711f62bc8d5dab8d&chksm=c3ca8db2e41c54af43955fac9eceb821f5e3f53b89566242cfd00a145c44ebaa0e36aecb400e",
+      "account": "复旦大学非遗传承社",
+      "published_at": "2026-12-10T09:00:26+08:00",
+      "is_activity": true
     },
     {
       "article_key": "id:MjM5ODQ3MjI4MQ==-2649666346-5",
@@ -1419,6 +4691,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzU4MTQ4NDA0NQ==-2247494986-1",
+      "title": "共享太空数据,协同科技创新——澜湄太空观测与技术应用论坛在腾冲举行",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4MTQ4NDA0NQ==&mid=2247494986&idx=1&sn=15e14066731ff562272cac883bab9926&chksm=fcf2faa72f09f2fd63e900721203b3274ae53b7364f33ad0656221635af0b6137c86ef0a1ffd",
+      "account": "旦核旦微",
+      "published_at": "2026-12-09T22:14:32+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzA5MTM5NjYzMA==-2650745561-1",
       "title": "复旦上医党委中心组举行深入学习贯彻党的二十届五中全会精神专题研讨",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745561&idx=1&sn=38e921f23c333b557c736d93c8747f98&chksm=89123d6f61debd35494befb3c834ab460e51c8898c5074f630baac7511044c23c36beea97440",
@@ -1443,11 +4723,35 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707309-3",
+      "title": "China in Three Chapters——What Has Brought Me Back Here Time and Again丨EMF",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707309&idx=3&sn=a8d2c98c7f56e131e9f1a39cb8fa6379&chksm=eb4b76791f61712835a4d2bcea79ee217c1b0b0c33a83520391a34e2a66743e1f18a81f2f529",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-09T18:10:23+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzA5MjQ4NTYzOQ==-2649657237-1",
       "title": "科普丨步入太空:载人航天与太空生存",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5MjQ4NTYzOQ==&mid=2649657237&idx=1&sn=d9dc2552240610b0b98cafda7fc6b8fa&chksm=89b4e02a553f9b091b3214502767e6e4d7d931118143974c73b7a02e781496976911497e2774",
       "account": "复旦天协",
       "published_at": "2026-12-09T18:01:53+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247509987-1",
+      "title": "AISUS+中非合作推进会在复旦大学召开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247509987&idx=1&sn=2008812930ab438cd596e64186bf4d20&chksm=c0865e1d6f2f9ca930079979f0c75927974ada992ae9533688324c590019048250f9746b2b8a",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-09T17:37:47+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg5MjQyNjU5NQ==-2247510503-1",
+      "title": "复旦大学法学院2027年博士研究生(含法学、法律)招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510503&idx=1&sn=1a20bce8b3d2e013f8c96c8fb76a4fe4&chksm=c1848f0319d3407f90105d14139c98a015697b164169d2a580afbad550b3dc94fdb8117cf7c8",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-09T17:01:33+08:00",
       "is_activity": false
     },
     {
@@ -1467,11 +4771,27 @@
       "is_activity": false
     },
     {
+      "article_key": "id:Mzk5MDMyMDU3Mg==-2247488577-1",
+      "title": "笃学问道・医工致远|2026年复旦大学生物医学工程与技术创新学院研究生学术论坛顺利举办",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk5MDMyMDU3Mg==&mid=2247488577&idx=1&sn=18f3406dcc62e32a4c1f90526cce5a6b&chksm=c42312caa8c2a2aecfde0a8246a552585214c32c52a1f7fc93ac08ca0183f0e30c7b05dbec79",
+      "account": "生物医学工程与技术创新学院",
+      "published_at": "2026-12-09T15:55:30+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzI3NTcxNDI2Mg==-2247501112-1",
       "title": "Cell Reports | 复旦大学基础医学院孟丹团队揭示MRG15协调糖代谢促进心肌梗死后心脏再生的新机制",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTcxNDI2Mg==&mid=2247501112&idx=1&sn=5dc4e533f36d553c6f40029bb4a79838&chksm=eadd87094eea5efcdf2461a939c2cf4175f6db8bdceb8d300ac059ad61581f5c819d01cd7787",
       "account": "复旦大学基础医学院",
       "published_at": "2026-12-09T15:33:05+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4MzU0MjU4NQ==-2650812815-1",
+      "title": "九秩凯歌传薪火,师生一德赴新程|经济学院代表队荣获复旦大学2026年“一二·九”主题歌会银奖!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzU0MjU4NQ==&mid=2650812815&idx=1&sn=a53e2f66dc0578b5bcbf056548d8ade5&chksm=85220a7b6ede11d9c02c424a8b04bb57172bcc56bae735d03c78ac0d4125cac6b97ed3897c7c",
+      "account": "复旦大学经济学院",
+      "published_at": "2026-12-09T15:17:24+08:00",
       "is_activity": false
     },
     {
@@ -1483,12 +4803,36 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzY4NzI0NTIyMA==-2247484226-1",
+      "title": "复旦大学生物技术学院2027年博士研究生招生 “申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY4NzI0NTIyMA==&mid=2247484226&idx=1&sn=0972235604660a7f098ba4475bb8b41a&chksm=f20d09e9a82a3bf2729e52b938ca7c717b29cb092c1d182d0dc64ecbe8dd83680d8449ea04ce",
+      "account": "复旦大学生物技术学院",
+      "published_at": "2026-12-09T14:04:57+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MjM5OTAzNzg0MA==-2650642301-1",
       "title": "直面深度老龄化,探索“余裕人生”新解 | 复旦管院·兴动ESG大讲堂",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAzNzg0MA==&mid=2650642301&idx=1&sn=ff591c6418ee8f75cccb7f3989192f33&chksm=bf10f3c2257fc762733dbe0e5cbfa754a49221bb6a840a259fc55bf6b0d554d7d2e674183e09",
       "account": "复旦管院",
       "published_at": "2026-12-09T11:29:09+08:00",
       "is_activity": false
+    },
+    {
+      "article_key": "id:MzUxODA3Mzk1Mg==-2247510611-1",
+      "title": "上海市有机固废污染控制与资源化专业技术服务平台第七次专家委员会会议在复旦召开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510611&idx=1&sn=8e297787d7742d1f2c4562b69d24cc2e&chksm=f8686dc6504c61a052a9fd749d1d6f6e8ce03374dcfed175044ca6d90aba38100657506095d7",
+      "account": "复旦环境人",
+      "published_at": "2026-12-09T09:19:04+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkzNDk1MDYzNQ==-2247484367-1",
+      "title": "预告|河流的时间:苏州河与上海的现代变迁",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNDk1MDYzNQ==&mid=2247484367&idx=1&sn=b45ac77f3f5e2454f19a7e7110ccbc74&chksm=c310cbed7c93ee969c19414022b8a1371c6575fc40f065a56251d7fecbcf1e88cbd6e159d535",
+      "account": "旦问风云",
+      "published_at": "2026-12-08T21:05:53+08:00",
+      "is_activity": true
     },
     {
       "article_key": "id:MzA3OTI1MTEwMA==-2650804582-3",
@@ -1523,6 +4867,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:MzI1ODkzODgzOA==-2247707258-1",
+      "title": "复旦大学国际金融学院2027年金融科技博士(普通招考)报名即将启动丨PHD",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707258&idx=1&sn=9a11701aed77c7f9d6e369d1ab97fe87&chksm=ebb0411ee81114450479e797551d74968427162d107566f7831f43f5dbefeeff841337c6873f",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-08T18:05:21+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzAwNjA1ODE4Mw==-2651925771-1",
       "title": "全国荣誉+1!复旦这个团队入选",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925771&idx=1&sn=68409876ee3b8501ef812548c431d656&chksm=8150fb9e89eaffc0385d40ec7e118ac55a384a7412af3a4b76f468784c270af06875196425a5",
@@ -1539,11 +4891,51 @@
       "is_activity": false
     },
     {
+      "article_key": "id:Mzg2MjU2NjM1NQ==-2247499100-1",
+      "title": "寒假实践招募丨红韵赣乡守初心,潮起海南启新局",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2MjU2NjM1NQ==&mid=2247499100&idx=1&sn=5021477e9a8dee4189540432fb93a109&chksm=cfc7e6b3e4b4a16c12fd3e1d20d2f2f9b1a579f7e73f658840e3914ca3a941f79ec383ae7c73",
+      "account": "FDU舆图社",
+      "published_at": "2026-12-08T13:01:16+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247509979-2",
+      "title": "AAS:基于AI模型开展台风长时段目标观测改进台风预报",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247509979&idx=2&sn=1568eaeeca8bdbeffc1ace1107de0e74&chksm=c04bf219f5aac3698310c75b5e9aa4b096f63403b4449451b2c63ae26a1b3e7f68085876b178",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-08T11:24:26+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247509979-1",
+      "title": "【“丁”咚贺岁,“未”蓝迎春】元旦晚会节目征集",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247509979&idx=1&sn=f37965bbd52069c1619759975e63a531&chksm=c0413e48f3cc2ba10aba563337b51fee6b7b934d5a9091584934b46a56ef9090de5069f8dbcc",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-08T11:24:26+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzUxODA3Mzk1Mg==-2247510601-1",
+      "title": "复旦大学环境科学与工程系2027年博士研究生招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510601&idx=1&sn=ef822506cdac19007228c9741dd993af&chksm=f8ae0bedcbc4253972b2957518c1852c5aa727e2993d0716d6ebcd8a381d76a3fe2490fc7038",
+      "account": "复旦环境人",
+      "published_at": "2026-12-08T11:14:33+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzA5MTM5NjYzMA==-2650745524-1",
       "title": "全国青年文明号名单公布!复旦上医这个团队入选",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745524&idx=1&sn=b861e27fb0c9e9f1b46031645faa9e48&chksm=890e890e147da8fc0ec22fcac8a155d5255ac9fe8a7602fe686e396e0542adb01a3ccbf46d84",
       "account": "复旦上医",
       "published_at": "2026-12-08T09:31:41+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzU3NzUxNzkzMQ==-2247505346-1",
+      "title": "复旦大学优秀博士学位论文系列专题第四十七期:社会发展与公共政策学院谢永祥",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3NzUxNzkzMQ==&mid=2247505346&idx=1&sn=94ea0aa5ba0f5e9cf87e8bd3ef787cff&chksm=fcd4a9a9a2d65d53ac3f1ede72d98b0c5f3477617ffcea4efd143f7331c10e9e91e4b13e3ff2",
+      "account": "复旦大学社会发展与公共政策学院",
+      "published_at": "2026-12-08T09:02:16+08:00",
       "is_activity": false
     },
     {
@@ -1571,6 +4963,46 @@
       "is_activity": true
     },
     {
+      "article_key": "id:MzkyNTYxMjcyNg==-2247483923-1",
+      "title": "冬日调香丨以香为媒·与心相遇,冬日调香活动回顾",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNTYxMjcyNg==&mid=2247483923&idx=1&sn=e8bc0d5cd050532eaf73094cc4c7ac45&chksm=c0258396883fbc09eb3a2909cbaee24369e53c160cb96da0f1f0fc4b09fbe7ce465487df9ff5",
+      "account": "香韵雅集社团",
+      "published_at": "2026-12-07T19:00:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5MzA5MjgwMA==-2651215173-2",
+      "title": "文化丨复旦口腔在“一二·九”歌会荣获小合唱优胜奖",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzA5MjgwMA==&mid=2651215173&idx=2&sn=e7500d9b0fabdc6de9bb61532e2b1dfb&chksm=8a158bf11a0f96fad4f09eea188a4627874215f9ecf9b8cd9a3bbcfdf228c350caef4a5d8559",
+      "account": "上海市口腔医院 复旦口腔",
+      "published_at": "2026-12-07T17:06:44+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5NDIxNDQxMQ==-2247499869-1",
+      "title": "复旦大学马克思主义学院2027年博士研究生招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDIxNDQxMQ==&mid=2247499869&idx=1&sn=d8182bb7c1c13826d7323ab7a2e19952&chksm=91d3bc1b3f27cd49a2da697fa798fac0b6d70386e2781966b21caed37ad8b6fb58e1eeaea8eb",
+      "account": "复旦马院",
+      "published_at": "2026-12-07T16:02:13+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506677-1",
+      "title": "12.31-1.3 元旦河南|去中原看雪跨年吧",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506677&idx=1&sn=f0072cbd60122675efc93595cde2586a&chksm=cfda1fb0151e07f4a90a5619380b94bda653dd604804e877c70f8f1af706d744768026badb29",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-07T15:51:43+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MzA4MzU0MjU4NQ==-2650812776-1",
+      "title": "复旦大学经济学院2027年博士研究生招生“申请-考核”制选拔办法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MzU0MjU4NQ==&mid=2650812776&idx=1&sn=8f102fdd02a178bbe558ecdf87fec76d&chksm=853f452cebef5d29c0a1e95023d7b8d812ac4b6bfd8c0ee51306af6e26fd6f6e07869e3800a0",
+      "account": "复旦大学经济学院",
+      "published_at": "2026-12-07T15:13:10+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzU3MzEwNTkxOQ==-2247497590-1",
       "title": "【“弘学撷影”系列报道之一】智汇皖北蓄才力 问道复旦启新思 | 皖北地区人才引领高质量发展专题培训班在复旦大学圆满收官",
       "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkxOQ==&mid=2247497590&idx=1&sn=82fa63eff9d0ec4cff0e749468368fd5&chksm=fddf867fc8bbab8454e703ccf48207b2f15aa7f8aea1d78d1a9f7117052f472189aa63ad1e2c",
@@ -1592,6 +5024,190 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjE3NTI4NQ==&mid=2247484994&idx=1&sn=1b324ac6fd61a81da5089d9dd0678a1d&chksm=f50e97ddae5e92ff739cf60a6f0b65a968af1c2e1a8e5074e9a28c5cad35f1f542b8bbe61999",
       "account": "复旦大学学生科协",
       "published_at": "2026-12-07T09:01:03+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NjY4NTQxNg==-2651597682-1",
+      "title": "讲座预告|Tiziana Lippiello:The Introduction of Chinese Philosophy to Europe",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597682&idx=1&sn=4a43222f2c6e3d87f443e2906afb5944&chksm=858f927125afadbf11b7ce783f1080d275d168243ed81aa4e3218d1cf3ca7965c330a663d6ef",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-06T20:39:48+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:MjM5OTAwNjIzNw==-2649299624-1",
+      "title": "本草心社2026年秋季自然教育系列活动回顾",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAwNjIzNw==&mid=2649299624&idx=1&sn=4ee620a6466cfb0a8a71a0aa048ac58a&chksm=bfff2f3aca020bf95279734c2c0306edfd272d6c050b34885f4f8a790bf61690a3c8defdfd15",
+      "account": "本草心",
+      "published_at": "2026-12-06T17:47:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg5MjQyNjU5NQ==-2247510435-1",
+      "title": "讲座预告 | 人工智能等新技术赋能数字法院建设的实践与探索",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510435&idx=1&sn=c8830226b3937b00f0911160b606226d&chksm=c19232e670f0313244c1a9dec06c175f73f8a3e081c48db27aa0a1df8c80ae5a03ac2621a158",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-06T17:00:58+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MjM5OTAzNzg0MA==-2650642102-1",
+      "title": "见证此刻荣耀,共赴下一个未来|复旦管院2025年度校友",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAzNzg0MA==&mid=2650642102&idx=1&sn=0eee10881fb6f1b4221b6b3531fdd442&chksm=bfa3fa9057d6166944ed95fe8b8f368386813a6125c88856413eb5c221204f96ddaeac52af7c",
+      "account": "复旦管院",
+      "published_at": "2026-12-06T12:04:56+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA3OTI1MTEwMA==-2650804541-1",
+      "title": "热血聚江湾,球场竞巅峰丨第四届“江湾杯”3v3篮球赛圆满落幕!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804541&idx=1&sn=0085b45b1881a9d2e01cb7d4c2b70c7a&chksm=85f79b1ccadc4ab418e8d65b52c3baf0622640612bcca121505328987466738b2bd9855bc5bd",
+      "account": "计苑菁英",
+      "published_at": "2026-12-05T18:21:08+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5MTM5NjYzMA==-2650745471-1",
+      "title": "复旦上医学习贯彻党的二十届五中全会精神研讨班开班",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745471&idx=1&sn=57176e4f934c3e2361dc5e71045f6f89&chksm=89d8b196954255f378cd4057f61d08b625da6f66aaf6678ca75ad69180ad721088a04c665114",
+      "account": "复旦上医",
+      "published_at": "2026-12-05T15:08:10+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkxNDU5Nzc0MQ==-2247509873-1",
+      "title": "金融气象学术研讨会在沪召开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247509873&idx=1&sn=2adef75bb4c9704e737e5073b8907536&chksm=c0b26c208f5ed185d14baaa31131d0b618958c8f910e8f2b380f4e4b6f3685426a71a2f0a189",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-05T09:00:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzUxODA3Mzk1Mg==-2247510596-1",
+      "title": "世界土壤日|守护脚下沃土,共育丰收希望",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510596&idx=1&sn=bb81059ba61474f6771e9f93b53de3c3&chksm=f8f9610885c76c1b761cca1a8705d99c79f240b3f0351df1926199a6400d6767fda79cd101e0",
+      "account": "复旦环境人",
+      "published_at": "2026-12-05T09:00:19+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzUzMDQxNzQyOQ==-2247486278-1",
+      "title": "招聘&宣讲公告|上海检察机关虚位以待,期待你来",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzMDQxNzQyOQ==&mid=2247486278&idx=1&sn=556a14a06f72f30bb2280df836e2082b&chksm=fb18d7b313153af5f294b859eb02b9cd65e6f63b37a5bd43038f763eeaee007c77c4544083c6",
+      "account": "FDU法律实践协会",
+      "published_at": "2026-12-04T22:43:36+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzUxODc1ODU5Ng==-2247534603-2",
+      "title": "聚焦金刚石量子技术!华威大学马克・牛顿教授一行来访复旦未来信息创新学院",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODc1ODU5Ng==&mid=2247534603&idx=2&sn=40cf85cb9e8fdf03cfed48fbac71987e&chksm=f8acc9f8821ec64bc7bdb71732e787f75067edde10df6a90e81563c0c86ba38e9f97a7633fb0",
+      "account": "复旦大学未来信息创新学院",
+      "published_at": "2026-12-04T17:11:13+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzUxODc1ODU5Ng==-2247534603-1",
+      "title": "祝贺!未来信息创新学院获2026年度中国青年科技创新“揭榜挂帅” 全国一等奖",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxODc1ODU5Ng==&mid=2247534603&idx=1&sn=e8d5b86888fac47e34e4044616e467f7&chksm=f8ad53e25dfa50278e0736e172a91d4ee2bd59fe4182fe53b178c5923a70765545b32d176ec7",
+      "account": "复旦大学未来信息创新学院",
+      "published_at": "2026-12-04T17:11:13+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA3OTI1MTEwMA==-2650804535-1",
+      "title": "数智启思,文脉新生丨“数字人文:技术与人文的结合”跨学科团课回顾",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804535&idx=1&sn=59e958d1682ce7e3beb03e22a8f03ea3&chksm=856570abf7578d9842247cd750a6ad08d60fa6df0cae7952d2c3f8e05b007372d81d098cf62d",
+      "account": "计苑菁英",
+      "published_at": "2026-12-04T13:16:19+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzcwNjE3NTI4NQ==-2247484976-1",
+      "title": "倒计时1天|复旦大学学生科学技术协会第二次代表大会即将召开",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjE3NTI4NQ==&mid=2247484976&idx=1&sn=c523f5b5de8855b1bca570ee2965df43&chksm=f5c5121ff5a69b9c89cac6d818b7829f682594a5c16adc264129d5c023cd4ea67712e65f18de",
+      "account": "复旦大学学生科协",
+      "published_at": "2026-12-04T10:31:21+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:Mzk5MDMyMDU3Mg==-2247488426-1",
+      "title": "荣耀加冕|生物医学工程与技术创新学院女排勇夺2026年复旦大学排球院系杯冠军!",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk5MDMyMDU3Mg==&mid=2247488426&idx=1&sn=bf334630b434d1806c5ae6ba94801907&chksm=c4654c42c4cd30ed2c4382bd6a83aa56634b2cc595cba1371b7f8c7b4f224c6057fef1cdfae4",
+      "account": "生物医学工程与技术创新学院",
+      "published_at": "2026-12-04T09:53:15+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326754-1",
+      "title": "2027年度复旦大学附属华山医院招聘启事",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326754&idx=1&sn=69878b841842978cb51c7ca5e6f6d832&chksm=8dc3ac47c7c5ad6e40f972536a7b8e6bb2d11cbd96a8c4ffb19f05b9f5b16abdb4336016e7a2",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-03T19:26:05+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:Mzg3MjU5NDEzNg==-2247506667-1",
+      "title": "枸杞岛人物志|海港仍在潮声深处",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506667&idx=1&sn=77736de6b7e3b2f66705e42e7f519bbc&chksm=cff0633be846077f7f734c3ea187b70348be7913b33e59888db1571588ced57bae4ef53b946b",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-03T16:28:02+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA4NDA0MjY2Mw==-2650775304-1",
+      "title": "九秩薪火·挺进决赛丨计算与智能创新学院“一二·九”歌会晋级喜报与排练纪实",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDA0MjY2Mw==&mid=2650775304&idx=1&sn=9d8bf97c05bdd27ed4b0f501658ec71a&chksm=8645fa4e877fdc0629f63b2aa205871da50e54eb27d39727d7e39404655720f082fb7cc4ce09",
+      "account": "复旦大学计算与智能创新学院",
+      "published_at": "2026-12-03T13:23:30+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI2NTQ5Mjc4Ng==-2247502554-1",
+      "title": "圆桌派丨“搭子社交”——社交关系正在被“功能化”吗",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTQ5Mjc4Ng==&mid=2247502554&idx=1&sn=bfd636a05b51542b23a146614441016a&chksm=ebebd38ba7ebd9b41c18a11f60527b4a0609aba41fadfbccb640864c5fe84d2864c11d0bb65d",
+      "account": "复旦大学广播台",
+      "published_at": "2026-12-03T10:33:47+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzIwMTE0MzU5NA==-2671326712-1",
+      "title": "华山医院神外与护理团队研发AI-XR神经重症模拟训练平台,助力年轻医护胜任岗位",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326712&idx=1&sn=6a45a7df453de81a5c2739eac476686f&chksm=8deda2297dc7d20fefe04843d672ec279c0f116d96a54612ffc75f8d48cb642e00aa7d70c8e7",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-02T17:48:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzA5MTM5NjYzMA==-2650745368-1",
+      "title": "接棒!复旦上医将举办U21 HSG年会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTM5NjYzMA==&mid=2650745368&idx=1&sn=2d635a0a9128a9696e21d568c4f99c9e&chksm=89ebfd4ac01ce8499d6587a38895b361e49f556c3219573f8b57fbb69e678ae5ea3b9916bde4",
+      "account": "复旦上医",
+      "published_at": "2026-12-02T08:00:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzkwOTUxODA3Mg==-2247486049-1",
+      "title": "2026商高联联盟杯总决赛圆满落幕,复E高协载誉而归!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwOTUxODA3Mg==&mid=2247486049&idx=1&sn=769ece841e56842d67082f928d32e423&chksm=c0ed917c522df45052caa16cf29754b3c76bdd93a29c541ba667419a3b583f455f16d8fee989",
+      "account": "复E高协",
+      "published_at": "2026-12-01T18:15:01+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI3NTcxNDI2Mg==-2247501084-1",
+      "title": "医脉传薪火,青春启新章|复旦大学基础医学院第三十九届学术文化节闭幕式圆满举行",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTcxNDI2Mg==&mid=2247501084&idx=1&sn=595ac0c6b07ece7e9c686e4ea9b4f881&chksm=ea6db8b9814e0169af5cdd50755c17f1c5f678eefa4366db12b662921f632fd6a57b4f1f4319",
+      "account": "复旦大学基础医学院",
+      "published_at": "2026-12-01T17:16:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:MzI5OTYyOTU5NA==-2247489016-1",
+      "title": "复旦优秀作业 | 赎罪券商:矛盾的平衡与意识的深渊",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5OTYyOTU5NA==&mid=2247489016&idx=1&sn=9a775d6419fec71f4934b1af0260a192&chksm=ed510c11aa9290411839ca21f20c4a69b7cea4731a955875ddfc87ebaffaac72c26275d90a33",
+      "account": "复旦文理学社",
+      "published_at": "2026-12-01T11:41:30+08:00",
       "is_activity": false
     },
     {
@@ -2152,8 +5768,179 @@
   },
   "groups": [
     {
+      "title": "⏰ 3 天内截止",
+      "events": [
+        {
+          "article_key": "id:MzUxODA3Mzk1Mg==-2247510650-1",
+          "manual_edited": false,
+          "title": "情暖冬至，师生共品饺香",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODA3Mzk1Mg==&mid=2247510650&idx=1&sn=d5c8e62256225b5a7062f1b970cb3700&chksm=f8757bbcb466ad47fb3ce0cfe5182f7c99670e799b76ac84bb2dc652118a96eba3024776e1e6",
+          "category": "其他",
+          "discipline": "综合",
+          "start_text": "12月19日（周六）15:00",
+          "start_at": "2026-12-19T15:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "报名截止时间12月17日周四下午15：00",
+          "deadline": "2026-12-17",
+          "location": "旦苑食堂一楼餐厅",
+          "registration_url": "",
+          "registration_method": "扫描下方二维码，填写问卷",
+          "fee": "未注明",
+          "organizer": "环境科学与工程系",
+          "audience": "老师和同学们",
+          "departments": [
+            "环境科学与工程系"
+          ],
+          "summary": "环境科学与工程系邀请师生12月19日在旦苑食堂包饺子、参与冬至趣味问答，需扫码问卷报名。",
+          "sources": [
+            "复旦环境人"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "review_status": "approved",
+          "review_reason": "原文明确为面向师生的冬至包饺子活动，时间、地点、报名方式与截止时间均有依据，字段准确。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666692-2",
+          "manual_edited": true,
+          "title": "一年一度，冬至一起包饺子",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666692&idx=2&sn=4d55950a2bb550796ecfe61bfafe7a03&chksm=bfa7b6c7e836750166eaa4d4ddbe8826a1ba4aa46944c9827a828790af5e09430f9f073ba591",
+          "category": "其他",
+          "discipline": "理工",
+          "start_text": "时间：12月22日（周二）晚 第一场：18:00—19:00",
+          "start_at": "2026-12-22T18:00:00+08:00",
+          "end_at": "2026-12-22T20:00:00+08:00",
+          "end_text": "第二场：19:00—20:00",
+          "deadline_text": "请大家在2026年12月20日前扫描下方二维码报名活动",
+          "deadline": "2026-12-20",
+          "location": "本部旦苑食堂一楼",
+          "registration_url": "",
+          "registration_method": "扫码",
+          "fee": "未注明",
+          "organizer": "",
+          "audience": "师生",
+          "departments": [
+            "数学科学学院"
+          ],
+          "summary": "数学科学学院冬至包饺子活动，12月22日晚在旦苑食堂一楼分两场举行，12月20日前扫码报名。",
+          "sources": [
+            "复旦大数院帝国"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为可报名活动，但原文未明确主办院系，organizer与departments需人工复核。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "理工"
+            ]
+          }
+        },
+        {
+          "article_key": "id:MzkxNDU5Nzc0MQ==-2247509979-1",
+          "manual_edited": false,
+          "title": "“丁”咚贺岁，“未”蓝迎春 元旦晚会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247509979&idx=1&sn=f37965bbd52069c1619759975e63a531&chksm=c0413e48f3cc2ba10aba563337b51fee6b7b934d5a9091584934b46a56ef9090de5069f8dbcc",
+          "category": "演出",
+          "discipline": "理工",
+          "start_text": "2026年12月28日 18:30",
+          "start_at": "2026-12-28T18:30:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "2026年12月20日（节目/主持人）；2026年12月22日（观众）",
+          "deadline": "2026-12-20",
+          "location": "复旦大学江湾校区图书馆报告厅",
+          "registration_url": "",
+          "registration_method": "扫描二维码填写信息报名",
+          "fee": "",
+          "organizer": "大气与海洋科学系",
+          "audience": "大气与海洋科学系全体师生及家属",
+          "departments": [
+            "大气与海洋科学系"
+          ],
+          "summary": "大气与海洋科学系元旦晚会面向本系师生及家属征集节目、招募主持人并开放观众报名。",
+          "sources": [
+            "和风沐雨光华复旦"
+          ],
+          "confidence": 0.8,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认是元旦晚会节目征集与观众报名活动；截止时间应为12月20日（节目/主持）与12月22日（观众），学科归属需人工确认。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "演出"
+            ],
+            "disciplines": [
+              "理工"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "title": "📅 未来 7 天开始",
       "events": [
+        {
+          "article_key": "id:MzIwMTE0MzU5NA==-2671326902-2",
+          "manual_edited": false,
+          "title": "华山医院医直播下周预告（12.14-12.18）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE0MzU5NA==&mid=2671326902&idx=2&sn=eff4b9980dbe1f30cd14593bb1871f06&chksm=8dc92ccc019e1853991c3f8cd21d7206c2b138576912506fc2549c82b563292314da665d967e",
+          "category": "讲座",
+          "discipline": "医科",
+          "start_text": "12.14-12.18",
+          "start_at": "2026-12-14T00:00:00+08:00",
+          "end_at": "2026-12-18T00:00:00+08:00",
+          "end_text": "12.14-12.18",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "线上",
+          "registration_url": "",
+          "registration_method": "戳直播预约链接",
+          "fee": "",
+          "organizer": "复旦大学附属华山医院",
+          "audience": "公众（“花粉”们）",
+          "departments": [],
+          "summary": "华山医院医直播12月14日至18日每天一场线上科普直播，涵盖夜尿、疼痛治疗、腹透护理、腰突症、儿童发热等主题。",
+          "sources": [
+            "复旦大学附属华山医院订阅号"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为线上科普直播活动，但原文未给出具体直播时间、预约链接及费用，需人工复核。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "医科"
+            ]
+          }
+        },
         {
           "article_key": "id:MjM5ODQ3MjI4MQ==-2649666516-4",
           "manual_edited": true,
@@ -2180,10 +5967,10 @@
           "sources": [
             "复旦大数院帝国"
           ],
-          "confidence": 0.75,
-          "is_new": false,
-          "review_status": "",
-          "review_reason": "",
+          "confidence": 0.85,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为一周学术报告预览，含四场讲座；但原文未明确主办院系，且多场活动时间地点不同，需人工复核。",
           "tags": {
             "kinds": [
               "学院"
@@ -2239,6 +6026,48 @@
           }
         },
         {
+          "article_key": "id:MzAxNTAzMzkwNQ==-2652451895-3",
+          "manual_edited": false,
+          "title": "《复旦国际关系评论》稿件讨论暨“人工智能与全球治理”专题学术研讨会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451895&idx=3&sn=4e34c30f6def7b35be1c0f205007892c&chksm=812aa3bf09f26abb48e4f43ace1ea4672f8fb9ae9602880e03b75eaa1d32bbfa8c07d1151899",
+          "category": "会议",
+          "discipline": "文社",
+          "start_text": "2026年12月18日（周五）13:00-17:30",
+          "start_at": "2026-12-18T13:00:00+08:00",
+          "end_at": "2026-12-18T17:30:00+08:00",
+          "end_text": "2026年12月18日（周五）13:00-17:30",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学邯郸校区文科楼510室",
+          "registration_url": "",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "复旦大学国际关系与公共事务学院、《复旦国际关系评论》编辑部",
+          "audience": "",
+          "departments": [
+            "国际关系与公共事务学院"
+          ],
+          "summary": "复旦大学国际关系与公共事务学院举办“人工智能与全球治理”专题学术研讨会，含两个单元发言与讨论。",
+          "sources": [
+            "复旦国务学院"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为学术研讨会，时间地点主办方均有依据；但原文未说明是否面向读者开放报名，需人工复核参与方式。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
           "article_key": "id:MjM5MDMzNDQzMg==-2654566994-2",
           "manual_edited": false,
           "title": "“道·听”首场活动：问道问心——从庄子智慧到心脉安康",
@@ -2275,6 +6104,46 @@
             ],
             "disciplines": [
               "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:MzkyODk5OTQ1Ng==-2247486726-1",
+          "manual_edited": false,
+          "title": "【螺光嵌彩 · 钿拾芳华】非遗螺钿体验",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyODk5OTQ1Ng==&mid=2247486726&idx=1&sn=d487d533492a2720711f62bc8d5dab8d&chksm=c3ca8db2e41c54af43955fac9eceb821f5e3f53b89566242cfd00a145c44ebaa0e36aecb400e",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "2026年12月19日（周六）14：00--16：00",
+          "start_at": "2026-12-19T14:00:00+08:00",
+          "end_at": "2026-12-19T16:00:00+08:00",
+          "end_text": "2026年12月19日（周六）14：00--16：00",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "北区青书馆room8-10",
+          "registration_url": "",
+          "registration_method": "填写问卷报名",
+          "fee": "",
+          "organizer": "复旦大学非遗传承社",
+          "audience": "复旦大学全体师生（限25人）",
+          "departments": [],
+          "summary": "复旦大学非遗传承社举办非遗螺钿手作体验活动，限25名复旦师生，需填写问卷报名。",
+          "sources": [
+            "复旦大学非遗传承社"
+          ],
+          "confidence": 0.95,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "活动信息基本明确，但报名截止时间未提及，报名方式仅写填写问卷，需人工确认。",
+          "tags": {
+            "kinds": [
+              "其他"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
             ]
           }
         },
@@ -2326,6 +6195,128 @@
       "title": "🗓 更远或长期",
       "events": [
         {
+          "article_key": "id:Mzg3MjU5NDEzNg==-2247506706-1",
+          "manual_edited": false,
+          "title": "重装千八",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf2c2a03eb28ac9de4061783dae6599de4b29ee1cb4e56b8e9ff86b75e2a2e0026ae0fb453fe",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "活动时间：12.31-1.3",
+          "start_at": "2026-12-31T18:30:00+08:00",
+          "end_at": "2027-01-03T19:30:00+08:00",
+          "end_text": "活动时间：12.31-1.3",
+          "deadline_text": "12月22日20:00截止",
+          "deadline": "2026-12-22",
+          "location": "浙江龙泉、庆元交界的洞宫山脉（千八穿越线路）",
+          "registration_url": "",
+          "registration_method": "关注本公众号，转发此推送至朋友圈；注册登协小程序，填写报名问卷；加入预报名群",
+          "fee": "540 RMB/人（多退少补）",
+          "organizer": "复旦大学登山探险协会",
+          "audience": "有重装徒步经验、体能较好的徒步者（本校及本社成员优先）",
+          "departments": [],
+          "summary": "复旦大学登山探险协会组织12.31-1.3重装千八穿越，费用540元，12月22日20:00报名截止。",
+          "sources": [
+            "复旦大学登山探险协会"
+          ],
+          "confidence": 0.75,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为可报名的重装徒步活动，但报名链接为图片无法提取，需人工复核报名入口。",
+          "tags": {
+            "kinds": [
+              "其他"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
+            ]
+          }
+        },
+        {
+          "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
+          "manual_edited": false,
+          "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506726&idx=1&sn=d000b2abf01c18ec121f96dc43642ae6&chksm=cf27c431e96408bf1bc5c80a584d92a2fdd9ca78bd42b60cd79f3e0ffb82ce199b125c101052",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "活动时间：1.5-1.9；Day 0 1.5 20：00 陵水住宿点集合",
+          "start_at": "2027-01-05T20:00:00+08:00",
+          "end_at": "2027-01-09T12:30:00+08:00",
+          "end_text": "Day 4 1.9 12:30 结束线路",
+          "deadline_text": "1月1日23:59截止",
+          "deadline": "2027-01-01",
+          "location": "海南陵水-万宁",
+          "registration_url": "",
+          "registration_method": "关注公众号并转发推送，注册登协小程序填写报名问卷，加入预报名群，添加领压微信（备注：海南+真名+花名）",
+          "fee": "1120RMB/人（多退少补）",
+          "organizer": "复旦大学登山探险协会",
+          "audience": "本校及本社成员优先，需征得家人同意",
+          "departments": [],
+          "summary": "复旦大学登山探险协会组织1月5日至9日海南陵水-万宁轻装徒步线路，16+2人，费用1120元，1月1日23:59报名截止。",
+          "sources": [
+            "复旦大学登山探险协会"
+          ],
+          "confidence": 0.65,
+          "is_new": true,
+          "review_status": "approved",
+          "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
+          "tags": {
+            "kinds": [
+              "其他"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
+            ]
+          }
+        },
+        {
+          "article_key": "id:MzAxNTAzMzkwNQ==-2652451817-2",
+          "manual_edited": false,
+          "title": "2027年复旦国务学院第六、七期“比较治理”海外讲习班",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451817&idx=2&sn=e03fc8854a8acd47c530d7d659ea1d6a&chksm=814d59ef5ed95176ba3c041a98a8c60658c982126adc11117d7c733a69181888b9fde473cd95",
+          "category": "课程",
+          "discipline": "文社",
+          "start_text": "2027年1月18日-1月22日在印度尼西亚雅加达、1月25日-1月29日在南非约翰内斯堡",
+          "start_at": "2027-01-18T00:00:00+08:00",
+          "end_at": "2027-01-29T00:00:00+08:00",
+          "end_text": "1月25日-1月29日在南非约翰内斯堡",
+          "deadline_text": "报名时间：2026年12月15日（周二）-12月25日（周日）24:00",
+          "deadline": "2026-12-26",
+          "location": "印度尼西亚雅加达、南非约翰内斯堡",
+          "registration_url": "https://v.wjx.cn/vm/PLuDYlu.aspx#",
+          "registration_method": "问卷报名（印尼站：https://v.wjx.cn/vm/PLuDYlu.aspx#；南非站：https://v.wjx.cn/vm/QxHLre1.aspx#）",
+          "fee": "课程免收学费，学生需负担国际机票及食宿行等费用",
+          "organizer": "复旦大学国际关系与公共事务学院",
+          "audience": "复旦大学全校在校生和校友",
+          "departments": [
+            "国际关系与公共事务学院"
+          ],
+          "summary": "国务学院招募全校在校生和校友参加2027年1月印尼、南非两站“比较治理”海外讲习班，12月25日24:00截止报名。",
+          "sources": [
+            "复旦国务学院"
+          ],
+          "confidence": 0.8,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为招募活动，但报名截止应为12月25日24:00，且有两个报名链接，需人工确认。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "课程"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
           "article_key": "id:MzI2Mjg4NTA3Mw==-2247535388-1",
           "manual_edited": true,
           "title": "经典照青春——2027年寒假复旦文学素养研学营",
@@ -2364,6 +6355,48 @@
             ],
             "disciplines": [
               "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:MzI1ODkzODgzOA==-2247707329-1",
+          "manual_edited": false,
+          "title": "2027FISF校友新春大会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707329&idx=1&sn=4cd71fb12510bfcf2dc5b5d72b5c7ace&chksm=eb3b2ab660a06d6bdc428014acc3d7c3826df180696f12b6475a1a3c27dadaef818385299a17",
+          "category": "其他",
+          "discipline": "综合",
+          "start_text": "2027校友新春大会已定档",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "",
+          "registration_url": "",
+          "registration_method": "",
+          "fee": "未注明",
+          "organizer": "复旦大学国际金融学院校友事务部",
+          "audience": "FISF校友",
+          "departments": [
+            "国际金融学院"
+          ],
+          "summary": "复旦国金宣布2027校友新春大会定档，报名通道即将开启，并邀请校友参与筹备。",
+          "sources": [
+            "复旦大学国际金融学院"
+          ],
+          "confidence": 0.75,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为校友新春大会预告，但具体时间、地点、报名方式均未公布，需人工复核。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "综合"
             ]
           }
         },
@@ -2444,6 +6477,46 @@
             ],
             "disciplines": [
               "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:MzkxNjI4ODk0Nw==-2247499233-1",
+          "manual_edited": false,
+          "title": "第六届复旦大学教育研究国际博士生论坛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNjI4ODk0Nw==&mid=2247499233&idx=1&sn=f20ce2a5785742a4941da30cafba487c&chksm=c0e565149ca2185d7ae7f9a46a6bf0557507393862f3d39c018ae810c9bd7c0eef1df2844915",
+          "category": "会议",
+          "discipline": "文社",
+          "start_text": "",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "",
+          "registration_url": "",
+          "registration_method": "填写信息收集表",
+          "fee": "未注明",
+          "organizer": "复旦大学高等教育研究所",
+          "audience": "关注论坛的学友（可线下参会旁听）",
+          "departments": [],
+          "summary": "第六届复旦大学教育研究国际博士生论坛即将召开，欢迎学友填写信息收集表线下参会旁听。",
+          "sources": [
+            "复旦大学高等教育研究所"
+          ],
+          "confidence": 0.75,
+          "is_new": true,
+          "review_status": "needs_review",
+          "review_reason": "确认为可报名旁听的论坛活动，但原文未给出时间、地点及报名链接，需人工复核。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "文社"
             ]
           }
         },
