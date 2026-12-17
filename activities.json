@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:13:57+08:00",
+  "generated_at": "2026-12-17T22:32:53+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3150,7 +3150,9 @@
       "name": "复旦生音",
       "kind": "其他",
       "audience": {
-        "departments": [],
+        "departments": [
+          "生命科学学院"
+        ],
         "educationLevels": [],
         "campuses": [],
         "majors": [],
