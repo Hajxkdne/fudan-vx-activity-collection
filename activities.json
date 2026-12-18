@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T23:13:55+08:00",
+  "generated_at": "2026-12-19T01:06:16+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3578,8 +3578,16 @@
     }
   ],
   "new_count": 0,
-  "total": 15,
+  "total": 12,
   "articles": [
+    {
+      "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3",
+      "title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
+      "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-18T21:13:33+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:MzIwMTE0MzU5NA==-2671327016-2",
       "title": "华山医院抗生素研究所胡付品研究员受邀在LANCET子刊发表细菌耐药综述",
@@ -4058,7 +4066,7 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666630&idx=2&sn=985da6f82946d9e5ba952041f0ee49a6&chksm=bfe1aa5b4ee4300dad4c47bafc1e859ddf0b59e18ee5f37ffa7f644c708e4f90cbba8cd3f019",
       "account": "复旦大数院帝国",
       "published_at": "2026-12-14T21:11:53+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:MjM5ODQ3MjI4MQ==-2649666630-1",
@@ -4202,7 +4210,7 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247510029&idx=1&sn=65025f89ef97a0a6c1101695bdfe4fd4&chksm=c00b2f858fd4be83e602f4ec1a5049fbefb17dbbf2ad49be410290e6fae72b68a727a808bdf0",
       "account": "和风沐雨光华复旦",
       "published_at": "2026-12-13T09:00:52+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:MzYyMzE5MDE4MA==-2247485193-1",
@@ -4762,7 +4770,7 @@
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510503&idx=2&sn=c9de978d8f2cce28782077f5197d5d9a&chksm=c1ee0338563f68c5aa38d0899a040d0f43be97883f5c3fc34a504897f676c2300dc1c95aab17",
       "account": "复旦大学法学院",
       "published_at": "2026-12-09T17:01:33+08:00",
-      "is_activity": true
+      "is_activity": false
     },
     {
       "article_key": "id:MzUxODc1ODU5Ng==-2247534680-1",
@@ -5098,7 +5106,7 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzUzMDQxNzQyOQ==&mid=2247486278&idx=1&sn=556a14a06f72f30bb2280df836e2082b&chksm=fb18d7b313153af5f294b859eb02b9cd65e6f63b37a5bd43038f763eeaee007c77c4544083c6",
       "account": "FDU法律实践协会",
       "published_at": "2026-12-04T22:43:36+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:MzUxODc1ODU5Ng==-2247534603-2",
@@ -5402,7 +5410,7 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2Mjg4NTA3Mw==&mid=2247535388&idx=1&sn=caeeea97a008f967fb2d928215481eb1&chksm=eb3fdcd4b0730ef785f44bee37fde36f7f4bcc6a0effe09fb83c49433266385843a3fc45bc4d",
       "account": "复旦中文",
       "published_at": "2026-11-28T08:01:20+08:00",
-      "is_activity": true
+      "is_activity": false
     },
     {
       "article_key": "id:MzAwNjA1ODE4Mw==-2651925629-1",
@@ -5857,6 +5865,47 @@
               "理工"
             ]
           }
+        },
+        {
+          "article_key": "id:Mzg3MjU5NDEzNg==-2247506706-1",
+          "manual_edited": false,
+          "title": "重装千八",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf2c2a03eb28ac9de4061783dae6599de4b29ee1cb4e56b8e9ff86b75e2a2e0026ae0fb453fe",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "活动时间：12.31-1.3",
+          "start_at": "2026-12-31T18:30:00+08:00",
+          "end_at": "2027-01-03T19:30:00+08:00",
+          "end_text": "活动时间：12.31-1.3",
+          "deadline_text": "12月22日20:00截止",
+          "deadline": "2026-12-22",
+          "location": "浙江龙泉、庆元交界的洞宫山脉（千八穿越线路）",
+          "registration_url": "",
+          "registration_method": "关注本公众号，转发此推送至朋友圈；注册登协小程序，填写报名问卷；加入预报名群",
+          "fee": "540 RMB/人（多退少补）",
+          "organizer": "复旦大学登山探险协会",
+          "audience": "有重装徒步经验、体能较好的徒步者（本校及本社成员优先）",
+          "departments": [],
+          "campus": "",
+          "summary": "复旦大学登山探险协会组织12.31-1.3重装千八穿越，费用540元，12月22日20:00报名截止。",
+          "sources": [
+            "复旦大学登山探险协会"
+          ],
+          "confidence": 0.75,
+          "is_new": false,
+          "review_status": "needs_review",
+          "review_reason": "确认为可报名的重装徒步活动，但报名链接为图片无法提取，需人工复核报名入口。",
+          "tags": {
+            "kinds": [
+              "休闲社团"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
+            ]
+          }
         }
       ]
     },
@@ -5890,10 +5939,10 @@
           "sources": [
             "复旦大数院帝国"
           ],
-          "confidence": 0.75,
+          "confidence": 0.85,
           "is_new": false,
-          "review_status": "",
-          "review_reason": "",
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
             "kinds": [
               "团委"
@@ -5903,47 +5952,6 @@
             ],
             "disciplines": [
               "理工"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MjM5MDMzNDQzMg==-2654566994-2",
-          "manual_edited": false,
-          "title": "“道·听”首场活动：问道问心——从庄子智慧到心脉安康",
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDMzNDQzMg==&mid=2654566994&idx=2&sn=785505bfce97db4676d4f7174e1810ea&chksm=bc39e005290fce1dfb323eda363d70450a1fa333df5e03ec9bd9feb8bb4c1f1d703890e3689e",
-          "category": "讲座",
-          "discipline": "综合",
-          "start_text": "12月18日18:00",
-          "start_at": "2026-12-18T18:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "复旦大学图书馆、上海图书馆专业服务中心、复旦大学大健康信息研究中心",
-          "audience": "上图听众",
-          "departments": [],
-          "campus": "",
-          "summary": "复旦大学图书馆与上海图书馆合作推出“道·听”首场活动，12月18日18:00举办两场科普讲座。",
-          "sources": [
-            "复旦大学校友总会"
-          ],
-          "confidence": 0.85,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "确认为直播讲座活动，但原文未提供直播链接、地点及报名方式，需人工复核。",
-          "tags": {
-            "kinds": [
-              "官方"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "综合"
             ]
           }
         },
@@ -6037,47 +6045,6 @@
       "title": "🗓 更远或长期",
       "events": [
         {
-          "article_key": "id:Mzg3MjU5NDEzNg==-2247506706-1",
-          "manual_edited": false,
-          "title": "重装千八",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf2c2a03eb28ac9de4061783dae6599de4b29ee1cb4e56b8e9ff86b75e2a2e0026ae0fb453fe",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "活动时间：12.31-1.3",
-          "start_at": "2026-12-31T18:30:00+08:00",
-          "end_at": "2027-01-03T19:30:00+08:00",
-          "end_text": "活动时间：12.31-1.3",
-          "deadline_text": "12月22日20:00截止",
-          "deadline": "2026-12-22",
-          "location": "浙江龙泉、庆元交界的洞宫山脉（千八穿越线路）",
-          "registration_url": "",
-          "registration_method": "关注本公众号，转发此推送至朋友圈；注册登协小程序，填写报名问卷；加入预报名群",
-          "fee": "540 RMB/人（多退少补）",
-          "organizer": "复旦大学登山探险协会",
-          "audience": "有重装徒步经验、体能较好的徒步者（本校及本社成员优先）",
-          "departments": [],
-          "campus": "",
-          "summary": "复旦大学登山探险协会组织12.31-1.3重装千八穿越，费用540元，12月22日20:00报名截止。",
-          "sources": [
-            "复旦大学登山探险协会"
-          ],
-          "confidence": 0.75,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "确认为可报名的重装徒步活动，但报名链接为图片无法提取，需人工复核报名入口。",
-          "tags": {
-            "kinds": [
-              "休闲社团"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
           "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
           "manual_edited": false,
           "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
@@ -6149,49 +6116,6 @@
           "is_new": false,
           "review_status": "needs_review",
           "review_reason": "确认为招募活动，但报名截止应为12月25日24:00，且有两个报名链接，需人工确认。",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "课程"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MzI2Mjg4NTA3Mw==-2247535388-1",
-          "manual_edited": true,
-          "title": "经典照青春——2027年寒假复旦文学素养研学营",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI2Mjg4NTA3Mw==&mid=2247535388&idx=1&sn=caeeea97a008f967fb2d928215481eb1&chksm=eb3fdcd4b0730ef785f44bee37fde36f7f4bcc6a0effe09fb83c49433266385843a3fc45bc4d",
-          "category": "课程",
-          "discipline": "文社",
-          "start_text": "2027年1月27日—1月30日（4天）",
-          "start_at": "2027-01-27T00:00:00+08:00",
-          "end_at": "2027-01-30T00:00:00+08:00",
-          "end_text": "2027年1月27日—1月30日（4天）",
-          "deadline_text": "即日起至2027年1月22日",
-          "deadline": "2027-01-22",
-          "location": "复旦大学邯郸校区",
-          "registration_url": "",
-          "registration_method": "扫描二维码在线提交报名表",
-          "fee": "4200元/人（优惠价3800元/人）",
-          "organizer": "复旦大学中国语言文学系",
-          "audience": "全国高中在读学生",
-          "departments": [
-            "中国语言文学系"
-          ],
-          "campus": "",
-          "summary": "（对象为高中生）复旦中文系主办寒假文学素养研学营，2027年1月27-30日在邯郸校区举办，面向全国高中生，1月22日截止报名。",
-          "sources": [
-            "复旦中文"
-          ],
-          "confidence": 0.55,
-          "is_new": false,
-          "review_status": "",
-          "review_reason": "",
           "tags": {
             "kinds": [
               "学院"
@@ -6364,49 +6288,6 @@
             ],
             "categories": [
               "会议"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:Mzg5MjQyNjU5NQ==-2247510503-2",
-          "manual_edited": true,
-          "title": "联合国教科文组织公约与建议委员会人权运行机制及其完善",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MjQyNjU5NQ==&mid=2247510503&idx=2&sn=c9de978d8f2cce28782077f5197d5d9a&chksm=c1ee0338563f68c5aa38d0899a040d0f43be97883f5c3fc34a504897f676c2300dc1c95aab17",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "廖凯原法学楼202会议室",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "复旦大学法学院",
-          "audience": "",
-          "departments": [
-            "法学院"
-          ],
-          "campus": "",
-          "summary": "（已结束）复旦大学法学院发布讲座预告，主题为联合国教科文组织公约与建议委员会人权运行机制及其完善。",
-          "sources": [
-            "复旦大学法学院"
-          ],
-          "confidence": 0.5,
-          "is_new": false,
-          "review_status": "",
-          "review_reason": "",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "讲座"
             ],
             "disciplines": [
               "文社"
