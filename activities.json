@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T01:10:10+08:00",
+  "generated_at": "2026-12-19T01:15:22+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -5747,6 +5747,20 @@
       "account": "复旦大学学生科协",
       "published_at": "2026-11-25T09:01:26+08:00",
       "is_activity": true
+    }
+  ],
+  "notices": [
+    {
+      "id": "f9b1c60450ee4088a1d712205ec15d3f",
+      "text": "想在 FduNav 日报里看到活动？请在「设置 → 日报」勾选「插件」来源，并登录校园账号。",
+      "mode": "once",
+      "fingerprint": "9d9af237c0ad54438ca9e96ba4ef98dfe5e3a100"
+    },
+    {
+      "id": "c609ab16f0ca42dabcc8bdb820beab74",
+      "text": "当前状况：能够连接文化校历和部分公众号；下一步工作：连接更多公众号、读取学院官网的活动",
+      "mode": "once",
+      "fingerprint": "28c00a3e44417de9559da89f201c115a33670dfa"
     }
   ],
   "taxonomy": {
