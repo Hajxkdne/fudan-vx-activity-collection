@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T01:15:22+08:00",
+  "generated_at": "2026-12-19T01:30:25+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -5751,13 +5751,13 @@
   ],
   "notices": [
     {
-      "id": "f9b1c60450ee4088a1d712205ec15d3f",
+      "id": "ba1226bbbcc64ec6a2efa763e7291010",
       "text": "想在 FduNav 日报里看到活动？请在「设置 → 日报」勾选「插件」来源，并登录校园账号。",
       "mode": "once",
       "fingerprint": "9d9af237c0ad54438ca9e96ba4ef98dfe5e3a100"
     },
     {
-      "id": "c609ab16f0ca42dabcc8bdb820beab74",
+      "id": "fc9dd07ed2de461083846310812163b9",
       "text": "当前状况：能够连接文化校历和部分公众号；下一步工作：连接更多公众号、读取学院官网的活动",
       "mode": "once",
       "fingerprint": "28c00a3e44417de9559da89f201c115a33670dfa"
