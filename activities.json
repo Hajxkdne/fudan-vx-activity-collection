@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T16:20:11+08:00",
+  "generated_at": "2026-12-20T19:49:48+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3580,6 +3580,70 @@
   "new_count": 22,
   "total": 36,
   "articles": [
+    {
+      "article_key": "id:doc-2068240687938083019",
+      "title": "「信启未来 产业洞察」·互联网技术篇(五)| 腾讯企业参访活动回顾",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797761156&ver=7160&signature=Xm8FnTvRrP6g-KiWGXuPujxc9nLILQl8u9ld34Aeg-rM9Y7FtWU06KIUPmO0zshgcIYxpvboXATW7WGAV4z4kzd3*lFAaL609WXBXSMfKH4u03HW4sr00aMYLEQV5CdP&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2026-12-20T18:03:48+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9366031951944944803",
+      "title": "关于开展2027年“逐梦强国建设,勇当青春先锋”寒假社会实践活动的通知",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797761156&ver=7160&signature=Xm8FnTvRrP6g-KiWGXuPujxc9nLILQl8u9ld34Aeg-p6Jh-lzOtYoMlfgVtGZJU-S7rT3qPxrCTAYG67gNMuJEB3fjsWMPct8ge7AkTq*qSTPb9EcxIOW2INaPzRrPHo&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2026-12-20T18:03:48+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-17686099140392847886",
+      "title": "以赛砺己,共赴成长 | 「竞赛志 · 四」创新创业篇",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797761134&ver=7160&signature=7favikCNr6vPZ18cRtdMQVSnnUZXq3ULbu2K6azmzQ0kpQ0GRUdzr*1mE0CL1fehEzt3yFDvY8Q-yO5zdXXQe3xx8eBXHiF75bL1F5rGHcTHjeUpV14PWDG0G7hC5ykS&new=1",
+      "account": "复旦观远",
+      "published_at": "2026-12-20T17:37:21+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-17046514402348303030",
+      "title": "关于开展2027年“逐梦强国建设,勇当青春先锋”寒假社会实践活动的通知",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797761131&ver=7160&signature=DbIXTRy8QzUshcQZwflgenTX5MsubHtxdoTHLWYarX6T17bLYIWbu66Fwip09n*aiEf3XAgDGyKZu40wtLxoaXWNcwibYxLRHVXM1LLNb7v094v6vy8ugsX1QtxNDG3C&new=1",
+      "account": "经生经视",
+      "published_at": "2026-12-20T17:16:34+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1587643895716777618",
+      "title": "缅怀|温和淡雅,沉静清寂——怀念叶老师",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797760458&ver=7160&signature=YECUE-Q1gzMiexyzKeGaKUEFp5l-oM4OamnygTYfUePZTsptHOjje1ffx9Tr3SRDmtEENbBFZd4fw05GI3BW2MaYyxVQfx6irgY16x1Ypa9wqT2tkbQP*jD4pelZYwB2&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-20T17:00:26+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12447517032496816937",
+      "title": "缅怀|严师慈父、恩同再造——深切悼念导师叶孝信教授",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797760458&ver=7160&signature=YECUE-Q1gzMiexyzKeGaKUEFp5l-oM4OamnygTYfUePI2*VEmRQ-kzSiHQBGxLChGoS6BOe9bCYBGSvDcgubKSPwBiu6EBIEUCkt6bHBuUH6M8I5eAKj*Fhnj5Mqfv6U&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-20T17:00:26+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-15288036760907399492",
+      "title": "新生杯决赛日回顾|锋芒初绽,青春正当时",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797760837&ver=7160&signature=FtcHfh5fG1eoULGVJwC1YtKiCAzBs-xPRcsZAHZhJbWEfsuHdvV*D4D1dxy4mPSm4okF6rYicbbr2IJwXO9wx9yku-o-4dW-ffEG7vjV6A7xAgublEIeQpIpuji19elG&new=1",
+      "account": "复旦篮协",
+      "published_at": "2026-12-20T16:50:42+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-8272712911068723720",
+      "title": "以学践初心,以融促成长——研究生第一党支部开展党的二十届五中全会精神学习研讨会暨学生党员跨学科实践与成长经验交流会",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797761137&ver=7160&signature=I7DioFAkX2ln5D5naFGnWXzTCZ4AzGSXSeONt4S69gVbwUwMtvjrW2Zp8xx7L2EiXNQd4lFs59YEnKnN*wbpLZuToAq93tpvb1u14Jhnq4fV2PNal4LWRnq1cpJusWqm&new=1",
+      "account": "FDU青春国交",
+      "published_at": "2026-12-20T16:08:29+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-17370975939101602837",
       "title": "喜报 | 国家自然科学基金青年学生基础研究项目+2,我系两名博士生获得资助!",
