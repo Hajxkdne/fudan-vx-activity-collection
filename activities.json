@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T20:08:53+08:00",
+  "generated_at": "2026-12-21T18:24:37+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,9 +3577,209 @@
       }
     }
   ],
-  "new_count": 22,
-  "total": 36,
+  "new_count": 0,
+  "total": 32,
   "articles": [
+    {
+      "article_key": "id:doc-4335941441365901308",
+      "title": "数智青年职报 | 本周就业&实习信息汇总 (2026.12.21-2026.12.27)",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848472&ver=7162&signature=Z6KFyrFoHJMF3MFhUVaXs5WBSAcq4uxJ2mjOi182vjdsBw-cY*YjpL*zvA9WaL0NjOStMx604w1YsXtAYQyDUhXtrB5H43r*23Zex86k1qoodbuGJw9Y2vPeBi5NAI0q&new=1",
+      "account": "据说有数",
+      "published_at": "2026-12-21T18:00:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7303259267414523039",
+      "title": "关于开展2027年“逐梦强国建设,勇当青春先锋”寒假社会实践活动的通知",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848472&ver=7162&signature=Z6KFyrFoHJMF3MFhUVaXs5WBSAcq4uxJ2mjOi182vjeKst-7Hwl8G47FSkYRZsyi3o4C90Syu8*sVB8JoOHpCJlKgvy*sbpaZPEf1cCMsCDVT7H4TuYFEWLfAHZVuWtV&new=1",
+      "account": "据说有数",
+      "published_at": "2026-12-21T18:00:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-15763170906627308717",
+      "title": "喜报|“据说有数”公众号获最具成长力新媒体平台奖!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848472&ver=7162&signature=Z6KFyrFoHJMF3MFhUVaXs5WBSAcq4uxJ2mjOi182vjf7zh5gkH*p4MYvC*DQj9JaXUOm4fBcxzsWT0o-le5BPrRUl65xrALV4teNFGmtBqyRGkwpw0JKpnoCl9bRLMsW&new=1",
+      "account": "据说有数",
+      "published_at": "2026-12-21T18:00:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11970794780749811123",
+      "title": "国赛育人|复旦学子在2026“外研社·国才杯”“理解当代中国” 国赛中荣获7金12银6铜!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848418&ver=7162&signature=8TbLN*E*LYmbMh8ww8aJrycmRNE6B32E8dsTLlkLBGBKoFewpayrE0Wae3Ak7eb4af*bd5S*ABBa3*7RWXjxUJH-RKfGEF1ul3-0iNeVJSt-IXdQDzc1T3mvNfeckSrV&new=1",
+      "account": "复旦大学教务处",
+      "published_at": "2026-12-21T17:10:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10674352720036158604",
+      "title": "讲座预告 | 复旦跨国法论坛第一百零八期:“2026年国际法院司法活动:期待、可能性与挑战”",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846951&ver=7162&signature=wEVXoR1GsxqM3UvcoRfh-iy*ey5PNUBlRvBvA12VstkbDM6bvHD8wWG8IQpTSlz7Z4LRa2tY3r4Jl1Ser1yhjbg5r7LklVBtck5WymxOFwj40gFge5hkRVw8rLnwQWH*&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-21T17:02:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14959149107737647073",
+      "title": "泡沫退潮,答案浮现:2027 年,什么值得投? | 2026复旦大学管理学院创投论坛",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846949&ver=7162&signature=CksRCWK9tRboF*Z*pO7YpsXnm76TIktqgyRMlZjLGWqJEiXOVhBXudvaGCauzLIpzOwC-4irdFBvYy*AHIq-Jcw308su2iOevifwuMBMFmPYckKhbJ*U1xeyjXrFy03k&new=1",
+      "account": "复旦管院",
+      "published_at": "2026-12-21T16:14:57+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-6111930399466335254",
+      "title": "直播预告 | 复旦管院2027年度博士生招考线上说明会等你来!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846949&ver=7162&signature=CksRCWK9tRboF*Z*pO7YpsXnm76TIktqgyRMlZjLGWr2rtTZVV8IiwjO-9MMcUD1lu1ijIo0oU9j5a8BNuj-y2H-bxM7K3jULX4VkwagO8hCjTl7F*V3htr1zdOWDlQU&new=1",
+      "account": "复旦管院",
+      "published_at": "2026-12-21T16:14:57+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4141136112754995266",
+      "title": "讲座预告 | 大气与海洋科学系一周学术报告一览(2026.12.21-12.25)",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847271&ver=7162&signature=BkKVcvlFd40y9AM3Eo1y-4QguUjlidPm3VEXp1ex*3*LuIitqzHgAT5u9wb5d7vP7JbgrpD0hG30N6Md6DLnKAT18KV8tV31aJLEBggV8zLUmZjb9atImpGJF5f6P77P&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-21T16:02:32+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-6901426783977663010",
+      "title": "美育课堂回顾|指尖生趣,扭出冬日里的毛绒小确幸",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848486&ver=7162&signature=upwp0iiyadrTHJ20*qllutEw649M3Tie2uxxu6x49Xx3I0p4Fbb2ANVfA1Xcr8zpE0d0hXsrKoyyadFqxQx-PogRVP5scv-FL68FyGj7LM36z4IMhmfyaW7-Zk5ifIuN&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2026-12-21T15:11:36+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13985890264100575157",
+      "title": "祝贺!信院学生在这项比赛中斩获多项国赛佳绩",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848486&ver=7162&signature=upwp0iiyadrTHJ20*qllutEw649M3Tie2uxxu6x49XwQyuPST7S1k-Dsf5rN49hA54FVKNcLQnlzemgZ5QHxwrGQ47*n4r-pzwk4MYnyQXZEw1eBEAZ50ksHYBPvV2dw&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2026-12-21T15:11:36+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10062116419574510144",
+      "title": "芯火未来,AI伴行丨尚景园AI科普活动纪实",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848467&ver=7162&signature=wEEQumDNC*Qoi6kOUNxpVvSk3z2eBgxF8GYp8ZrKnpKOsar9dZlk9tISLsddATkG-5J0Cv4lUdIrxWjz0aHVY1fumkZS2eFO-mzu3MuCADtd0-fjHUkk5Cn1URrM2Gkf&new=1",
+      "account": "复旦芯青年",
+      "published_at": "2026-12-21T14:18:10+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1378060353455880253",
+      "title": "招新丨欢迎加入园委会",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848329&ver=7162&signature=KMXCqQB21AMO54rzlQsPIrrern8uU75K3KE3QuNjuVgoMtdBBuaho*xkOifYNQKwo6wRGaTce1adXX9clY*tMMe-Tlc0GI*1gFIr-MooA5RQb4slH74*oIJq08R-1dc5&new=1",
+      "account": "复旦江湾生活园区",
+      "published_at": "2026-12-21T14:00:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10393090988783564010",
+      "title": "关于开展2027年“逐梦强国建设,勇当青春先锋”寒假社会实践活动的通知",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848482&ver=7162&signature=QCY-QS2KJ2IEmncaPki2aSf2Oaf*T0afh7PCEjdVt**88BHyC5hH9Jmb14ZnF69kgFvLW9FWKLaQILdJsg*W9YYj6xg52Vz6SuQJN2naFMvxXIvRhihsBBCtk*dZiDSJ&new=1",
+      "account": "CIRAM青年",
+      "published_at": "2026-12-21T13:49:17+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-2950350691157209778",
+      "title": "MDPI与复旦大学公共卫生学院学术出版交流会圆满结束",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848501&ver=7162&signature=*rl3OFm9NZYcerTBL7jcVEiakroFuykZAnw*vjSvFotmWpo8lFyXOz0bvzJwIu-fXlqcXIW1qvcfz1OscBnZFDAMc7gBmrIIzYqwPeH2gm4pmNw2BIK3vRN2HbUltTTw&new=1",
+      "account": "卫鸣",
+      "published_at": "2026-12-21T13:16:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14955307975839618927",
+      "title": "复旦优秀作业| 笛卡尔《谈谈方法》谈论稿——分析与综合",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847507&ver=7162&signature=fMhDhfBDyu0lZDSoXv-0Jkj6yDwzBPsazuexCCKQB782GNNqNO5kGFewvcZHKkSj2-NM3h6A5V2*ptLdIl4WP*E3TVpmwGjQVHu7-6zb9TjwGRQcMlmjrjtEoKQBtF4Q&new=1",
+      "account": "复旦文理学社",
+      "published_at": "2026-12-21T11:50:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7237715051115931966",
+      "title": "讣告|最是人间留不住",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848241&ver=7162&signature=kfNuxEzN631FLyh9Yh0RdAwV7n18EMsE8o2kxaB9Afhj2MJvY1Bb0LeqF8eZKHGqFGbHNuTwwHBBmnqf*pWDGWHeZWQ2Ww3VxbEk-ghwTOF7pYnjnw7ZAuLDG75eyfO9&new=1",
+      "account": "在枫林吸猫",
+      "published_at": "2026-12-21T10:00:15+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7894864884951714447",
+      "title": "复旦大学2026年“望道新传媒奖”揭晓,管理学院师生、平台获评八项奖项",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848453&ver=7162&signature=*-kZZSsJeVAItEC1z*EcyNRETdvLyu11qxbXVq08wvkfJOt1d0EUi8pAWppnjbzi69jloni9xHnTtBE27GQ1VTE7MgX82wyo5X4snrup*jenGd6Jbw4fFmCfBbvOp*un&new=1",
+      "account": "复旦观远",
+      "published_at": "2026-12-21T09:33:23+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3497573952740014846",
+      "title": "招新丨欢迎加入园委会",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848329&ver=7162&signature=KMXCqQB21AMO54rzlQsPIrrern8uU75K3KE3QuNjuVg76-Sam5Tj9Bcv6e7UxD0EP4alodegZUqtL8opJIVKpxorN9UaAbupWpylUnkKDy5i6tiN8vnIKtaIoCY33sH-&new=1",
+      "account": "复旦江湾生活园区",
+      "published_at": "2026-12-21T09:00:41+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-5715667329126562909",
+      "title": "资讯速递 | 实习信息&行业资讯998(快消板块)",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848298&ver=7162&signature=1g3ujFjF3eREM9b3VJptYNWVSFUzpCxQNIhihLmcLzFXVcAnL88XwaAeJCtMxo5SWMfQGvStK-SGQ-zhWVLoWwGUGS*Pygi83wPJQrMj49IjxK4uvf4gFyFbc9roLTho&new=1",
+      "account": "FDiCareer",
+      "published_at": "2026-12-20T21:38:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14362455938327327596",
+      "title": "【“弘学撷影”系列报道之八】成都市检察机关干部综合素能提升培训班在我校成功举办",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847115&ver=7162&signature=-Zv3g8T8Ju8srwOMGuME717DXSlhQWe1JDZR1INQjggF85RRNsvigZcTjGn56ZdSNQwtLG5AHXbz9uaHN5IFSMeZh*arHURmg7cPLK8Aq2vRU1C7MHTnhgmO5pg5ttgm&new=1",
+      "account": "复旦大学终身教育学院",
+      "published_at": "2026-12-20T21:22:03+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-18123269457494229655",
+      "title": "薪火相望,以灯传明|回顾:这束光照见下一程云途",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848365&ver=7162&signature=ffgWwx6YukQP-8yRRL0J9dFWHB5U4pddhZ5KI-AsJ*LCdkz3K3DDRvGqYw07mOtVPON4r-8VW8uC-McLHBXFYlHQVOyOnlmOrWV5RgUp7ISxAchFifgEvL2mbp0oibV0&new=1",
+      "account": "复旦生音",
+      "published_at": "2026-12-20T21:06:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-8787386510635943962",
+      "title": "院系杯|决赛:计智1:0国务,豪取院系杯总冠军!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848215&ver=7162&signature=Dsq53W7eXSt0v8daU5gjCqmqJk50AbfB7B-Hxx6xWgPTp4FYuTV9SZ2J6Di49Tl0-TdokwBIR3Uky-4beKevlQ-cIQNzJS3NjdfBd7WduUeXzaTVbhOEdZI4IKI7BBj7&new=1",
+      "account": "复旦大学足球协会",
+      "published_at": "2026-12-20T20:43:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16464511910247535137",
+      "title": "以青春之声,传法治之音,深入学习贯彻习近平总书记关于法治宣传教育工作的重要指示精神 复旦大学法学院习近平法治思想宣讲团一直在行动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848431&ver=7162&signature=LJb*ZYjygQZTsXkx5l8SO-aEovJBq3ecmMdOw7RlQy46*Ez7lXNjlYlCC3yd-OfadlViV7hZz1W-GTWuIRDgK7NLcfCV1uL-xflgwFy1IWBrCrGnQtGxGrqrzOjGnWJB&new=1",
+      "account": "复旦法学青年",
+      "published_at": "2026-12-20T20:40:20+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-5224410127941854294",
+      "title": "从零出发,以热爱作答|数学科学学院女足院系杯纪实",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846937&ver=7162&signature=pPn*eZtyzUa3VcZD4Za-lb8cXLtsGWoE4cmDjmxvqTY5fJScqS9fiIZ*ddvf9w6dm6vVut2PvEN*WNmO54wZAYP9izsw2*XkJixPjKckbFSCHFwuZsskQyalqDn0zYTW&new=1",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-20T20:34:18+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3756092961013748935",
+      "title": "艺术工坊第77期|此生成章:生命叙事写作疗愈工作坊",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847062&ver=7162&signature=5DDNhtPtYL-tz0K18T7XO8U-n-FGYTynUBCCEWs6Bwcl6Hlvoo6t10IUs7*z*5Ag-qmUZ*PJ11tu6uGkIdD8b0aUidh03vhTnU-GtTBK6JKXybL04obGtbGdbm0YDw6o&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-20T19:02:34+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-2068240687938083019",
       "title": "「信启未来 产业洞察」·互联网技术篇(五)| 腾讯企业参访活动回顾",
@@ -4285,6 +4485,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:doc-14169755314645078474",
+      "title": "喜报 | 我系2名博士研究生获批国家自然科学基金青年学生基础研究项目",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847098&ver=7162&signature=glu7JlLMi78rcSWu0xtWYoTfjaWdSi18wyXrhO8VWEvXEvkA5jNqIaFSoe-Ok4pt3zyFWCWPzwLnGOF9B*a*q7MWWYCcio5efY7aoCrSKJznss-QSpWu*LDu0R5g5Ok3&new=1",
+      "account": "复旦环境人",
+      "published_at": "2026-12-18T09:01:30+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:doc-1250467168329324834",
       "title": "学术进展丨基于180万余对母婴队列,我院蒋泓课题组合作阐明妊娠期疫苗接种的出生结局安全性",
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797674745&ver=7158&signature=anGrffqmDd0xbrBoLkZV90-jC*43VOEWl8GjQauuorojtHdOQBGieLcKDoCQT8vZWhIWaaOhy5mU9GvWO7a0MBk7wQMMZVOlQRIUgq4vny8bmIUee0ItEWcDrdHw-KhG&new=1",
@@ -4397,6 +4605,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:doc-15199540771092586325",
+      "title": "讲座预告|Dina Emundts:康德“力学的崇高”理论中的道德自我意识",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847062&ver=7162&signature=5DDNhtPtYL-tz0K18T7XO8U-n-FGYTynUBCCEWs6Bwc*7JqMuPCBLhaNqoWU6IvokZNfSeAjJDLNb6F4N1BSa8l31qdYYC1phFdKD2P204VjNXG5Z93SLCdIAt8hIaqs&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-17T19:02:18+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
       "title": "讲座预告|Dina Emundts:康德“力学的崇高”理论中的道德自我意识",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597848&idx=2&sn=fb547fbceb928eb87dfd1a2d65c9deb8&chksm=85c1b5aef4c34f279b515338385753181e9c0a61c4936b775627484671d994198b2dd1b12663",
@@ -4474,6 +4690,14 @@
       "url": "https://mp.weixin.qq.com/s?__biz=MzU3MzEwNTkxOQ==&mid=2247498342&idx=1&sn=745fa8e2eb9229ee8098ad858375d0fb&chksm=fd94ce9d9edbf292cc79e3e82e9c559dbe47f2e4f0e9072662aa876263c81b5a23abbb954a2a",
       "account": "复旦大学终身教育学院",
       "published_at": "2026-12-17T15:22:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9909144867219477365",
+      "title": "活动回顾|复旦大学化学系第十二届本科生学术科技交流论坛顺利举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797848461&ver=7162&signature=*75npdJaR5NY17Sm3sB-eBuVZ75F9FowXrvZHsJOyzADErZEN5th8asQ1ueH5zyvhcJZHcDCOJPbp286HnWOsUFu5WK*YFiPzaJ5DbiQt4Zax-lj6lRz71GttyUJvzSi&new=1",
+      "account": "复旦化里化外",
+      "published_at": "2026-12-17T15:15:48+08:00",
       "is_activity": false
     },
     {
@@ -6571,94 +6795,6 @@
       "title": "⏰ 3 天内截止",
       "events": [
         {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666692-2",
-          "manual_edited": true,
-          "title": "一年一度，冬至一起包饺子",
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666692&idx=2&sn=4d55950a2bb550796ecfe61bfafe7a03&chksm=bfa7b6c7e836750166eaa4d4ddbe8826a1ba4aa46944c9827a828790af5e09430f9f073ba591",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "理工",
-          "start_text": "时间：12月22日（周二）晚 第一场：18:00—19:00",
-          "start_at": "2026-12-22T18:00:00+08:00",
-          "end_at": "2026-12-22T20:00:00+08:00",
-          "end_text": "第二场：19:00—20:00",
-          "deadline_text": "请大家在2026年12月20日前扫描下方二维码报名活动",
-          "deadline": "2026-12-20",
-          "location": "本部旦苑食堂一楼",
-          "registration_url": "",
-          "registration_method": "扫码",
-          "fee": "未注明",
-          "organizer": "",
-          "audience": "师生",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "数学科学学院冬至包饺子活动，12月22日晚在旦苑食堂一楼分两场举行，12月20日前扫码报名。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.85,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "确认为可报名活动，但原文未明确主办院系，organizer与departments需人工复核。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MzkxNDU5Nzc0MQ==-2247509979-1",
-          "manual_edited": false,
-          "title": "“丁”咚贺岁，“未”蓝迎春 元旦晚会",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNDU5Nzc0MQ==&mid=2247509979&idx=1&sn=f37965bbd52069c1619759975e63a531&chksm=c0413e48f3cc2ba10aba563337b51fee6b7b934d5a9091584934b46a56ef9090de5069f8dbcc",
-          "source_title": "",
-          "category": "演出",
-          "discipline": "理工",
-          "start_text": "2026年12月28日 18:30",
-          "start_at": "2026-12-28T18:30:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "2026年12月20日（节目/主持人）；2026年12月22日（观众）",
-          "deadline": "2026-12-20",
-          "location": "复旦大学江湾校区图书馆报告厅",
-          "registration_url": "",
-          "registration_method": "扫描二维码填写信息报名",
-          "fee": "",
-          "organizer": "大气与海洋科学系",
-          "audience": "大气与海洋科学系全体师生及家属",
-          "departments": [
-            "大气与海洋科学系"
-          ],
-          "campus": "",
-          "summary": "大气与海洋科学系元旦晚会面向本系师生及家属征集节目、招募主持人并开放观众报名。",
-          "sources": [
-            "和风沐雨光华复旦"
-          ],
-          "confidence": 0.8,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "确认是元旦晚会节目征集与观众报名活动；截止时间应为12月20日（节目/主持）与12月22日（观众），学科归属需人工确认。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "演出"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
-        {
           "article_key": "id:Mzg3MjU5NDEzNg==-2247506706-1",
           "manual_edited": false,
           "title": "重装千八",
@@ -6705,94 +6841,6 @@
     {
       "title": "📅 未来 7 天开始",
       "events": [
-        {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3#s18",
-          "manual_edited": false,
-          "title": "Lecture 2—Shape Derivatives: Optimality Conditions and Numerical Methods",
-          "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
-          "source_title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
-          "category": "讲座",
-          "discipline": "理工",
-          "start_text": "10:00-10:45, 2026-12-21 (Mon.)",
-          "start_at": "2026-12-21T10:00:00+08:00",
-          "end_at": "2026-12-21T10:45:00+08:00",
-          "end_text": "10:00-10:45, 2026-12-21 (Mon.)",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "光华楼1801",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "Ilias Fouthi系列讲座第二讲：形状导数。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": true,
-          "review_status": "needs_review",
-          "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3#s1",
-          "manual_edited": false,
-          "title": "Generative ai meets music theory",
-          "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
-          "source_title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
-          "category": "讲座",
-          "discipline": "理工",
-          "start_text": "2026-12-21 星期一 10:30-11:30",
-          "start_at": "2026-12-21T10:30:00+08:00",
-          "end_at": "2026-12-21T11:30:00+08:00",
-          "end_text": "2026-12-21 星期一 10:30-11:30",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "Room 102, SCMS",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "Stephen Ni-Hahn主讲生成式AI与音乐理论报告。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": true,
-          "review_status": "needs_review",
-          "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
         {
           "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
           "manual_edited": false,
@@ -6866,7 +6914,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -6954,7 +7002,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -6998,7 +7046,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "原文仅列出两项独立体育活动，拆分完整无过拆，时间地点证据均可逐字对应，字段可靠。",
           "tags": {
@@ -7042,7 +7090,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "原文仅列出两项独立体育活动，拆分完整无过拆，时间地点证据均可逐字对应，字段可靠。",
           "tags": {
@@ -7086,7 +7134,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7130,7 +7178,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7216,7 +7264,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7260,7 +7308,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7304,7 +7352,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7348,7 +7396,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7392,7 +7440,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7436,7 +7484,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7480,7 +7528,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7524,7 +7572,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7568,7 +7616,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7612,7 +7660,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7656,7 +7704,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7700,7 +7748,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8007,7 +8055,7 @@
             "复旦大数院帝国"
           ],
           "confidence": 0.7,
-          "is_new": true,
+          "is_new": false,
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8093,7 +8141,7 @@
             "复旦信院学生"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
