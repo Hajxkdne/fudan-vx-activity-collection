@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T18:24:37+08:00",
+  "generated_at": "2026-12-22T13:50:51+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3615,15 +3615,15 @@
     {
       "article_key": "id:doc-10674352720036158604",
       "title": "讲座预告 | 复旦跨国法论坛第一百零八期:“2026年国际法院司法活动:期待、可能性与挑战”",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846951&ver=7162&signature=wEVXoR1GsxqM3UvcoRfh-iy*ey5PNUBlRvBvA12VstkbDM6bvHD8wWG8IQpTSlz7Z4LRa2tY3r4Jl1Ser1yhjbg5r7LklVBtck5WymxOFwj40gFge5hkRVw8rLnwQWH*&new=1",
+      "url": "https://mp.weixin.qq.com/s/1x8WL7dWVEc657M5rH8N9g",
       "account": "复旦大学法学院",
       "published_at": "2026-12-21T17:02:52+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:doc-14959149107737647073",
       "title": "泡沫退潮,答案浮现:2027 年,什么值得投? | 2026复旦大学管理学院创投论坛",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846949&ver=7162&signature=CksRCWK9tRboF*Z*pO7YpsXnm76TIktqgyRMlZjLGWqJEiXOVhBXudvaGCauzLIpzOwC-4irdFBvYy*AHIq-Jcw308su2iOevifwuMBMFmPYckKhbJ*U1xeyjXrFy03k&new=1",
+      "url": "https://mp.weixin.qq.com/s/LWwNefhJPq6stiz16pBNgA",
       "account": "复旦管院",
       "published_at": "2026-12-21T16:14:57+08:00",
       "is_activity": false
@@ -3639,7 +3639,7 @@
     {
       "article_key": "id:doc-4141136112754995266",
       "title": "讲座预告 | 大气与海洋科学系一周学术报告一览(2026.12.21-12.25)",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847271&ver=7162&signature=BkKVcvlFd40y9AM3Eo1y-4QguUjlidPm3VEXp1ex*3*LuIitqzHgAT5u9wb5d7vP7JbgrpD0hG30N6Md6DLnKAT18KV8tV31aJLEBggV8zLUmZjb9atImpGJF5f6P77P&new=1",
+      "url": "https://mp.weixin.qq.com/s/44mYBfylzOoCwMZu8A9SwA",
       "account": "和风沐雨光华复旦",
       "published_at": "2026-12-21T16:02:32+08:00",
       "is_activity": false
@@ -3775,10 +3775,10 @@
     {
       "article_key": "id:doc-3756092961013748935",
       "title": "艺术工坊第77期|此生成章:生命叙事写作疗愈工作坊",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847062&ver=7162&signature=5DDNhtPtYL-tz0K18T7XO8U-n-FGYTynUBCCEWs6Bwcl6Hlvoo6t10IUs7*z*5Ag-qmUZ*PJ11tu6uGkIdD8b0aUidh03vhTnU-GtTBK6JKXybL04obGtbGdbm0YDw6o&new=1",
+      "url": "https://mp.weixin.qq.com/s/FWX10mJDDaEeawt3VXvTeQ",
       "account": "复旦大学哲学学院",
       "published_at": "2026-12-20T19:02:34+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:doc-2068240687938083019",
@@ -4607,10 +4607,10 @@
     {
       "article_key": "id:doc-15199540771092586325",
       "title": "讲座预告|Dina Emundts:康德“力学的崇高”理论中的道德自我意识",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797847062&ver=7162&signature=5DDNhtPtYL-tz0K18T7XO8U-n-FGYTynUBCCEWs6Bwc*7JqMuPCBLhaNqoWU6IvokZNfSeAjJDLNb6F4N1BSa8l31qdYYC1phFdKD2P204VjNXG5Z93SLCdIAt8hIaqs&new=1",
+      "url": "https://mp.weixin.qq.com/s/YKi6cFG9rLcwfVo-LjtoQg",
       "account": "复旦大学哲学学院",
       "published_at": "2026-12-17T19:02:18+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
@@ -6835,100 +6835,56 @@
               "其他"
             ]
           }
+        },
+        {
+          "article_key": "id:doc-12498038285125301174",
+          "manual_edited": false,
+          "title": "寒假“共读一本书”志愿活动",
+          "url": "https://mp.weixin.qq.com/s/f2hn7uMVywrk7kv3axDPcA",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "寒假活动期间",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "寒假活动期间",
+          "deadline_text": "报名截止时间 2026年 12月 25日",
+          "deadline": "2026-12-25",
+          "location": "线上",
+          "registration_url": "",
+          "registration_method": "扫描二维码填写问卷并扫描问卷后二维码加入志愿者招募群",
+          "fee": "免费",
+          "organizer": "共青团复旦大学未来信息创新学院委员会、复旦大学未来信息创新学院学生会",
+          "audience": "复旦大学全体学生",
+          "departments": [
+            "未来信息创新学院"
+          ],
+          "campus": "",
+          "summary": "招募30～40名复旦学生志愿者，寒假与乌江复旦中学、向荣中学学生结对共读一本书并线上讨论。",
+          "sources": [
+            "复旦信院学生"
+          ],
+          "confidence": 0.9,
+          "is_new": false,
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
         }
       ]
     },
     {
       "title": "📅 未来 7 天开始",
       "events": [
-        {
-          "article_key": "id:MzA4NjY4NTQxNg==-2651597848-2",
-          "manual_edited": false,
-          "title": "Moral Self-Awareness in Kant’s Theory of the Dynamically Sublime 康德“力学的崇高”理论中的道德自我意识",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597848&idx=2&sn=fb547fbceb928eb87dfd1a2d65c9deb8&chksm=85c1b5aef4c34f279b515338385753181e9c0a61c4936b775627484671d994198b2dd1b12663",
-          "source_title": "",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "12月21日 18:30-20:30",
-          "start_at": "2026-12-21T18:30:00+08:00",
-          "end_at": "2026-12-21T20:30:00+08:00",
-          "end_text": "12月21日 18:30-20:30",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "线上（Zoom会议号：824 2533 0687）",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "未注明",
-          "organizer": "复旦大学哲学学院、复旦大学全球伦理研究中心",
-          "audience": "",
-          "departments": [
-            "哲学学院"
-          ],
-          "campus": "",
-          "summary": "柏林自由大学Dina Emundts主讲康德“力学的崇高”理论中的道德自我意识，12月21日线上举行。",
-          "sources": [
-            "复旦大学哲学学院"
-          ],
-          "confidence": 0.95,
-          "is_new": false,
-          "review_status": "approved",
-          "review_reason": "讲座预告信息完整，时间、地点、主办方与原文一致，可公开。",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3#s19",
-          "manual_edited": false,
-          "title": "Lecture 3—The Cheeger Problem: A Case Study in Shape Optimization",
-          "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
-          "source_title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
-          "category": "讲座",
-          "discipline": "理工",
-          "start_text": "10:00-10:45, 2026-12-22 (Tue.)",
-          "start_at": "2026-12-22T10:00:00+08:00",
-          "end_at": "2026-12-22T10:45:00+08:00",
-          "end_text": "10:00-10:45, 2026-12-22 (Tue.)",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "光华楼1601",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "Ilias Fouthi系列讲座第三讲：Cheeger问题。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
         {
           "article_key": "id:doc-741253619952634555",
           "manual_edited": false,
@@ -7232,6 +7188,50 @@
             ],
             "disciplines": [
               "其他"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-3756092961013748935",
+          "manual_edited": false,
+          "title": "此生成章：生命叙事写作疗愈工作坊",
+          "url": "https://mp.weixin.qq.com/s/FWX10mJDDaEeawt3VXvTeQ",
+          "source_title": "",
+          "category": "课程",
+          "discipline": "综合",
+          "start_text": "2026年12月25日（周五）",
+          "start_at": "2026-12-25T00:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学艺术馆3F工作站",
+          "registration_url": "",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "",
+          "audience": "本校师生及校友",
+          "departments": [
+            "哲学学院"
+          ],
+          "campus": "",
+          "summary": "艺术工坊第77期生命叙事写作疗愈工作坊，12月25日在复旦大学艺术馆3F工作站举行，限30人。",
+          "sources": [
+            "复旦大学哲学学院"
+          ],
+          "confidence": 0.85,
+          "is_new": false,
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "课程"
+            ],
+            "disciplines": [
+              "综合"
             ]
           }
         },
@@ -7540,6 +7540,50 @@
             ],
             "disciplines": [
               "理工"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-10674352720036158604",
+          "manual_edited": false,
+          "title": "复旦跨国法论坛第一百零八期：“2026年国际法院司法活动：期待、可能性与挑战”",
+          "url": "https://mp.weixin.qq.com/s/1x8WL7dWVEc657M5rH8N9g",
+          "source_title": "",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026.12.25 12:00-14:00",
+          "start_at": "2026-12-25T12:00:00+08:00",
+          "end_at": "2026-12-25T14:00:00+08:00",
+          "end_text": "2026.12.25 12:00-14:00",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学江湾校区法学楼301室",
+          "registration_url": "",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "复旦大学法学院",
+          "audience": "",
+          "departments": [
+            "法学院"
+          ],
+          "campus": "江湾校区",
+          "summary": "李珍妮主讲，回顾国际法院司法实践并分析2026年判决与咨询意见。",
+          "sources": [
+            "复旦大学法学院"
+          ],
+          "confidence": 0.95,
+          "is_new": false,
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
             ]
           }
         },
@@ -8106,50 +8150,6 @@
             ],
             "categories": [
               "其他"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-12498038285125301174",
-          "manual_edited": false,
-          "title": "寒假“共读一本书”志愿活动",
-          "url": "https://mp.weixin.qq.com/s/f2hn7uMVywrk7kv3axDPcA",
-          "source_title": "",
-          "category": "招募",
-          "discipline": "综合",
-          "start_text": "寒假活动期间",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "寒假活动期间",
-          "deadline_text": "报名截止时间 2026年 12月 25日",
-          "deadline": "2026-12-25",
-          "location": "线上",
-          "registration_url": "",
-          "registration_method": "扫描二维码填写问卷并扫描问卷后二维码加入志愿者招募群",
-          "fee": "免费",
-          "organizer": "共青团复旦大学未来信息创新学院委员会、复旦大学未来信息创新学院学生会",
-          "audience": "复旦大学全体学生",
-          "departments": [
-            "未来信息创新学院"
-          ],
-          "campus": "",
-          "summary": "招募30～40名复旦学生志愿者，寒假与乌江复旦中学、向荣中学学生结对共读一本书并线上讨论。",
-          "sources": [
-            "复旦信院学生"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "approved",
-          "review_reason": "管理员手动提交 AI 转为活动",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "招募"
             ],
             "disciplines": [
               "综合"
