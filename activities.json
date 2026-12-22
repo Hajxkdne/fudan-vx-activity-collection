@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:12:26+08:00",
+  "generated_at": "2026-12-22T23:21:48+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,8 +3577,8 @@
       }
     }
   ],
-  "new_count": 0,
-  "total": 31,
+  "new_count": 3,
+  "total": 34,
   "articles": [
     {
       "article_key": "id:doc-11086009780303127032",
@@ -3615,10 +3615,10 @@
     {
       "article_key": "id:doc-17207716287364284388",
       "title": "上海活动|基模与科学&工程 | 材料/生物/虚拟细胞/自动化实验/工程设计/CAD | Foundation Models × Science & Engineering",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797933444&ver=7164&signature=CHc14q*aaTzLRkWWPLHx*5HloQli1SdcPARmZOukDTrh734lBNzk6cAx4RWBb9DAzv9sRE2h5qzU9MyJ6C-xJwQ8ZMd6j1c3e-lv8ujdN2rdBWRq*x*q5DiLgV5xkyYt&new=1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MzIxNjgzNg==&mid=2247484498&idx=1&sn=71ea4d51a2e53eb8bc3439acddb848f1",
       "account": "FDUAISA",
       "published_at": "2026-12-22T13:49:04+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:doc-17509420632347220222",
@@ -3655,10 +3655,10 @@
     {
       "article_key": "id:doc-18033232892087488673",
       "title": "每周影院 | 第134期 《八仙!》:没有法术,也能过海",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797934061&ver=7164&signature=iBSiUwEOgKp7XR8wfZdBmmGZonvoImU-mSDhPOy0p5awq2lECpmtK5eiYhjSmr-Y*9*jHg-IBjC52nbmkUcPdyrl5Fale3Xuo2Z-oG*w3uoC2qY4P0yNDIMcPlOIM7rX&new=1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY5MTAyMzA0NA==&mid=2247570104&idx=1&sn=318707d9def2356cb3f91015e6ecbce7",
       "account": "复旦江湾生活园区",
       "published_at": "2026-12-22T09:00:45+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:doc-16715412493587880467",
@@ -3711,10 +3711,10 @@
     {
       "article_key": "id:doc-6654102638509914135",
       "title": "讲座预告|郭晓东:因“辞”见义与比“例”推义——论董仲舒与何休诠释《春秋》的方法论异同",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797933407&ver=7164&signature=4rcm80W-Ly9Dq7DBpBAL4uEvxyeEAzZkmxkbAh5-m8M102vP6g*gdnngQ*7ASeKwVLgHduaYIEBFUBthrsBjjSJgJ1qHIq9V8hfBjvvxotHKTXaSb0vnZLBQS0AOPLtZ&new=1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597916&idx=2&sn=93bf84f615dcda0c366f1364d82252c1",
       "account": "复旦大学哲学学院",
       "published_at": "2026-12-21T20:41:51+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:doc-6631612938917580687",
@@ -7114,6 +7114,48 @@
           }
         },
         {
+          "article_key": "id:doc-18033232892087488673",
+          "manual_edited": false,
+          "title": "每周影院 | 第134期 《八仙!》放映",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY5MTAyMzA0NA==&mid=2247570104&idx=1&sn=318707d9def2356cb3f91015e6ecbce7",
+          "source_title": "",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "2026年12月23日（周三）18:00",
+          "start_at": "2026-12-23T18:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "江湾生活园区4号楼2楼活动室1",
+          "registration_url": "",
+          "registration_method": "扫码",
+          "fee": "",
+          "organizer": "复旦江湾生活园区",
+          "audience": "",
+          "departments": [],
+          "campus": "江湾校区",
+          "summary": "江湾生活园区每周影院第134期放映电影《八仙！》，12月23日18:00在4号楼2楼活动室1，扫码报名。",
+          "sources": [
+            "复旦江湾生活园区"
+          ],
+          "confidence": 0.6,
+          "is_new": true,
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "休闲社团"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
+            ]
+          }
+        },
+        {
           "article_key": "id:doc-16511065720393435517#s1",
           "manual_edited": false,
           "title": "网球院队训练",
@@ -7286,6 +7328,50 @@
             ],
             "disciplines": [
               "理工"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-6654102638509914135",
+          "manual_edited": false,
+          "title": "复旦中国哲学学术前沿报告会第六场",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjY4NTQxNg==&mid=2651597916&idx=2&sn=93bf84f615dcda0c366f1364d82252c1",
+          "source_title": "",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026年12月24日（周四）18:30-20:30",
+          "start_at": "2026-12-24T18:30:00+08:00",
+          "end_at": "2026-12-24T20:30:00+08:00",
+          "end_text": "18:30-20:30",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学光华楼西主楼2401",
+          "registration_url": "",
+          "registration_method": "无需报名",
+          "fee": "免费",
+          "organizer": "复旦中国哲学学科点",
+          "audience": "面向公众开放",
+          "departments": [
+            "哲学学院"
+          ],
+          "campus": "",
+          "summary": "郭晓东主讲董仲舒与何休诠释《春秋》方法论异同，才清华主持。",
+          "sources": [
+            "复旦大学哲学学院"
+          ],
+          "confidence": 0.95,
+          "is_new": true,
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
             ]
           }
         },
@@ -7988,6 +8074,48 @@
             ],
             "disciplines": [
               "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-17207716287364284388",
+          "manual_edited": false,
+          "title": "Foundation Model x Science & Engineering 尾牙派对",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MzIxNjgzNg==&mid=2247484498&idx=1&sn=71ea4d51a2e53eb8bc3439acddb848f1",
+          "source_title": "",
+          "category": "会议",
+          "discipline": "综合",
+          "start_text": "12 月 27 日（周日）上午",
+          "start_at": "2026-12-27T00:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "上海内环内（报名通过后告知）",
+          "registration_url": "",
+          "registration_method": "扫描海报二维码填写报名问卷",
+          "fee": "未注明",
+          "organizer": "Research AI+",
+          "audience": "AI及相关领域研究者、工程师、技术创业者等",
+          "departments": [],
+          "campus": "",
+          "summary": "Research AI+主办的闭门研究者派对，聚焦基础模型与科学工程，限额100人，需扫码报名审核。",
+          "sources": [
+            "FDUAISA"
+          ],
+          "confidence": 0.8,
+          "is_new": true,
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "竞赛社团"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "综合"
             ]
           }
         }
