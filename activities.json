@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T23:21:48+08:00",
+  "generated_at": "2026-12-23T18:18:45+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,9 +3577,145 @@
       }
     }
   ],
-  "new_count": 3,
-  "total": 34,
+  "new_count": 0,
+  "total": 32,
   "articles": [
+    {
+      "article_key": "id:doc-14554282346018050813",
+      "title": "活动回顾 | 味觉育心——甜蜜烘焙暖冬",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798020839&ver=7166&signature=tpuGpEuw92QMU3*dHtuXnkR0QUYPY9M5vhxTf8BzVwTMg7ymiUuOLGN-JV8glTZrHO9Sk-CgQ6Vts4ZzSD6P1yUGAkXAxks1hlJDNbeelQBC3f-5E34xhcE6uMJcL*my&new=1",
+      "account": "复旦北苑",
+      "published_at": "2026-12-23T17:34:46+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3044899386210211206",
+      "title": "学党章,强党性|药学院2026级本科生1班党章专题学习活动回顾",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798021035&ver=7166&signature=dnNeQk3yfChL8J5Mzx0ZG8PMnztabnreoU9qiI-4AmjaayEXPKFCYPmZT1hbplHxIBrj8ASxiGz7IwMxAN-l4WlGbr-gyYvJ9e7MI76xzqWbDi1r4-scWl9lk*i71mJH&new=1",
+      "account": "FDUpharmacy",
+      "published_at": "2026-12-23T17:00:56+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4420503553404938872",
+      "title": "复旦大学基础医学院赴之江生物走访调研",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019721&ver=7166&signature=4i-GdI-DlZRzZEo7xE0m1M*YjU-gS5MKOAK3UY5Jh17UK0brpW7SH-U0cZmB1hcXjfW6s6iNfefta3UdUkcdKNTTMYf6PlhNsMyoM05-bYHzJe4RcT2FWHcXzMmjic28&new=1",
+      "account": "复旦大学基础医学院",
+      "published_at": "2026-12-23T16:37:54+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-6996511944330929128",
+      "title": "复旦上医🤝申康中心,共创高质量发展新篇章!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019638&ver=7166&signature=opzWo4tnPHE5-S7QwVf72N-RT-Lz9FvjmsDbCSn07HWtA9giTN3nzG57flTs53qd0ZjlLUqkdEDO6DRVSWoNu6YXBEjmPVHosiRVTlfZVS75aIpBY6OgI4UglZho9NNh&new=1",
+      "account": "复旦上医",
+      "published_at": "2026-12-23T16:28:58+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-18321885967791241905",
+      "title": "大气与海洋科学系第三期研究生科普课程评课活动顺利举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019977&ver=7166&signature=IdEeWcs2ci31IV0rqDzh7P96ywbJwrFLshPK5KLeuWPrqbBRkGc4DdslDZiKTTmNPOSnJWOEBovvlwR2ZPOs-gI8gRpFgYSUsnApwsWR-DIEe1rw0KvkbqvDd29NJMR-&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-23T15:30:29+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13189217131839968763",
+      "title": "复旦大学昆曲研习社《牡丹亭》反串同期小记",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798020511&ver=7166&signature=6tafExnktjDc3*QtU2DxxOr5H6ld1qKHWQY-ABcXPLV8qLo57mF60F4fiyc1sgy-dEE4CZ1KTZyNUvTTrdgvuspWc1pUpo-IuVR6D4JmyIaJhPK8k33I3zKTO4ukV2VQ&new=1",
+      "account": "复旦昆曲研习社",
+      "published_at": "2026-12-23T14:10:15+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9017194651146678026",
+      "title": "复旦大学第十一届光华青年学者论坛 | 中国语言文学分论坛 诚邀海内外英才",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019663&ver=7166&signature=LOiUBoYg79YQ*fbAsHqHBZFEV3vbNAzpNBjG9de5Mau8-JzPw40vAebpqIoJfBsSqFZBzZAJBoK-8zsJoFsyQCM9KCoUxqlATP96tkT3dJZfyr1N3bn**sOiUG1CKQEO&new=1",
+      "account": "复旦中文",
+      "published_at": "2026-12-23T13:36:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16377981000868467098",
+      "title": "从“航天”到“商业航天”还有多远?复旦管院汇聚产业力量共探航天商业化之路",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019709&ver=7166&signature=etmCB3IC2VMslsO3yYyfRul6CWxHzvSiW*a62zsM3TrldD2hIynjMeFE7rMHoR7*OswUbVPNi1HPbZEGTnXLJfLoqvq0nmWtPPDKJB48WV2KXdZtNU3oiBq3IKLnGmr0&new=1",
+      "account": "复旦管院",
+      "published_at": "2026-12-23T12:55:53+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3946046372073319630",
+      "title": "今天,为这一年的坚持打个卡|复旦管院第六个绿色行动日",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019709&ver=7166&signature=etmCB3IC2VMslsO3yYyfRul6CWxHzvSiW*a62zsM3TqfI7X-ul1Sz9cVRXThAFVlLNzBneHrFVuKlnK6q2F7nahMQMo2OQH4rcR2IQwQFLh32LR-Yl8hmEOFk6uOobX2&new=1",
+      "account": "复旦管院",
+      "published_at": "2026-12-23T12:55:53+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1223422549622425196",
+      "title": "复旦优秀作业| “我思故我在”与普遍怀疑讨论稿",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798020222&ver=7166&signature=Hxw2J32-AUWrKb1ewqD-a07KEI1zmrCJcQY0Ltb*69eHXBqohjnhyaANPwM0itCNKUjDki3zqKWqB16IDMNtwFKZnnW*2YqWD3chtlzyibpJISlxJaG*P07MO*U9MPDT&new=1",
+      "account": "复旦文理学社",
+      "published_at": "2026-12-23T11:37:13+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14945938194525209052",
+      "title": "我所沈成平教授团队与合作者在《Science Advances》上发表关于全粲四夸克态家族研究成果",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019974&ver=7166&signature=6sMv5Rj86gLwUSHRbBd4emfo*O22HYazGLb33Bn4a7hw2Rams3HNoQpqer82NJ-1Tt5uAmPs8Tq09CBQKSw8s6-d5JR7hcdyMuCtAqQGo0VYIc5jbnB80m8-guQgsX50&new=1",
+      "account": "旦核旦微",
+      "published_at": "2026-12-23T09:00:29+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7878240300683566802",
+      "title": "今日冬至丨昼短情长,请查收数院熊的冬日生活指南",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019705&ver=7166&signature=6MOi4lTAKI3j1PqVarfNb8twH59hWtgp8Rlvc-tJ2tfCIOjwQ68SIKz2JFMMOlNX0rqIECeEP44j0h0P7jki*sU66QsgchAlbUrn-lt*cbCHnPT0eiVZBCcws66OEf3-&new=1",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-22T21:36:54+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7085040065495519911",
+      "title": "童心遇科普,青春暖课堂|二联小学科普志愿活动回顾",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798021015&ver=7166&signature=oR2Bitnf-pYuiY16CwWm*ebzGd9*9H-*pjXy9X2Pn1exbL3aozyUxHJYyvAKWM6eLQ2Evr1mXEu*xISlw2IhNDRhmYk1WyIwXMLCMfEyyxJuOX50ac7JQUJQkbXRbbbQ&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2026-12-22T21:04:49+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3596293918484655686",
+      "title": "五育赋能・美好“室”光丨祝贺立德605寝室荣获“标兵寝室”称号",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798021015&ver=7166&signature=oR2Bitnf-pYuiY16CwWm*ebzGd9*9H-*pjXy9X2Pn1daX2*ZXnLmSPjAXBTnALVODgKGg-Mvl35vSTlSn*-UBtMdA9OVeZh4VkGgodB4vJSS3R5*gHBbu0MUNiI5IA2v&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2026-12-22T21:04:49+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13130854907416374306",
+      "title": "交叉融合共话未来,华山血液科承办第十一届海上血液学术会议",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798020015&ver=7166&signature=W3gDU7nwKVSmNWTgLkBrsm4YLPYnoF05jFSGUDoqGqA71hpqYSosNu*-RvK-Oxj8-KCzjwuXwUZLTspW3oZ6zZdCjINYvm-PVuyLuhZosVcuo79kkVyFXKPTl86ZAzUm&new=1",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-22T18:50:11+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14958371621433818474",
+      "title": "《人间像素》系友特辑 | 在变化中寻找可能:AI时代有跨度的人",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019858&ver=7166&signature=Ws4trc8oKxr3V2rcfF7Ccni-xDOcnGhxn1dsaIWa2vTyxWpf6SLqeB4FCJ9q-Ia*JiqkJjeCgDtKtxNNmkpIysmCbLfcquwCHBNqGTuwLshrG4FCsmTTi7edJpCxdKCO&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-22T18:30:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14868910822129757721",
+      "title": "讲座回顾|凝定躁动:本雅明《拱廊街计划J卷波德莱尔》的思想现场",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019858&ver=7166&signature=Ws4trc8oKxr3V2rcfF7Ccni-xDOcnGhxn1dsaIWa2vRkYm5AeKlwG6jv9rvEUqzODH05eyaJYK2m5OrI6BZl*QrLfUftZl7*cSVEhKhBOanqwBVjeyW8ppMfq9Pcs8C8&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-22T18:30:00+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-11086009780303127032",
       "title": "学海泛舟 | 复旦大学外文学院举办“文化外译与中法文明互鉴”系列讲座",
@@ -3754,6 +3890,14 @@
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797933470&ver=7164&signature=5S3dIphTKJ3kOG4WXS0jPqr14MlT9gLM2ZTnlhhq13bQDoYPW8LSIJA6gOkCcXOyFHKF4r15T571Y2MK9dyH4HgkTzCx87lJC2ZfwlIX3T1Krr5VjoTOUOwBY8WnYZPZ&new=1",
       "account": "复旦大学社会发展与公共政策学院",
       "published_at": "2026-12-21T19:17:01+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7731170221496821012",
+      "title": "ICC 2027: Capital, Technology and the Planet on the Road to 2030丨EMF",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019972&ver=7166&signature=*Y-gxoEhySZohpv5BqDGZmuMYhdJ9b2FGk6zROzHvBcu28vr-hSEX7n1xwPDDR4J8pAVQABEY8EjvsLArC2jpxKUi9K79V4iLVxEaVsbwmvB-4K5eGpu8w7e1uYTHrnl&new=1",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-21T19:10:43+08:00",
       "is_activity": false
     },
     {
@@ -6979,48 +7123,6 @@
       "title": "⏰ 3 天内截止",
       "events": [
         {
-          "article_key": "id:Mzg3MjU5NDEzNg==-2247506706-1",
-          "manual_edited": false,
-          "title": "重装千八",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506706&idx=1&sn=022654eebaa02a55033143c720a39526&chksm=cf2c2a03eb28ac9de4061783dae6599de4b29ee1cb4e56b8e9ff86b75e2a2e0026ae0fb453fe",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "活动时间：12.31-1.3",
-          "start_at": "2026-12-31T18:30:00+08:00",
-          "end_at": "2027-01-03T19:30:00+08:00",
-          "end_text": "活动时间：12.31-1.3",
-          "deadline_text": "12月22日20:00截止",
-          "deadline": "2026-12-22",
-          "location": "浙江龙泉、庆元交界的洞宫山脉（千八穿越线路）",
-          "registration_url": "",
-          "registration_method": "关注本公众号，转发此推送至朋友圈；注册登协小程序，填写报名问卷；加入预报名群",
-          "fee": "540 RMB/人（多退少补）",
-          "organizer": "复旦大学登山探险协会",
-          "audience": "有重装徒步经验、体能较好的徒步者（本校及本社成员优先）",
-          "departments": [],
-          "campus": "",
-          "summary": "复旦大学登山探险协会组织12.31-1.3重装千八穿越，费用540元，12月22日20:00报名截止。",
-          "sources": [
-            "复旦大学登山探险协会"
-          ],
-          "confidence": 0.75,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "确认为可报名的重装徒步活动，但报名链接为图片无法提取，需人工复核报名入口。",
-          "tags": {
-            "kinds": [
-              "休闲社团"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
           "article_key": "id:doc-12498038285125301174",
           "manual_edited": false,
           "title": "寒假“共读一本书”志愿活动",
@@ -7063,56 +7165,56 @@
               "综合"
             ]
           }
+        },
+        {
+          "article_key": "id:MzAxNTAzMzkwNQ==-2652451817-2",
+          "manual_edited": false,
+          "title": "2027年复旦国务学院第六、七期“比较治理”海外讲习班",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451817&idx=2&sn=e03fc8854a8acd47c530d7d659ea1d6a&chksm=814d59ef5ed95176ba3c041a98a8c60658c982126adc11117d7c733a69181888b9fde473cd95",
+          "source_title": "",
+          "category": "课程",
+          "discipline": "文社",
+          "start_text": "2027年1月18日-1月22日在印度尼西亚雅加达、1月25日-1月29日在南非约翰内斯堡",
+          "start_at": "2027-01-18T00:00:00+08:00",
+          "end_at": "2027-01-29T00:00:00+08:00",
+          "end_text": "1月25日-1月29日在南非约翰内斯堡",
+          "deadline_text": "报名时间：2026年12月15日（周二）-12月25日（周日）24:00",
+          "deadline": "2026-12-26",
+          "location": "印度尼西亚雅加达、南非约翰内斯堡",
+          "registration_url": "https://v.wjx.cn/vm/PLuDYlu.aspx#",
+          "registration_method": "问卷报名（印尼站：https://v.wjx.cn/vm/PLuDYlu.aspx#；南非站：https://v.wjx.cn/vm/QxHLre1.aspx#）",
+          "fee": "课程免收学费，学生需负担国际机票及食宿行等费用",
+          "organizer": "复旦大学国际关系与公共事务学院",
+          "audience": "复旦大学全校在校生和校友",
+          "departments": [
+            "国际关系与公共事务学院"
+          ],
+          "campus": "",
+          "summary": "国务学院招募全校在校生和校友参加2027年1月印尼、南非两站“比较治理”海外讲习班，12月25日24:00截止报名。",
+          "sources": [
+            "复旦国务学院"
+          ],
+          "confidence": 0.8,
+          "is_new": false,
+          "review_status": "needs_review",
+          "review_reason": "确认为招募活动，但报名截止应为12月25日24:00，且有两个报名链接，需人工确认。",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "课程"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
         }
       ]
     },
     {
       "title": "📅 未来 7 天开始",
       "events": [
-        {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3#s20",
-          "manual_edited": false,
-          "title": "Lecture 4—Probabilistic Methods in Shape Optimization: Brownian Motion and PDEs",
-          "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
-          "source_title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
-          "category": "讲座",
-          "discipline": "理工",
-          "start_text": "10:00-10:45, 2026-12-23 (Wed.)",
-          "start_at": "2026-12-23T10:00:00+08:00",
-          "end_at": "2026-12-23T10:45:00+08:00",
-          "end_text": "10:00-10:45, 2026-12-23 (Wed.)",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "光华楼1601",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "Ilias Fouthi系列讲座第四讲：形状优化概率方法。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
         {
           "article_key": "id:doc-18033232892087488673",
           "manual_edited": false,
@@ -7140,7 +7242,7 @@
             "复旦江湾生活园区"
           ],
           "confidence": 0.6,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -7360,7 +7462,7 @@
             "复旦大学哲学学院"
           ],
           "confidence": 0.95,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -8104,7 +8206,7 @@
             "FDUAISA"
           ],
           "confidence": 0.8,
-          "is_new": true,
+          "is_new": false,
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -8163,50 +8265,6 @@
             ],
             "disciplines": [
               "其他"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MzAxNTAzMzkwNQ==-2652451817-2",
-          "manual_edited": false,
-          "title": "2027年复旦国务学院第六、七期“比较治理”海外讲习班",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTAzMzkwNQ==&mid=2652451817&idx=2&sn=e03fc8854a8acd47c530d7d659ea1d6a&chksm=814d59ef5ed95176ba3c041a98a8c60658c982126adc11117d7c733a69181888b9fde473cd95",
-          "source_title": "",
-          "category": "课程",
-          "discipline": "文社",
-          "start_text": "2027年1月18日-1月22日在印度尼西亚雅加达、1月25日-1月29日在南非约翰内斯堡",
-          "start_at": "2027-01-18T00:00:00+08:00",
-          "end_at": "2027-01-29T00:00:00+08:00",
-          "end_text": "1月25日-1月29日在南非约翰内斯堡",
-          "deadline_text": "报名时间：2026年12月15日（周二）-12月25日（周日）24:00",
-          "deadline": "2026-12-26",
-          "location": "印度尼西亚雅加达、南非约翰内斯堡",
-          "registration_url": "https://v.wjx.cn/vm/PLuDYlu.aspx#",
-          "registration_method": "问卷报名（印尼站：https://v.wjx.cn/vm/PLuDYlu.aspx#；南非站：https://v.wjx.cn/vm/QxHLre1.aspx#）",
-          "fee": "课程免收学费，学生需负担国际机票及食宿行等费用",
-          "organizer": "复旦大学国际关系与公共事务学院",
-          "audience": "复旦大学全校在校生和校友",
-          "departments": [
-            "国际关系与公共事务学院"
-          ],
-          "campus": "",
-          "summary": "国务学院招募全校在校生和校友参加2027年1月印尼、南非两站“比较治理”海外讲习班，12月25日24:00截止报名。",
-          "sources": [
-            "复旦国务学院"
-          ],
-          "confidence": 0.8,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "确认为招募活动，但报名截止应为12月25日24:00，且有两个报名链接，需人工确认。",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "课程"
-            ],
-            "disciplines": [
-              "文社"
             ]
           }
         },
