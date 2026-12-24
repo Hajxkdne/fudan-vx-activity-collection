@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T18:18:45+08:00",
+  "generated_at": "2026-12-24T17:53:14+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3578,7 +3578,7 @@
     }
   ],
   "new_count": 0,
-  "total": 32,
+  "total": 28,
   "articles": [
     {
       "article_key": "id:doc-14554282346018050813",
@@ -3895,10 +3895,10 @@
     {
       "article_key": "id:doc-7731170221496821012",
       "title": "ICC 2027: Capital, Technology and the Planet on the Road to 2030丨EMF",
-      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019972&ver=7166&signature=*Y-gxoEhySZohpv5BqDGZmuMYhdJ9b2FGk6zROzHvBcu28vr-hSEX7n1xwPDDR4J8pAVQABEY8EjvsLArC2jpxKUi9K79V4iLVxEaVsbwmvB-4K5eGpu8w7e1uYTHrnl&new=1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707684&idx=2&sn=b1f3cff4f35ede287e96d88c1369377c",
       "account": "复旦大学国际金融学院",
       "published_at": "2026-12-21T19:10:43+08:00",
-      "is_activity": false
+      "is_activity": true
     },
     {
       "article_key": "id:doc-17798101278475735081",
@@ -6997,6 +6997,14 @@
       "is_activity": true
     },
     {
+      "article_key": "id:doc-914009925840524316",
+      "title": "理论学习丨复旦大学基层就业服务协会开展11月专题学习活动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798078531&ver=7167&signature=alw9ommk5LpMmjGT9FIdiB1F2uW-16m5yANm8uL9r-85ux5X-mB2erGMefmdsPPUC70YdDE2G1iI71F*YPKylb2vsbhYSjWgmIot4KBlizqQKcspdOs2u66e1fW9rQf*&new=1",
+      "account": "复旦基层就业",
+      "published_at": "2026-11-25T20:02:00+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:WR15wqAXuGDOBWHDsvCVZBTrC2HBSY4a8Gqe657Exu7RuFJWFwP03nEhyCIuCpo6N81wzF1l2LL",
       "title": "以青春步履，致敬九秩荣光丨“九秩同行·一二·九接力跑”活动回顾",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651925612&idx=1&sn=86a3bfff19ce363badc7d7782c3eeda8&chksm=816ae4f0fb823dbf32ca3d74e6286b5c3c6837555cbf9c39eaf3bfb9283f7ef66a708dd6763a#rd",
@@ -7075,6 +7083,14 @@
       "account": "复旦大学学生科协",
       "published_at": "2026-11-25T09:01:26+08:00",
       "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14493868059801410005",
+      "title": "理论学习丨复旦大学基层就业服务协会开展10月专题学习活动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798078531&ver=7167&signature=alw9ommk5LpMmjGT9FIdiB1F2uW-16m5yANm8uL9r-*uK9qNJT9AN1WI1C21nQW5iNjCE**y-tRsOxURzIwE8GZXr6yDIyCeSuYokO1WV0*HCJM1hJZEkzU2pvB7v141&new=1",
+      "account": "复旦基层就业",
+      "published_at": "2026-11-09T20:00:35+08:00",
+      "is_activity": false
     }
   ],
   "notices": [
@@ -7116,6 +7132,12 @@
       "医科",
       "综合",
       "其他"
+    ],
+    "campuses": [
+      "邯郸校区",
+      "江湾校区",
+      "枫林校区",
+      "张江校区"
     ]
   },
   "groups": [
@@ -7152,6 +7174,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T14:40:40+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -7196,6 +7219,7 @@
           ],
           "confidence": 0.8,
           "is_new": false,
+          "created_at": "2026-12-17T21:44:31+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为招募活动，但报名截止应为12月25日24:00，且有两个报名链接，需人工确认。",
           "tags": {
@@ -7215,224 +7239,6 @@
     {
       "title": "📅 未来 7 天开始",
       "events": [
-        {
-          "article_key": "id:doc-18033232892087488673",
-          "manual_edited": false,
-          "title": "每周影院 | 第134期 《八仙!》放映",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzY5MTAyMzA0NA==&mid=2247570104&idx=1&sn=318707d9def2356cb3f91015e6ecbce7",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "2026年12月23日（周三）18:00",
-          "start_at": "2026-12-23T18:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "江湾生活园区4号楼2楼活动室1",
-          "registration_url": "",
-          "registration_method": "扫码",
-          "fee": "",
-          "organizer": "复旦江湾生活园区",
-          "audience": "",
-          "departments": [],
-          "campus": "江湾校区",
-          "summary": "江湾生活园区每周影院第134期放映电影《八仙！》，12月23日18:00在4号楼2楼活动室1，扫码报名。",
-          "sources": [
-            "复旦江湾生活园区"
-          ],
-          "confidence": 0.6,
-          "is_new": false,
-          "review_status": "approved",
-          "review_reason": "管理员手动提交 AI 转为活动",
-          "tags": {
-            "kinds": [
-              "休闲社团"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-16511065720393435517#s1",
-          "manual_edited": false,
-          "title": "网球院队训练",
-          "url": "https://mp.weixin.qq.com/s/t1vHRwi3Y8qoEvEf3wUSqg",
-          "source_title": "数学科学学院一周体育活动预览(2026.12.21-2026.12.27)",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "2026/12/23 19:00 星期三",
-          "start_at": "2026-12-23T19:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "北区网球场",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "数学科学学院网球院队训练，12月23日19:00在北区网球场举行。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "approved",
-          "review_reason": "原文仅列出两项独立体育活动，拆分完整无过拆，时间地点证据均可逐字对应，字段可靠。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-16511065720393435517#s2",
-          "manual_edited": false,
-          "title": "羽毛球爱好者自由活动",
-          "url": "https://mp.weixin.qq.com/s/t1vHRwi3Y8qoEvEf3wUSqg",
-          "source_title": "数学科学学院一周体育活动预览(2026.12.21-2026.12.27)",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "2026/12/23 19:00 星期三",
-          "start_at": "2026-12-23T19:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "正大体育馆",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "羽毛球爱好者",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "羽毛球爱好者自由活动，12月23日19:00在正大体育馆举行。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "approved",
-          "review_reason": "原文仅列出两项独立体育活动，拆分完整无过拆，时间地点证据均可逐字对应，字段可靠。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3#s3",
-          "manual_edited": false,
-          "title": "Statistical inference for infinite-dimensional non-linear dynamical systems",
-          "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
-          "source_title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
-          "category": "讲座",
-          "discipline": "理工",
-          "start_text": "2026-12-24 星期四 10:00-12:00",
-          "start_at": "2026-12-24T10:00:00+08:00",
-          "end_at": "2026-12-24T12:00:00+08:00",
-          "end_text": "2026-12-24 星期四 10:00-12:00",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "Room 2201, Guanghua Eastern Main Tower",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "Richard Nickl主讲无穷维非线性动力系统统计推断。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MjM5ODQ3MjI4MQ==-2649666827-3#s16",
-          "manual_edited": false,
-          "title": "A Fast Nonconvex Algorithm for Robust Matrix Completion with Theoretical Guarantees",
-          "url": "https://mp.weixin.qq.com/s/_UzJw8t_kNwqTfxEq6zySQ",
-          "source_title": "数学科学学院一周学术活动预览（2026.12.21-2026.12.27）",
-          "category": "讲座",
-          "discipline": "理工",
-          "start_text": "2026-12-24 星期四 16:10-17:00",
-          "start_at": "2026-12-24T16:10:00+08:00",
-          "end_at": "2026-12-24T17:00:00+08:00",
-          "end_text": "2026-12-24 星期四 16:10-17:00",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "光华楼东主楼1801",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "付一宸主讲鲁棒矩阵补全快速非凸算法专题讨论。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "review_status": "needs_review",
-          "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
         {
           "article_key": "id:doc-6654102638509914135",
           "manual_edited": false,
@@ -7463,6 +7269,7 @@
           ],
           "confidence": 0.95,
           "is_new": false,
+          "created_at": "2026-12-22T18:11:03+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -7505,6 +7312,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-19T18:08:15+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -7549,6 +7357,7 @@
           ],
           "confidence": 0.85,
           "is_new": false,
+          "created_at": "2026-12-21T18:22:36+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -7593,6 +7402,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7637,6 +7447,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7681,6 +7492,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7725,6 +7537,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7769,6 +7582,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7813,6 +7627,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7857,6 +7672,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7901,6 +7717,7 @@
           ],
           "confidence": 0.95,
           "is_new": false,
+          "created_at": "2026-12-21T18:22:36+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -7945,6 +7762,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -7989,6 +7807,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8033,6 +7852,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8077,6 +7897,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8121,6 +7942,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8165,6 +7987,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-19T18:08:15+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -8207,6 +8030,7 @@
           ],
           "confidence": 0.8,
           "is_new": false,
+          "created_at": "2026-12-22T18:11:03+08:00",
           "review_status": "approved",
           "review_reason": "管理员手动提交 AI 转为活动",
           "tags": {
@@ -8254,6 +8078,7 @@
           ],
           "confidence": 0.65,
           "is_new": false,
+          "created_at": "2026-12-17T21:44:31+08:00",
           "review_status": "approved",
           "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
           "tags": {
@@ -8298,6 +8123,7 @@
           ],
           "confidence": 0.75,
           "is_new": false,
+          "created_at": "2026-12-17T21:44:31+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为校友新春大会预告，但具体时间、地点、报名方式均未公布，需人工复核。",
           "tags": {
@@ -8340,6 +8166,7 @@
           ],
           "confidence": 0.55,
           "is_new": false,
+          "created_at": "2026-12-17T18:53:37+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为寒假社会实践招募活动，但实践起止时间仅写“寒假期间”，无法确定具体日期，需人工复核。",
           "tags": {
@@ -8382,6 +8209,7 @@
           ],
           "confidence": 0.9,
           "is_new": false,
+          "created_at": "2026-12-19T18:08:15+08:00",
           "review_status": "needs_review",
           "review_reason": "管理员识图转活动；待补：start_at/location",
           "tags": {
@@ -8390,6 +8218,51 @@
             ],
             "categories": [
               "招募"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-7731170221496821012",
+          "manual_edited": false,
+          "title": "ICC 2027: The Great Re-allocation: Capital, Technology and the Planet on the Road to 2030",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707684&idx=2&sn=b1f3cff4f35ede287e96d88c1369377c",
+          "source_title": "",
+          "category": "比赛",
+          "discipline": "综合",
+          "start_text": "Event Date: March 2027",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "Application Period: December 18, 2026 – January 18, 2027, 12:00 PM (Beijing Time)",
+          "deadline": "2027-01-18",
+          "location": "",
+          "registration_url": "https://application.fisf.fudan.edu.cn/icc/external/login",
+          "registration_method": "线上申请系统注册报名",
+          "fee": "未注明",
+          "organizer": "Fudan International School of Finance (FISF)",
+          "audience": "中国籍本科一至三年级学生及全球本科在读国际学生，不限专业，需英语良好",
+          "departments": [
+            "国际金融学院"
+          ],
+          "campus": "",
+          "summary": "复旦大学国际金融学院举办ICC 2027国际挑战赛，设三条赛道，2027年3月举行，2027年1月18日截止报名。",
+          "sources": [
+            "复旦大学国际金融学院"
+          ],
+          "confidence": 0.6,
+          "is_new": false,
+          "created_at": "2026-12-23T18:18:03+08:00",
+          "review_status": "approved",
+          "review_reason": "管理员手动提交 AI 转为活动",
+          "tags": {
+            "kinds": [
+              "学院"
+            ],
+            "categories": [
+              "比赛"
             ],
             "disciplines": [
               "综合"
@@ -8426,6 +8299,7 @@
           ],
           "confidence": 0.7,
           "is_new": false,
+          "created_at": "2026-12-20T16:07:46+08:00",
           "review_status": "needs_review",
           "review_reason": "拆分基本完整，但第2条时间缺失、第17条会议日期早于发布周且证据引句需核对，部分证据引句过长。",
           "tags": {
@@ -8468,6 +8342,7 @@
           ],
           "confidence": 0.65,
           "is_new": false,
+          "created_at": "2026-12-13T00:12:43+08:00",
           "review_status": "needs_review",
           "review_reason": "确为校友可参与的年度捐赠活动，但截止时间、报名链接等关键字段原文未明确，需人工复核。",
           "tags": {
@@ -8510,6 +8385,7 @@
           ],
           "confidence": 0.75,
           "is_new": false,
+          "created_at": "2026-12-17T21:44:31+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为可报名旁听的论坛活动，但原文未给出时间、地点及报名链接，需人工复核。",
           "tags": {
