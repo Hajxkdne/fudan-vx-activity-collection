@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T10:52:54+08:00",
+  "generated_at": "2026-12-27T18:10:46+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,9 +3577,121 @@
       }
     }
   ],
-  "new_count": 8,
-  "total": 17,
+  "new_count": 19,
+  "total": 28,
   "articles": [
+    {
+      "article_key": "id:doc-16320524563781989974",
+      "title": "缅怀 | 生民未有,吾師如斯——追思恩師葉先生",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365248&ver=7174&signature=FR3AHC5vW-FbW3qDX1jIJGWdqcCDRPFwz1UE74jWZxireJ-4ZODAOhd7RuwgCUOPZB-N6mnTEyk1vl09nYRdiAKWBSc2B55t2s46aHRaAPEdYBRIsZJWi*dejOrF7mYF&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-27T17:01:23+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s9",
+      "title": "第二十一届浙江省马克思主义理论研讨会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s8",
+      "title": "纪念八七会议召开、庆祝中国人民解放军建军100周年学术研讨会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s7",
+      "title": "第十届“21世纪世界马克思主义论坛”——人工智能时代的技术、文化与审美",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s6",
+      "title": "第五届全国新时代文明实践前沿论坛",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s5",
+      "title": "学术讲座·日本政治的当前动态与未来走向",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s4",
+      "title": "学术讲座·从战友到殊途：盟军译员的抗战经历与冷战命运",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s3",
+      "title": "学术讲座·改革开放与中韩建交",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s2",
+      "title": "学术讲座·中朝关系历史脉络",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829#s1",
+      "title": "学术讲座·被遗忘的中立国：印度、瑞士与朝鲜停战",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-14798350138114695829",
+      "title": "学术信息一览(2026年第30期)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6",
+      "account": "复小马",
+      "published_at": "2026-12-27T14:01:10+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7738078021883803528",
+      "title": "来抽取你的「期末盲盒」!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651926959&idx=1&sn=75643c2085b93fadc75921f8632e3368",
+      "account": "团团在复旦",
+      "published_at": "2026-12-27T13:28:28+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3061248836900227319",
+      "title": "【番剧推荐】交汇的时间线——《你好世界》",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365700&ver=7174&signature=LTZlfkOt-LEDaRboknRLU1LBJqr7xDp4tdVuojV3YBrkWF3vaQYUxZPS8-kdI6LULSc3SaIuTWyu2cTuA7kSEdZV72PljmArGPR*OIbvzlxdhDLSmOxItxtwkt0mEOu1&new=1",
+      "account": "砚之ACG",
+      "published_at": "2026-12-27T10:01:02+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9117099218790376762",
+      "title": "新年送福丨瑞羊迎春,笔墨送福",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY5MTAyMzA0NA==&mid=2247570299&idx=1&sn=2d8807396f93a3f7b84f0034d8462d46",
+      "account": "复旦江湾生活园区",
+      "published_at": "2026-12-27T09:01:18+08:00",
+      "is_activity": true
+    },
     {
       "article_key": "id:doc-4125530820446368827",
       "title": "预告丨大师剧《步青》即将启幕!",
@@ -3845,6 +3957,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:doc-4586846577753049230",
+      "title": "在复旦管院,看见“星星的孩子”笔下的世界",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAzNzg0MA==&mid=2650643747&idx=1&sn=1df7ecefbc66f9818b5b2710a1bf27d1",
+      "account": "复旦管院",
+      "published_at": "2026-12-25T11:26:46+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:doc-7528079087303140212",
       "title": "活动回顾丨雨夜里颠倒的城市",
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798301283&ver=7172&signature=MSYapTCLefbeZCQbumzDqnuEnLDlzraDJyhwOMXh7olNnHdCEbRse381arf*8g3Hxm7iDZXSXho9qj6w1fyIR260SNeYDdlduOPWe56wPJhncE--lusYscf0p15pTst*&new=1",
@@ -4013,6 +4133,54 @@
       "is_activity": true
     },
     {
+      "article_key": "id:doc-7156617796519910112",
+      "title": "学院动态丨哲学学院获2026年望道新传媒奖六项荣誉",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365303&ver=7174&signature=I1SnQFbOaOvkR8JJc5npYfPgotCRTomzS6rdF-oBHy3-neGurh*dw213bTdQnrUBwy6kEHkzIFEtXzBLKi-GPl1QJQZQBLkYx4gHadj1EMTjR5*3YPOh0I7ZDSjO4Qt6&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-23T20:57:01+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-17100917740556776171",
+      "title": "活动回顾|入园见心:在方寸园林中安放内心",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365303&ver=7174&signature=I1SnQFbOaOvkR8JJc5npYfPgotCRTomzS6rdF-oBHy0Vnp7LHbeRQFckuKu9xAAXNWWx0lui5v7lAZrFLtqWwK3PJECSLzAPqbIX4IloqEyyM5jNPQC9Zd-lTibTgkNr&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-23T20:57:01+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9351644242192169879",
+      "title": "2027寒假数星阁志愿者招募",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666955&idx=2&sn=590f16c61bdf448d42dea03c80a20871",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-23T19:23:06+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-9200319036224525176",
+      "title": "复旦大学数学科学学院师生参访念空私募基金暨2026年度念空奖学金颁奖仪式",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365239&ver=7174&signature=tDyAIag9QZ39kG9x6-nIODk1tcFs7qDY-skA6lZMfHqOQnf8AOyDNxrbaRaY3LqYe3r446briKY0nwbA6vmpQUqNBUJmjPwN9njOwsiT4JdNi2F2aotM4Lh2kssf4nSA&new=1",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-23T19:23:06+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10709410803062181268",
+      "title": "复旦往事 | 谷超豪的这份珍档,如何跨越山海回归复旦?",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365239&ver=7174&signature=tDyAIag9QZ39kG9x6-nIODk1tcFs7qDY-skA6lZMfHoq*qg0H7eDWGOqvOS7IDQB-rdTP*i-FX*gn4QIaYkPaL-x3*UpSXewGDErE7wXSOMgMTG*m2DyjAJdkCM1yi0q&new=1",
+      "account": "复旦大数院帝国",
+      "published_at": "2026-12-23T19:23:06+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-15055739168596915534",
+      "title": "冬日暖聚,岁末情长|复旦大学法学院举办国际生期末餐叙",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365248&ver=7174&signature=FR3AHC5vW-FbW3qDX1jIJGWdqcCDRPFwz1UE74jWZxiw0nIMHhoAqz6QTOne7G*Thhhp08JFTuKMUDZxJ4sQetv5tKlxHjTcMW8mrCAYz8kPHGI4YXDT1bxOPsq4CMRG&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-23T18:01:21+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:doc-14554282346018050813",
       "title": "活动回顾 | 味觉育心——甜蜜烘焙暖冬",
       "url": "https://mp.weixin.qq.com/s?__biz=MzY4NjAxNDEyMQ==&mid=2247506007&idx=2&sn=fb845789236df264ec835b620fa5e537&chksm=f2b4d915402a669dbf46285c4d37f74e5c9429f48cfa02b9271c9ca5637a840d3aa09655481c&scene=126&sessionid=0",
@@ -4146,6 +4314,14 @@
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798019858&ver=7166&signature=Ws4trc8oKxr3V2rcfF7Ccni-xDOcnGhxn1dsaIWa2vRkYm5AeKlwG6jv9rvEUqzODH05eyaJYK2m5OrI6BZl*QrLfUftZl7*cSVEhKhBOanqwBVjeyW8ppMfq9Pcs8C8&new=1",
       "account": "复旦大学哲学学院",
       "published_at": "2026-12-22T18:30:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7992757775800653091",
+      "title": "复旦往事 | 谷超豪的这份珍档,如何跨越山海回归复旦?",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365281&ver=7174&signature=4KWswlyNpXUySl-bzDS5CzzffDBU5voX6ZrL*1fituPvQTXDvgpy5ejkNXautzo3uq6uWybZqHgD-VXvITGjhCGNaxutur-5KBUDq96K*CjKPJVc3jxi6JClHK3dEeLR&new=1",
+      "account": "复旦大学校友总会",
+      "published_at": "2026-12-22T16:58:37+08:00",
       "is_activity": false
     },
     {
@@ -4293,6 +4469,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:doc-7178968637195491023",
+      "title": "2026年\"望道新传媒奖\"揭晓,经济学院获多项荣誉",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365244&ver=7174&signature=xso9adwKbt6s0UOgz3gFdNhD*3I38*hrmlyxwGutdx-mguwZzyraSn-IoygQfOvIGOLidgp4SW1joHF4EJ0f4LG8nO8BUTwAWLX2K0nkg-MKZ5MKIdRg199SGG*2e0Y7&new=1",
+      "account": "复旦大学经济学院",
+      "published_at": "2026-12-21T19:34:11+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:doc-7504362827072256354",
       "title": "獬豸会客厅|贝卡利亚:一本小册开近代刑法先河",
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797934132&ver=7164&signature=HhMYQM6m0B9j*9j66YHsNJiIHVFB4Dlk6o829-WQVMCqhZgdwGd8oQ8bSvJ-fTlJsx9aq5z5xjvmV2RSnHtbTTRmfJyS9rM-g*VE6Fvos4yYBbkSX3zjfKLKKsWSqo*-&new=1",
@@ -4397,6 +4581,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:doc-771201000672083292",
+      "title": "以陶寄心|陶艺蘑菇灯捏塑活动回顾",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798366007&ver=7174&signature=uEGOjC3rtHcAqhffJksSwhOS2cOEfnp*BhRmKg2C4iGIrp7IV0KunNnxKwf0AGMth4hcOfm6xJcu2aOf0CuCPRuDC9s4q1P-svooqEknSpWUTdgZORc-QLrdGXNWjHwV&new=1",
+      "account": "有料材说",
+      "published_at": "2026-12-21T16:12:14+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:doc-4141136112754995266",
       "title": "讲座预告 | 大气与海洋科学系一周学术报告一览(2026.12.21-12.25)",
       "url": "https://mp.weixin.qq.com/s/44mYBfylzOoCwMZu8A9SwA",
@@ -4469,6 +4661,14 @@
       "is_activity": false
     },
     {
+      "article_key": "id:doc-2595584724567281804",
+      "title": "喜报 | 我系2023级本科生顾是获评2025-2026学年度优秀学生标兵",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365313&ver=7174&signature=ZiG9CgLht-jYSX4Y5FKMD8bcoGT70hgzFYM6BaAMiOkR69GQGRT2VOplNbGYnfrcq2TEZ1bF-OR2n74XQ9OnsKbNwRDwLR8ebNT-8LNPQxP-KxgcybeDAofgD9h536Fj&new=1",
+      "account": "复旦环境人",
+      "published_at": "2026-12-21T09:43:49+08:00",
+      "is_activity": false
+    },
+    {
       "article_key": "id:doc-7894864884951714447",
       "title": "复旦大学2026年“望道新传媒奖”揭晓,管理学院师生、平台获评八项奖项",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI5OTQwNDI0Nw==&mid=2247541378&idx=1&sn=d4bfc5900e105eaf4ea1bc24e1834b02&chksm=ede0a7a3c6d8fc481b93a507d5de0a509041d76ce8414ebb919c462ea736a90598680fb8f2f7&scene=126&sessionid=0",
@@ -4530,6 +4730,14 @@
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797846937&ver=7162&signature=pPn*eZtyzUa3VcZD4Za-lb8cXLtsGWoE4cmDjmxvqTY5fJScqS9fiIZ*ddvf9w6dm6vVut2PvEN*WNmO54wZAYP9izsw2*XkJixPjKckbFSCHFwuZsskQyalqDn0zYTW&new=1",
       "account": "复旦大数院帝国",
       "published_at": "2026-12-20T20:34:18+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-852836867259893311",
+      "title": "喜报|经济学院2023级金融保险本科生班获评复旦大学优秀学生集体标兵",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365244&ver=7174&signature=xso9adwKbt6s0UOgz3gFdNhD*3I38*hrmlyxwGutdx9RwL2tmMD2nHPWqT6E5NFkVlaihzXO1nJSXgYMmgC95pp1uWj4K631JXPpQ-lO8i6HYjc*7CKlhvmBpP1izTPo&new=1",
+      "account": "复旦大学经济学院",
+      "published_at": "2026-12-20T19:11:26+08:00",
       "is_activity": false
     },
     {
@@ -5026,6 +5234,22 @@
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1797674703&ver=7158&signature=XLBxhiO5z5h0aJIrzgHG3VcohRljUCqL4CwUoLKTkhduZ7Aefe23iA25625uCuq7OLI8kSPB9Rv7jeMSchQXBaC6t4KCxIxosnk3xkMVrPch62i-ipXscFVz243thdCi&new=1",
       "account": "复旦基层就业",
       "published_at": "2026-12-18T20:00:29+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-5741924936032986725",
+      "title": "第七届火焰杯王者荣耀电竞赛圆满落幕!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365846&ver=7174&signature=QEYB90Jm4Mqnyq4XEdhQGi4u2BpUAhRfzFmVb*dDvX5EaexRo8tro*6WlUpyQii2mfXxbkDlXQA6bkEs08O4h*evaYRPmzgmrmTkyTac5YZbapLYdA-hXI75U4vUoYKh&new=1",
+      "account": "据说有数",
+      "published_at": "2026-12-18T20:00:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-8464594251223984207",
+      "title": "数智青年,逐梦新程 | 第十一期数智团校结业仪式暨优秀学员表彰大会圆满举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365846&ver=7174&signature=QEYB90Jm4Mqnyq4XEdhQGi4u2BpUAhRfzFmVb*dDvX5jGMgv6bCLiDKOyRfsyQNw0300mcHDQBldHJe8VyXO6*zAZBDZZ371EbfwGnugEIG7UTBN5JcG-ry238p3m1-N&new=1",
+      "account": "据说有数",
+      "published_at": "2026-12-18T20:00:12+08:00",
       "is_activity": false
     },
     {
@@ -7803,6 +8027,274 @@
           }
         },
         {
+          "article_key": "id:doc-14798350138114695829#s1",
+          "manual_edited": false,
+          "title": "学术讲座·被遗忘的中立国：印度、瑞士与朝鲜停战",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026年12月28日（周一）10:00",
+          "start_at": "2026-12-28T10:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学智库楼106室",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492331&idx=1&sn=df1b7794f66ec0c7ce626c5b48a776a3&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "常成主讲，章可主持，地点智库楼106室。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-14798350138114695829#s2",
+          "manual_edited": false,
+          "title": "学术讲座·中朝关系历史脉络",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026年12月28日（周一）15:00",
+          "start_at": "2026-12-28T15:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学智库楼106室",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492304&idx=1&sn=1d0064d8aa5f4d11a333f2441c6adf5b&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "沈志华主讲，金光耀主持，地点智库楼106室。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-14798350138114695829#s3",
+          "manual_edited": false,
+          "title": "学术讲座·改革开放与中韩建交",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026年12月29日（周二）10:00",
+          "start_at": "2026-12-29T10:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学智库楼106室",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492304&idx=1&sn=1d0064d8aa5f4d11a333f2441c6adf5b&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "沈志华主讲，常成主持，地点智库楼106室。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-14798350138114695829#s4",
+          "manual_edited": false,
+          "title": "学术讲座·从战友到殊途：盟军译员的抗战经历与冷战命运",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026年12月29日（周二）15:00",
+          "start_at": "2026-12-29T15:00:00+08:00",
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学智库楼106室",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492331&idx=1&sn=df1b7794f66ec0c7ce626c5b48a776a3&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "常成主讲，章可主持，地点智库楼106室。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-14798350138114695829#s5",
+          "manual_edited": false,
+          "title": "学术讲座·日本政治的当前动态与未来走向",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "讲座",
+          "discipline": "文社",
+          "start_text": "2026年12月29日（周二）15:30-17:00",
+          "start_at": "2026-12-29T15:30:00+08:00",
+          "end_at": "2026-12-29T17:00:00+08:00",
+          "end_text": "15:30-17:00",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "复旦大学日本研究中心一楼会议室",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU2ODg4ODQ1NA==&mid=2247492160&idx=1&sn=7c64a99af866ecacd62343e7bd8fa913&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "柳泽高志主讲，王广涛主持，日本研究中心会议室。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "讲座"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-9117099218790376762",
+          "manual_edited": false,
+          "title": "迎新春写福字活动",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY5MTAyMzA0NA==&mid=2247570299&idx=1&sn=2d8807396f93a3f7b84f0034d8462d46",
+          "source_title": "",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "2026年12月30日（星期三）11:00—13:30",
+          "start_at": "2026-12-30T11:00:00+08:00",
+          "end_at": "2026-12-30T13:30:00+08:00",
+          "end_text": "2026年12月30日（星期三）11:00—13:30",
+          "deadline_text": "",
+          "deadline": null,
+          "location": "江湾新园区广场",
+          "registration_url": "",
+          "registration_method": "现场",
+          "fee": "未注明",
+          "organizer": "江湾园委会",
+          "audience": "书法爱好者及想亲手写福字的新手",
+          "departments": [],
+          "campus": "",
+          "summary": "江湾园委会在江湾新园区广场举办迎新春写福字活动，现场提供笔墨红纸，可自由创作并带走作品。",
+          "sources": [
+            "复旦江湾生活园区"
+          ],
+          "confidence": 0.9,
+          "is_new": true,
+          "created_at": "2026-12-27T18:07:32+08:00",
+          "review_status": "needs_review",
+          "review_reason": "活动信息基本明确，但原文未明确写出举办地点所属校区，需人工补录校区。",
+          "tags": {
+            "kinds": [
+              "休闲社团"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
+            ]
+          }
+        },
+        {
           "article_key": "id:doc-11044682905922352524",
           "manual_edited": false,
           "title": "新年新春送福进万家——大众篆刻进校园系列活动",
@@ -7987,6 +8479,51 @@
           }
         },
         {
+          "article_key": "id:doc-14798350138114695829#s7",
+          "manual_edited": false,
+          "title": "第十届“21世纪世界马克思主义论坛”——人工智能时代的技术、文化与审美",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "会议",
+          "discipline": "文社",
+          "start_text": "2027年4月9日-12日",
+          "start_at": "2027-04-09T00:00:00+08:00",
+          "end_at": "2027-04-12T00:00:00+08:00",
+          "end_text": "2027年4月9日-12日",
+          "deadline_text": "2027年3月22日",
+          "deadline": "2027-03-22",
+          "location": "天津",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU3NTU5Njc2Mw==&mid=2247486662&idx=1&sn=0980924d21f662ea273977e03bb9dbf8&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "天津大学马克思主义学院",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "征文论坛，截稿2027年3月22日，4月9-12日天津举行。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
           "article_key": "id:MzI1ODkzODgzOA==-2247707329-1",
           "manual_edited": false,
           "title": "2027FISF校友新春大会",
@@ -8025,6 +8562,56 @@
             ],
             "categories": [
               "其他"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-9351644242192169879",
+          "manual_edited": false,
+          "title": "2027寒假数星阁志愿者招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666955&idx=2&sn=590f16c61bdf448d42dea03c80a20871",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "1月初：开展数星阁志愿者培训会，结束后按照商议时间进行辅导。",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "12月31日前：填写报名问卷，并给出心仪的辅导方式（线下/线上）",
+          "deadline": "2026-12-31",
+          "location": "线上使用腾讯会议，线下到社区服务中心或居委会等公共空间提供辅导，少数线下志愿者在小朋友家中教学",
+          "registration_url": "",
+          "registration_method": "填写报名问卷",
+          "fee": "未注明",
+          "organizer": "复旦大学数学科学学院与上海市自强社会服务总社、上海市阳光社区青少年事务中心合作，联合新闻学院、外国语言文学学院、大数据学院、基础医学院和哲学学院",
+          "audience": "复旦大学学生志愿者（不设数学能力限制）",
+          "departments": [
+            "数学科学学院",
+            "新闻学院",
+            "外国语言文学学院",
+            "大数据学院",
+            "基础医学院",
+            "哲学学院"
+          ],
+          "campus": "",
+          "summary": "数星阁招募寒假志愿者，为中小学生提供课业辅导与心理支持，12月31日前填写报名问卷。",
+          "sources": [
+            "复旦大数院帝国"
+          ],
+          "confidence": 0.4,
+          "is_new": true,
+          "created_at": "2026-12-27T18:07:32+08:00",
+          "review_status": "needs_review",
+          "review_reason": "确认为志愿者招募活动，但原文未明确写出举办校区，需人工补录校区。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
             ],
             "disciplines": [
               "综合"
@@ -8296,6 +8883,96 @@
           }
         },
         {
+          "article_key": "id:doc-14798350138114695829#s9",
+          "manual_edited": false,
+          "title": "第二十一届浙江省马克思主义理论研讨会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "会议",
+          "discipline": "文社",
+          "start_text": "2027年5月中下旬",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "2027年4月15日",
+          "deadline": "2027-04-15",
+          "location": "浙江温州",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzQ2MTAzOA==&mid=2247487996&idx=1&sn=9de5c3aae509d9ae593560579c0a7e06&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "温州医科大学马克思主义学院",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "征文研讨会，截稿2027年4月15日，5月中下旬温州举行。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-14798350138114695829#s6",
+          "manual_edited": false,
+          "title": "第五届全国新时代文明实践前沿论坛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "会议",
+          "discipline": "文社",
+          "start_text": "暂无",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "2027年3月1日",
+          "deadline": "2027-03-01",
+          "location": "",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU5NjUyNQ==&mid=2247490670&idx=1&sn=0b8261777215247694f7824fb663b689&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "华中科技大学新时代文明实践研究院",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "征文论坛，截稿2027年3月1日，会议时间地点暂无。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
           "article_key": "id:MzkxNjI4ODk0Nw==-2247499233-1",
           "manual_edited": false,
           "title": "第六届复旦大学教育研究国际博士生论坛",
@@ -8329,6 +9006,51 @@
           "tags": {
             "kinds": [
               "学院"
+            ],
+            "categories": [
+              "会议"
+            ],
+            "disciplines": [
+              "文社"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-14798350138114695829#s8",
+          "manual_edited": false,
+          "title": "纪念八七会议召开、庆祝中国人民解放军建军100周年学术研讨会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
+          "source_title": "学术信息一览(2026年第30期)",
+          "category": "会议",
+          "discipline": "文社",
+          "start_text": "2027年7月底8月初",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "2027年3月31日",
+          "deadline": "2027-03-31",
+          "location": "",
+          "registration_url": "https://mp.weixin.qq.com/s?__biz=Mzk0MDczMjAzNw==&mid=2247488059&idx=1&sn=45b1f4ee75dd710e2532da3cad82c3c8&scene=21#wechat_redirect",
+          "registration_method": "",
+          "fee": "",
+          "organizer": "中共常州市委党校",
+          "audience": "",
+          "departments": [
+            "马克思主义学院"
+          ],
+          "campus": "",
+          "summary": "征文研讨会，截稿2027年3月31日，会议时间2027年7月底8月初。",
+          "sources": [
+            "复小马"
+          ],
+          "confidence": 0.85,
+          "is_new": true,
+          "created_at": "2026-12-27T18:08:24+08:00",
+          "review_status": "needs_review",
+          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
+          "tags": {
+            "kinds": [
+              "团委"
             ],
             "categories": [
               "会议"
