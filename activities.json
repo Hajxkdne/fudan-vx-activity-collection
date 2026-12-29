@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T18:09:12+08:00",
+  "generated_at": "2026-12-29T18:08:57+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,9 +3577,153 @@
       }
     }
   ],
-  "new_count": 4,
-  "total": 27,
+  "new_count": 2,
+  "total": 25,
   "articles": [
+    {
+      "article_key": "id:doc-3778044819280611628",
+      "title": "“智启光华 锡引未来”金融科创论坛暨2026年复旦大学无锡校友会年会成功举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538069&ver=7178&signature=6eaa6dmYmDm8V2jkcBhFN98OMWcYDBpGX7pB3OZmt69rK28D1p2JkyyMBPcbPX3ILwBaracAXwPjjIyDWSTowfwRSa7YAOln3k4aol8yeyYO4OOn-XZonXSFeAGBvKO0&new=1",
+      "account": "复旦大学校友总会",
+      "published_at": "2026-12-29T17:10:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-17787801134123582900",
+      "title": "内蒙古自治区复旦大学校友会揭牌仪式暨迎新联谊会圆满举办",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538069&ver=7178&signature=6eaa6dmYmDm8V2jkcBhFN98OMWcYDBpGX7pB3OZmt69BxFolaMOtpAR5MN0XTCuuNlAzmKuIjJBBTywSMNS0c8TKkD3aXhPOv8g3MYhkbIjZUJpMXafBVF76exwKqJkW&new=1",
+      "account": "复旦大学校友总会",
+      "published_at": "2026-12-29T17:10:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7520274285954472255",
+      "title": "媒体视点丨瘢痕深处觅毫米病灶!华山医院“金垂体”团队助力库欣病患者重归正常生活",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538164&ver=7178&signature=C0vc2gFjkEYrcmxk5YeTA-*sj*em4E1n2iGDPSRr*efTgvOfbGi4nqLyaQM3xQLiBuRxgqdYM8yX0atQM5llAztpn50xzdlUghzfTqGmrVubGPWlLhy5DirARzhfuKWi&new=1",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-29T17:02:56+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9588821178187367343",
+      "title": "缅怀|百岁华诞,一生荣耀——祝贺叶孝信教授百岁华诞 致敬对法学院的杰出贡献",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538042&ver=7178&signature=u36dLGVLYqRdXQxV2chCAvmYF-Ee-ydE*GtIAWPJ5oB8Wq07OZ2l3QGG8FTv4Am7WErby2f*RQhElWM4PEefbddscP7N7cMdI2x3i*pvYVv4rIaif6YBsJGQZF2mERpV&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-29T17:01:36+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13956621777671463606",
+      "title": "实践招募丨复旦大学2027年寒假 “千企百巷”专项科创实践项目招募启动",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804711&idx=1&sn=d72dfa4607e48ce9b947ba1c76916d47",
+      "account": "计苑菁英",
+      "published_at": "2026-12-29T16:37:04+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-1369503372129016135",
+      "title": "腾飞公示丨2026年秋季学期腾飞书院学生自我管理委员会优秀干事名单",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538077&ver=7178&signature=qgORINnKrC*7MP222lQfJELM8ub*nyKqSVbtwNd3-vL*rH8QyMKLUX24mxpkeMBFnuq2oERBwIvYV0bCg2PqFuTs2qmZZbcjDjaB05GMQ2YNeZZDhMYNEk9uQRo56jqI&new=1",
+      "account": "复旦大学腾飞书院",
+      "published_at": "2026-12-29T16:32:08+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11950623890169197804",
+      "title": "实践招募丨复旦大学2027年寒假 “千企百巷”专项科创实践项目招募启动",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457278&idx=1&sn=e9de44f1c4f65fbfeb8aa9ae708752b6",
+      "account": "复旦团委实践部",
+      "published_at": "2026-12-29T15:40:52+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-8031775071282893014",
+      "title": "乌龙古道不乌龙人物志",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538306&ver=7178&signature=5ZEVP1*gJAdkYFboqzyBba11lbtgPqdkHRSqmgUg46Dt*tV7CCnMPayknG5yTJv6alr7sxVO05LRO4bAkphfrm15Kf4k8Ule*mAnAb2ArsHAcVPMWfZDdK17AJb3Shgu&new=1",
+      "account": "复旦大学登山探险协会",
+      "published_at": "2026-12-29T11:02:57+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-8507614923573850188",
+      "title": "智能机器人与先进制造创新学院师生党支部与华中科技大学引力中心师生党支部开展共建交流活动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538615&ver=7178&signature=nwAwt4xWoSb9idxRvB23t2fnxLjfTAzMhmmNY6Nw1zn0*a1dKcJfVevJsFFZawVqRZ-IjyrXsPS-AeBZ*g92N4WzWwcsMMZdtwmuP9NYVkWs*-7EdaL*VCDlYfXb6s1U&new=1",
+      "account": "CIRAM青年",
+      "published_at": "2026-12-29T09:45:41+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12219841006942323674",
+      "title": "复旦大学基础医学院赴老年疾病国家临床医学研究中心(华山)走访调研",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538053&ver=7178&signature=mh7CfXNDgKM8vO9W4cqy-OYdiaY9tnLy*NIoPD9DeBd0jf9smecBBdAMISWeJ0-v1zicp5of7iufcdXwxb5EEkSgwLB1TEDs7Xg*p8MV-cvWaBsQXgGgMT1shtXG2JKI&new=1",
+      "account": "复旦大学基础医学院",
+      "published_at": "2026-12-29T09:04:41+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-5846881339207921058",
+      "title": "复旦大学计算与智能创新学院与复旦大学附属复兴中学签署合作框架协议",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538141&ver=7178&signature=AfLuKZBIu5Ta8gMZt295D2BrnzcD6bffspfBTvYD8MpDI8mjD7554f0A7m3WtO-QMvvwXdpz5tf3*fCzetBvIM1g40ZXKoCzCr2Jh0IZ1UxUoorGHhb-fKIuBzX*Yio7&new=1",
+      "account": "复旦大学计算与智能创新学院",
+      "published_at": "2026-12-29T09:02:43+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16782022677609115942",
+      "title": "GRL:人工智能模型与传统物理模式具有相同的次季节可预报性来源吗?",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538151&ver=7178&signature=WdYJvfTTibi2U6ObkIWTZDxd1VR4qHC3NZWDiEEHqXbr6ieMdjIduPK0hL22CzFuFKRm92xOVFZGUHUuMXcZMi1D3NNnYHu50NIxTWqWUDkVKc5yvGL938zHF40q2aPo&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-29T09:01:31+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-2046796798323645854",
+      "title": "复旦大学大气与海洋科学系王勇课题组招聘博士后(AI方向)",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538151&ver=7178&signature=WdYJvfTTibi2U6ObkIWTZDxd1VR4qHC3NZWDiEEHqXZQqVxGs-Pa8e1Zur-MdK9Ku3QduGtWKIis5Qy*wb27e**pusE3spbo2lWpk7zIt16ykJ5ziAAh*r79SqoqS4mN&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-29T09:01:31+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1225371245709701883",
+      "title": "温馨提示 | 江湾园区活动中心空间将于1月4日起暂停开放",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538550&ver=7178&signature=glxb6WpkAhH7PWtCrNda5OaXG3i25FTYvxC85YNN4eV4rYgst5Pv76hEP9Y0Cn5FSM1djwHBZv3CdU89UBmmZlpjJEMxglqLsl2oC8BypNEwvXGOWlzAgbMM4biZNfSy&new=1",
+      "account": "复旦江湾生活园区",
+      "published_at": "2026-12-29T09:01:25+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9281124101570031699",
+      "title": "回顾丨江湾匠心坊EP10:福卡DIY",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538550&ver=7178&signature=glxb6WpkAhH7PWtCrNda5OaXG3i25FTYvxC85YNN4eWDimcA9PaBurZF6lYRpUO31C18YBuAkSCqrMuZn5O6HQbE6zeakDP2aGcydNIdg*C13*kjO2Nmg8Na5T21Tj8Q&new=1",
+      "account": "复旦江湾生活园区",
+      "published_at": "2026-12-29T09:01:25+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3273884813412051975",
+      "title": "赓续薪火 笃行担当丨公共卫生学院研究生党支部2026年度党建活动风采展(一)",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538627&ver=7178&signature=cOBohOQd4Ju6Xsfml9s0YyU*O7IYzfSjp9gDBfpVyNrNgXfRshwfbHtUGgmAksHw*uBOSVfmQHeio1bfqmV3dZXE-05*3Xgtu4EOo6QSzYiVIrZPzuXUosVAWtEuupHF&new=1",
+      "account": "卫鸣",
+      "published_at": "2026-12-28T20:51:33+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12441731222082386922",
+      "title": "2025-2026学年S计划(第三期)|姚紫涵:在游戏、电波与剧场探索生活的哲学",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538094&ver=7178&signature=DUb2CqCzMbRVM52lZnVpoxUqzMXbJVc-RxjuTagaQxOJZHNwRTyQRXlVAQidZBSBptrrmTL*zNEC3vYgzWxctzRbXaSI96GTpYOjpALC3CVP5uSKXx19EScQmZK2Li2P&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-28T20:30:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12901218832846173545",
+      "title": "缅怀|不激不随,亦慈亦让——追思叶孝信先生",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798538042&ver=7178&signature=u36dLGVLYqRdXQxV2chCAvmYF-Ee-ydE*GtIAWPJ5oBi9Wci4zOSm2S1E6t-rPz2V0I03oUvMl5JJW8mKnGGJBUG-y1muTBM0kO5tDETXzmdKVjHXJaae3BEbwCu8G7x&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2026-12-28T18:11:01+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-11380878203453524675",
       "title": "有效早期识别和分层管理,华山医院李圣青团队为神经外科术后血栓防控提供新工具",
@@ -7969,57 +8113,55 @@
               "综合"
             ]
           }
+        },
+        {
+          "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
+          "manual_edited": false,
+          "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506726&idx=1&sn=d000b2abf01c18ec121f96dc43642ae6&chksm=cf27c431e96408bf1bc5c80a584d92a2fdd9ca78bd42b60cd79f3e0ffb82ce199b125c101052",
+          "source_title": "",
+          "category": "其他",
+          "discipline": "其他",
+          "start_text": "活动时间：1.5-1.9；Day 0 1.5 20：00 陵水住宿点集合",
+          "start_at": "2027-01-05T20:00:00+08:00",
+          "end_at": "2027-01-09T12:30:00+08:00",
+          "end_text": "Day 4 1.9 12:30 结束线路",
+          "deadline_text": "1月1日23:59截止",
+          "deadline": "2027-01-01",
+          "location": "海南陵水-万宁",
+          "registration_url": "",
+          "registration_method": "关注公众号并转发推送，注册登协小程序填写报名问卷，加入预报名群，添加领压微信（备注：海南+真名+花名）",
+          "fee": "1120RMB/人（多退少补）",
+          "organizer": "复旦大学登山探险协会",
+          "audience": "本校及本社成员优先，需征得家人同意",
+          "departments": [],
+          "campus": "",
+          "summary": "复旦大学登山探险协会组织1月5日至9日海南陵水-万宁轻装徒步线路，16+2人，费用1120元，1月1日23:59报名截止。",
+          "sources": [
+            "复旦大学登山探险协会"
+          ],
+          "confidence": 0.65,
+          "is_new": false,
+          "created_at": "2026-12-17T21:44:31+08:00",
+          "review_status": "approved",
+          "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
+          "tags": {
+            "kinds": [
+              "休闲社团"
+            ],
+            "categories": [
+              "其他"
+            ],
+            "disciplines": [
+              "其他"
+            ]
+          }
         }
       ]
     },
     {
       "title": "📅 未来 7 天开始",
       "events": [
-        {
-          "article_key": "id:doc-3509866070366646528#s3",
-          "manual_edited": false,
-          "title": "Mini-Workshop on Algebraic Geometry",
-          "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798304623&ver=7172&signature=KHHh7ZFrGkXyW5YWF8SgzTjov9W9SdCmI1jux93aTJXN**nVkuP1F0HWxHaT3aSvagMNb*EiuF51avWiXQGcYNnV0LIhPV8Nz-xYoGdQ6F*XSglEO8R46IEuWyVZZHv-&new=1",
-          "source_title": "数学科学学院一周学术活动预览(2026.12.28-2027.1.3)",
-          "category": "会议",
-          "discipline": "理工",
-          "start_text": "2026年12月28日-29日",
-          "start_at": "2026-12-28T00:00:00+08:00",
-          "end_at": "2026-12-29T00:00:00+08:00",
-          "end_text": "2026年12月28日-29日",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "SCMS 102, Shanghai Center for Mathematical Sciences",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "江智（上海数学中心）",
-          "audience": "",
-          "departments": [
-            "数学科学学院"
-          ],
-          "campus": "",
-          "summary": "江智组织的代数几何小型研讨会，为期两天。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.85,
-          "is_new": false,
-          "created_at": "2026-12-27T01:11:05+08:00",
-          "review_status": "approved",
-          "review_reason": "原文三场活动均独立列出，拆分无漏拆过拆，时间地点证据可逐字对应，字段可靠。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "会议"
-            ],
-            "disciplines": [
-              "理工"
-            ]
-          }
-        },
         {
           "article_key": "id:doc-12869361447872960600",
           "manual_edited": false,
@@ -8049,7 +8191,7 @@
             "复旦大学哲学学院"
           ],
           "confidence": 0.65,
-          "is_new": true,
+          "is_new": false,
           "created_at": "2026-12-28T18:06:54+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为课程展览活动，时间地点明确；但原文未明确主办/承办院系，departments 需人工核实。",
@@ -8062,96 +8204,6 @@
             ],
             "disciplines": [
               "综合"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-14798350138114695829#s1",
-          "manual_edited": false,
-          "title": "学术讲座·被遗忘的中立国：印度、瑞士与朝鲜停战",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
-          "source_title": "学术信息一览(2026年第30期)",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "2026年12月28日（周一）10:00",
-          "start_at": "2026-12-28T10:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "复旦大学智库楼106室",
-          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492331&idx=1&sn=df1b7794f66ec0c7ce626c5b48a776a3&scene=21#wechat_redirect",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "马克思主义学院"
-          ],
-          "campus": "",
-          "summary": "常成主讲，章可主持，地点智库楼106室。",
-          "sources": [
-            "复小马"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T18:08:24+08:00",
-          "review_status": "needs_review",
-          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-14798350138114695829#s2",
-          "manual_edited": false,
-          "title": "学术讲座·中朝关系历史脉络",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
-          "source_title": "学术信息一览(2026年第30期)",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "2026年12月28日（周一）15:00",
-          "start_at": "2026-12-28T15:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "复旦大学智库楼106室",
-          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492304&idx=1&sn=1d0064d8aa5f4d11a333f2441c6adf5b&scene=21#wechat_redirect",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "马克思主义学院"
-          ],
-          "campus": "",
-          "summary": "沈志华主讲，金光耀主持，地点智库楼106室。",
-          "sources": [
-            "复小马"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T18:08:24+08:00",
-          "review_status": "needs_review",
-          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "文社"
             ]
           }
         },
@@ -8225,51 +8277,6 @@
           ],
           "campus": "",
           "summary": "常成主讲，章可主持，地点智库楼106室。",
-          "sources": [
-            "复小马"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T18:08:24+08:00",
-          "review_status": "needs_review",
-          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-14798350138114695829#s5",
-          "manual_edited": false,
-          "title": "学术讲座·日本政治的当前动态与未来走向",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
-          "source_title": "学术信息一览(2026年第30期)",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "2026年12月29日（周二）15:30-17:00",
-          "start_at": "2026-12-29T15:30:00+08:00",
-          "end_at": "2026-12-29T17:00:00+08:00",
-          "end_text": "15:30-17:00",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "复旦大学日本研究中心一楼会议室",
-          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU2ODg4ODQ1NA==&mid=2247492160&idx=1&sn=7c64a99af866ecacd62343e7bd8fa913&scene=21#wechat_redirect",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "马克思主义学院"
-          ],
-          "campus": "",
-          "summary": "柳泽高志主讲，王广涛主持，日本研究中心会议室。",
           "sources": [
             "复小马"
           ],
@@ -8405,7 +8412,7 @@
             "复旦大学学生科协"
           ],
           "confidence": 0.9,
-          "is_new": true,
+          "is_new": false,
           "created_at": "2026-12-28T18:06:54+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为可报名论坛，但标题与原文不符，campus 未明确且为线上/牛津线下，需人工补录。",
@@ -8518,49 +8525,6 @@
       "title": "🗓 更远或长期",
       "events": [
         {
-          "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
-          "manual_edited": false,
-          "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506726&idx=1&sn=d000b2abf01c18ec121f96dc43642ae6&chksm=cf27c431e96408bf1bc5c80a584d92a2fdd9ca78bd42b60cd79f3e0ffb82ce199b125c101052",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "活动时间：1.5-1.9；Day 0 1.5 20：00 陵水住宿点集合",
-          "start_at": "2027-01-05T20:00:00+08:00",
-          "end_at": "2027-01-09T12:30:00+08:00",
-          "end_text": "Day 4 1.9 12:30 结束线路",
-          "deadline_text": "1月1日23:59截止",
-          "deadline": "2027-01-01",
-          "location": "海南陵水-万宁",
-          "registration_url": "",
-          "registration_method": "关注公众号并转发推送，注册登协小程序填写报名问卷，加入预报名群，添加领压微信（备注：海南+真名+花名）",
-          "fee": "1120RMB/人（多退少补）",
-          "organizer": "复旦大学登山探险协会",
-          "audience": "本校及本社成员优先，需征得家人同意",
-          "departments": [],
-          "campus": "",
-          "summary": "复旦大学登山探险协会组织1月5日至9日海南陵水-万宁轻装徒步线路，16+2人，费用1120元，1月1日23:59报名截止。",
-          "sources": [
-            "复旦大学登山探险协会"
-          ],
-          "confidence": 0.65,
-          "is_new": false,
-          "created_at": "2026-12-17T21:44:31+08:00",
-          "review_status": "approved",
-          "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
-          "tags": {
-            "kinds": [
-              "休闲社团"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
           "article_key": "id:doc-7778362133659378390",
           "manual_edited": false,
           "title": "复旦国金EMBA项目主任Coffee Chat@中国香港",
@@ -8589,7 +8553,7 @@
             "复旦大学国际金融学院"
           ],
           "confidence": 0.8,
-          "is_new": true,
+          "is_new": false,
           "created_at": "2026-12-28T18:06:54+08:00",
           "review_status": "needs_review",
           "review_reason": "活动信息基本明确，但举办地在中国香港，无法对应FduNav官方校区，需人工补录校区。",
@@ -8917,6 +8881,94 @@
           }
         },
         {
+          "article_key": "id:doc-13956621777671463606",
+          "manual_edited": false,
+          "title": "复旦大学2027年寒假“千企百巷”专项科创实践项目招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804711&idx=1&sn=d72dfa4607e48ce9b947ba1c76916d47",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "2027年寒假",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "2027年寒假",
+          "deadline_text": "报名截止时间：2027年1月5日20时",
+          "deadline": "2027-01-05",
+          "location": "",
+          "registration_url": "https://v.wjx.cn/vm/rfV8WGh.aspx#",
+          "registration_method": "填写报名问卷（链接或扫描二维码）",
+          "fee": "未注明",
+          "organizer": "复旦大学校团委（团委实践部）",
+          "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
+          "departments": [
+            "计算与智能创新学院"
+          ],
+          "campus": "",
+          "summary": "校团委招募复旦学生组队参与2027年寒假“千企百巷”科创社会实践，1月5日20时截止报名。",
+          "sources": [
+            "计苑菁英"
+          ],
+          "confidence": 0.7,
+          "is_new": true,
+          "created_at": "2026-12-29T18:07:01+08:00",
+          "review_status": "needs_review",
+          "review_reason": "确认为寒假社会实践招募，报名截止与链接明确；原文未提院系与校区，需人工补录校区。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-11950623890169197804",
+          "manual_edited": false,
+          "title": "复旦大学2027年寒假“千企百巷”专项科创实践项目招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457278&idx=1&sn=e9de44f1c4f65fbfeb8aa9ae708752b6",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "2027年寒假",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "报名截止时间：2027年1月5日20时",
+          "deadline": "2027-01-05",
+          "location": "",
+          "registration_url": "https://v.wjx.cn/vm/rfV8WGh.aspx#",
+          "registration_method": "填写报名问卷（链接或扫描二维码）",
+          "fee": "",
+          "organizer": "复旦大学校团委（团委实践部）",
+          "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
+          "departments": [],
+          "campus": "",
+          "summary": "校团委招募复旦学生组队参与2027年寒假“千企百巷”科创实践，1月5日20时截止报名。",
+          "sources": [
+            "复旦团委实践部"
+          ],
+          "confidence": 0.7,
+          "is_new": true,
+          "created_at": "2026-12-29T18:07:01+08:00",
+          "review_status": "needs_review",
+          "review_reason": "确认为寒假科创实践招募，报名截止与问卷链接明确；但原文未写明举办校区，需人工补录。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
           "article_key": "id:doc-15224031138582723780",
           "manual_edited": false,
           "title": "复旦大学江湾园委会招新",
@@ -8943,7 +8995,7 @@
             "复旦江湾生活园区"
           ],
           "confidence": 0.65,
-          "is_new": true,
+          "is_new": false,
           "created_at": "2026-12-28T18:06:54+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为园委会招新活动，但原文未明确写出校区、报名截止时间及具体报名链接，需人工补录。",
