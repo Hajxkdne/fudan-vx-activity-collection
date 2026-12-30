@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T18:08:57+08:00",
+  "generated_at": "2026-12-30T18:08:47+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3578,8 +3578,240 @@
     }
   ],
   "new_count": 2,
-  "total": 25,
+  "total": 21,
   "articles": [
+    {
+      "article_key": "id:doc-4912771727360286589",
+      "title": "聚焦AI赋能公共管理人才培养!2026年上海市MPA院校年度工作会议暨师资培训会举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624546&ver=7180&signature=I0p-sQFMTS36PVk2FcaeonzMLmHjcB9A*WF8zHguQJ*BZY3Gnnye1A9FUJ4GcJNP3iM1-yKXStfXHlgdsMtP-BaK7bb1hlKsZ-j0NHQRYcgkfZTwSuph4dwrxgkAOLES&new=1",
+      "account": "复旦国务学院",
+      "published_at": "2026-12-30T17:33:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-8752299996716697722",
+      "title": "复旦大学MPA教育中心行政秘书岗位招聘启事",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624546&ver=7180&signature=I0p-sQFMTS36PVk2FcaeonzMLmHjcB9A*WF8zHguQJ8xHdkMwWjltdCmj8ScceRyICBniEMIh3*HXsAPSQTI-C-eaJfd-MxCePx4s8CLupPM*ouFOmkj5au-yFdjhkUu&new=1",
+      "account": "复旦国务学院",
+      "published_at": "2026-12-30T17:33:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-5207056872817510169",
+      "title": "1982级政治学专业同学毕业四十周年返校活动暨“八二级政治学会议室”冠名捐赠仪式顺利举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624546&ver=7180&signature=I0p-sQFMTS36PVk2FcaeonzMLmHjcB9A*WF8zHguQJ*2gcDfz4C53VHPXhBNyJ2MIUPbQ1DuRrWaPKs0KmQAnqMVzeVaSkqeL4ToLoz86HyV1spavGUSJtHfJlEY6Zdt&new=1",
+      "account": "复旦国务学院",
+      "published_at": "2026-12-30T17:33:50+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10347332633390732913",
+      "title": "不仅写论文还能造产品 |项目式课程:从实验室走向产业端的创新实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247556188&idx=1&sn=26cf7204808e6a1bf10a6422674ebd94",
+      "account": "复旦大学教务处",
+      "published_at": "2026-12-30T17:20:01+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10427259740372822125",
+      "title": "未来信息创新学院与上海铁路局动车段共建 \"强国之路\" 思政大课教学基地",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624449&ver=7180&signature=vuAMHRk3CmsULuNGBlnwIyIDJYqCV8L3mtZEyKilaTEAG0iNR-blLVHV6z07dB2VPNQwoehLMlAHpGUrwHCiDSAunoXrml45dnDr7EIWSJtQRjEp6UOp1HggM8CkcbkF&new=1",
+      "account": "复旦大学未来信息创新学院",
+      "published_at": "2026-12-30T17:18:46+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16467653164528123009",
+      "title": "作家马伯庸把一本华山医生写的书,放进了年度书单",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624569&ver=7180&signature=z*KW7pa-3mGPqjl5mtKq99iLe9d4fp7fYf3HZdH-A7LN4euRtxXLbFitSrh8cuu2P009Bh-fbBra-Fv2vKqw7T4lIxagkTKjVi*UX3YxWa2tGAIIU*tgMhoNyeFAJZx8&new=1",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-30T17:10:09+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4061860272718260447",
+      "title": "优秀发明金奖+3,华山医院刷新上海市优秀发明选拔赛金奖纪录",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624569&ver=7180&signature=z*KW7pa-3mGPqjl5mtKq99iLe9d4fp7fYf3HZdH-A7IxiXUuYga1wPxyk*IBCkX0iVkV3OjF8bdrMp1CfQqonbsaQzYSYHW-Rh3w6J*ODyggLe-o7FdzsgjExYHyx*Dn&new=1",
+      "account": "复旦大学附属华山医院订阅号",
+      "published_at": "2026-12-30T17:10:09+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4478221640401459948",
+      "title": "活动回顾丨全会精神进园区",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624938&ver=7180&signature=TX3*suwu*-5vzgNr5blY-ir2PWd8hksLfgvW5lKRYxRT2nkWFMn2NNrjt7koYFi6P-w3OuCbYaDdOAPG8nhUTRtAYC*xR-B-OBCclmmZcN3hY8WI1tR0emkGEixji6z-&new=1",
+      "account": "复旦北苑",
+      "published_at": "2026-12-30T17:01:51+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14194346336060050214",
+      "title": "2026第八季毕凯英才PPT大赛决赛暨毕凯奖学金颁奖典礼顺利举办",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798625020&ver=7180&signature=8bWSdPwn91MP6ApTljsBGuldIrd1KYd55bz1jtv4o3gpGjXuirygdQqjZAK1frEf8vZbZVfDd7tBusSCUdqd5Z14ktFk5IFqJgTZxlwc7JwtUeYS8OdKUWLJS5cJCHUx&new=1",
+      "account": "FDUpharmacy",
+      "published_at": "2026-12-30T17:01:18+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13128429619681974658",
+      "title": "生科青年“职”通车|企业参访“从实验室到国际标准:走进上海市质检院”顺利举办",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624956&ver=7180&signature=uGkeM*KcDz1nc-0NC7SwzL7*9yixBSdpmv4QH*O-dLHc0WHFVPMhgCg5Or2EorBeQsWjfrErGZmjf01OQy2ViIZdBign6GDmWpS5CLTJlFjstWwod51epZZWFl0jNGeC&new=1",
+      "account": "复旦生音",
+      "published_at": "2026-12-30T16:31:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16147328145173390375",
+      "title": "华青团 | 上海市基层团组织交流展示活动——2026年度上海市基层团组织交流展示第十八组互访互学活动走进华山医院皮肤科",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798625017&ver=7180&signature=a8sQAa1W8HltXsHG-uYsEmVAZfDVsUlm*q2TSl93eL9y6qGNOypkicihsksnNjLTwUd3ShOb6qPuNWUOpVn0-*KyQAVoBgh9mxXJlm8-RoyD9dYHEZyPoeFbjx*qWA22&new=1",
+      "account": "复旦大学附属华山医院团委",
+      "published_at": "2026-12-30T16:23:37+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9330134525551895552",
+      "title": "不仅写论文还能造产品 |项目式课程:从实验室走向产业端的创新实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzY4NzI0NTIyMA==&mid=2247484260&idx=1&sn=d2476ef48019898507466c15644c8446",
+      "account": "复旦大学生物技术学院",
+      "published_at": "2026-12-30T15:42:47+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10214154987550078063",
+      "title": "【“弘学撷影”系列报道之十】博时基金2026年青年英才管理能力提升培训班、博时基金2026年“领英班 ”培训班在复旦大学圆满举办",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624511&ver=7180&signature=bFPIcWARWJQjyO35J3VrbOxU0nQ4Tyr*6J1ItzNGOCGOxWxcSA6GycGZMnnjUlUDeqOlT4lIDeh0itQfPd77Mka3RvopiQlMD6JBnQ1l77AW6XIYnAXU4Lm9fgqZpxyo&new=1",
+      "account": "复旦大学终身教育学院",
+      "published_at": "2026-12-30T12:58:34+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14146420426017840106",
+      "title": "为2026选一个关键词,那一定是…… | 复旦管院2026这一年",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624440&ver=7180&signature=qJScx6WDNqjy1LrFAQbF5s2frlWuMmLNfrnumFtCnq8PU4I6QfJrpgGU0h4-IlJeukbDNMqENmbez8tUm0Dug6WtLCwhpzLMc940VlR1RCbUDvQDobyzsGjjOatPoEOF&new=1",
+      "account": "复旦管院",
+      "published_at": "2026-12-30T11:45:46+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12554528039388199300",
+      "title": "招聘会报名|2027年上海市密码与网络安全行业校园招聘会",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624388&ver=7180&signature=LkP8vj9AYrdNeAO2Y3VU4kVrasbTC71PFUQ3Zn7jgPiDpxxxKuD7th5uUJYKiLWgoqvJauKFSiejQMT6OGmibnd3WVkXt6fXggYC0wUDhuH72*6ziYDqHeLnAiQ5lEG1&new=1",
+      "account": "计苑菁英",
+      "published_at": "2026-12-30T10:01:14+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13945811915506735507",
+      "title": "追光之后,把先生写进书里|腾冲科学家论坛报道研讨暨《先生与后生》新书编纂启动会举行",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624431&ver=7180&signature=XRKG1OorYCKH6KskzCYdXx9tS4vEFXDl0QxCHipwNjB14lvcm1z2CqL*BodXWZa3Pp-SnQkpLDxdr-nusw2nMRc8qKMTs8YO2cSUYkJSDgsbJtGF-5zYTWp16dgQM4kp&new=1",
+      "account": "复旦大学新闻学院",
+      "published_at": "2026-12-30T09:57:30+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-2556719821918367358",
+      "title": "华诞留影,山海华章丨第二届“祖国大好河山”主题摄影大赛评审结果出炉啦!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624555&ver=7180&signature=xmDYgfsFLFPMBuYNAWJHM7*K4GIaZsj8QBue5sEQax14*hRD9iUXxkCqIBSwe2yL*QdO9rjMf-LfU-fCzbE6OoT*zsDMUzNkx8i6fXo3-gBnWxjbpUix8i*NZcI5YfA4&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-30T09:01:15+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10447101973265674163",
+      "title": "复旦大学大气与海洋科学系魏云涛课题组招聘博士后(AI+季节内振荡、极端事件方向)",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624555&ver=7180&signature=xmDYgfsFLFPMBuYNAWJHM7*K4GIaZsj8QBue5sEQax0zN2LfgpqGHZwRKcjN8rgqFymStUwD-dVIAU0xA6e*miMV*8iGV-SjhLyzcm9stHKxDaDJpnz1ONjodyiOKczz&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-30T09:01:15+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16147627606772462878",
+      "title": "计算与智能创新学院赴京开展院企交流,深化产学研协同育人",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624544&ver=7180&signature=fixSEeorucy5SFtchwDjCkwhrohQcrmoaMrlew2l3kUu13A9d546H9fVD9XJbwqOhNNK1PvLve8PG7D7yy0eSKqg7jMRvL93DPSYXBHmZtqG8o2Vs47TMKKTu*cFij6v&new=1",
+      "account": "复旦大学计算与智能创新学院",
+      "published_at": "2026-12-30T09:00:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10172645341391552558",
+      "title": "深学笃行强党性 诚信治学育新人——我院环境卫生学党支部召开组织生活会,聚焦全面从严治党与科研育人",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624970&ver=7180&signature=Y1NaZRAxL4b1MgXc6vInpFeLokec40Nkpxl908bik6PVHT-Z9jFkwjx7geHERTdvZXIXtNI0i6-Vg3U0CsYFIIJrV0ETbMCg36JYBS7UgwHvFUOP1pihN1jxQG-U9i40&new=1",
+      "account": "复旦大学公共卫生学院",
+      "published_at": "2026-12-30T09:00:35+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1776789547862280896",
+      "title": "环境光学遥感课题组ES&T:大气遥感揭示内河航运污染的空间影响与AIS监测盲区",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624506&ver=7180&signature=ZHdBgI6cbnwq1ftORZlCJf3nLVtKjTJKrW1RsDa5dtkCkiSelk1D-ybojHkxnLgm65icqiKcIN1qlewqJ-lUc2lKOW9dzvIZY2iUHtOSQ6JkTaRDahU*8wMYuKWnnlEe&new=1",
+      "account": "复旦环境人",
+      "published_at": "2026-12-30T09:00:24+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-17610731818642074602",
+      "title": "锥面之上,家国为答丨大师剧《步青》抢票开启!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjA1ODE4Mw==&mid=2651926972&idx=1&sn=cfc12daf6bdc1efe52859efd3ebfad5f",
+      "account": "团团在复旦",
+      "published_at": "2026-12-29T22:30:13+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-206768413426203672",
+      "title": "缘起复旦,情深永续|复旦大学经济学院举行“王嵘奖助学金”捐赠仪式",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624438&ver=7180&signature=zdxojpXey6mTxZfKcAFOUClTZTxNI-0NmA1sb88ycQgUXJK7qtNxcHMjY2CSx3bD0hCQITVPxizoAeYnxOsYyTqzlz1ahn3jR2CKQzOHmkHKark*PtfHVMLnJyYY-cmL&new=1",
+      "account": "复旦大学经济学院",
+      "published_at": "2026-12-29T21:46:29+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-18185850134659102257",
+      "title": "喜报 | 环境系硕士生第三党支部获评复旦大学第十九批学生示范党支部",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624506&ver=7180&signature=ZHdBgI6cbnwq1ftORZlCJf3nLVtKjTJKrW1RsDa5dtm4n-A2rt*sGRIRL-hDaxigqj3gDwucoeaowgyUSeQo2*9DWOd1SpDcr1ky-T-uSlB9UvNfyjewbsBlyjAFzUT7&new=1",
+      "account": "复旦环境人",
+      "published_at": "2026-12-29T21:16:49+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14841822246154084981",
+      "title": "当AI邂逅艺术,课堂会生成什么?|《人工智能艺术》课程",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjU2NDk2Ng==&mid=2247555608&idx=1&sn=290a7b0e63bc3be1747b2379e2fe50a9",
+      "account": "复旦大学教务处",
+      "published_at": "2026-12-29T21:00:41+08:00",
+      "is_activity": true
+    },
+    {
+      "article_key": "id:doc-1175026417587369457",
+      "title": "未来信息创新学院举行2026年度学生工作队伍年度工作交流展评",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624449&ver=7180&signature=vuAMHRk3CmsULuNGBlnwIyIDJYqCV8L3mtZEyKilaTHj7bHv2GRt4IJZn2mGqw3SkSzgUS8YJPHqevvNnxfO5I53Yyh9UT**CoEZw5jqGUJ69IH3OSqxC4ZGD9KDRpG2&new=1",
+      "account": "复旦大学未来信息创新学院",
+      "published_at": "2026-12-29T20:57:08+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-15272339020416645771",
+      "title": "哲学学院党委举行主题党课 深入学习贯彻党的二十届五中全会精神",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624494&ver=7180&signature=SWT-bP-vEaB0bzQGM380zKB4q89qgQEOFAJKQadt5dSNycvmDFFM7dlVTUApBHtz056PS7BeZApWSF7Q07hYkt24sV7MuU0L0X-sZ061vQ*uI7RdArY0usfXiJeLwKJJ&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2026-12-29T20:52:14+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1528405581117263815",
+      "title": "复旦大学法学院关于遴选最高人民法院第三巡回法庭法律实习生的通知",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624979&ver=7180&signature=ASZTmJEyxyWt1IR-ifTggeoJHpUN7Wexn058UzmOyui0znei37Oe0y1jyIFQ8i-WE40e9Ymur6Sx2dHdml7xbLsfeWkEtZNwn56T0a*WntbsJNAXPyAk38y5O2zntViy&new=1",
+      "account": "复旦法学青年",
+      "published_at": "2026-12-29T20:16:07+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10869758274689766612",
+      "title": "复旦大学法学院关于遴选最高人民法院第二十批法律实习生的通知",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624979&ver=7180&signature=ASZTmJEyxyWt1IR-ifTggeoJHpUN7Wexn058UzmOyuhQRIZpL**LISsnRujbkRC3qArzc-WZvMddihCBExxHzlokGOlW*S2ZC9JWIbSK6Du-KcaxgPpZIXNfKZjIy4i6&new=1",
+      "account": "复旦法学青年",
+      "published_at": "2026-12-29T20:16:07+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-3778044819280611628",
       "title": "“智启光华 锡引未来”金融科创论坛暨2026年复旦大学无锡校友会年会成功举行",
@@ -4178,6 +4410,14 @@
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798300939&ver=7172&signature=eC1Kve5rQDX-F10jtvf6SWhW*J00Oqtvvv0EcOo9CD*UE5GyPAW1lbmkpvfT-wn0o4lXNh23i2dOQ2*vH4ayfEy*6PLPYS2268JCCsogoEfQ9cZSplwcha*RFxqAYsRw&new=1",
       "account": "复旦大学未来信息创新学院",
       "published_at": "2026-12-25T17:33:10+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-2011160056282863917",
+      "title": "2026年度复旦大学临床药学教学发展基金项目评审会顺利召开",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798624497&ver=7180&signature=vIhkNUUeYpcKx1KpIkFTyp4rTRGRq6McTSNQnzvT95o2Wj1hdBcWQWOern-qxUOkbXTQSryF7X9OzyieRiONLEAoO5quygstZzoKjpZTQ8NbgpSDuPbeQuZnBo1nM4y6&new=1",
+      "account": "复旦大学药学院",
+      "published_at": "2026-12-25T16:53:02+08:00",
       "is_activity": false
     },
     {
@@ -8183,15 +8423,17 @@
           "organizer": "复旦大学《人工智能艺术》课程",
           "audience": "观众",
           "departments": [
-            "哲学学院"
+            "哲学学院",
+            "文物与博物馆学系"
           ],
           "campus": "邯郸校区",
           "summary": "《人工智能艺术》课程展于2026年12月28日至31日在邯郸校区元创中心一楼大厅展出学生AI生成视频与交互影像作品。",
           "sources": [
-            "复旦大学哲学学院"
+            "复旦大学哲学学院",
+            "复旦大学教务处"
           ],
-          "confidence": 0.65,
-          "is_new": false,
+          "confidence": 0.9,
+          "is_new": true,
           "created_at": "2026-12-28T18:06:54+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为课程展览活动，时间地点明确；但原文未明确主办/承办院系，departments 需人工核实。",
@@ -8201,184 +8443,6 @@
             ],
             "categories": [
               "展览"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-14798350138114695829#s3",
-          "manual_edited": false,
-          "title": "学术讲座·改革开放与中韩建交",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
-          "source_title": "学术信息一览(2026年第30期)",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "2026年12月29日（周二）10:00",
-          "start_at": "2026-12-29T10:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "复旦大学智库楼106室",
-          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492304&idx=1&sn=1d0064d8aa5f4d11a333f2441c6adf5b&scene=21#wechat_redirect",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "马克思主义学院"
-          ],
-          "campus": "",
-          "summary": "沈志华主讲，常成主持，地点智库楼106室。",
-          "sources": [
-            "复小马"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T18:08:24+08:00",
-          "review_status": "needs_review",
-          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-14798350138114695829#s4",
-          "manual_edited": false,
-          "title": "学术讲座·从战友到殊途：盟军译员的抗战经历与冷战命运",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTYyNzY2OQ==&mid=2247607680&idx=1&sn=f27b446884f7e13580efd105b92a88b6&chksm=c0c9fea90a1cb83ff4848ea6026429e4deaf7cc1e551c9d8995c62874863385a0acdd001f7fa&scene=126&sessionid=0",
-          "source_title": "学术信息一览(2026年第30期)",
-          "category": "讲座",
-          "discipline": "文社",
-          "start_text": "2026年12月29日（周二）15:00",
-          "start_at": "2026-12-29T15:00:00+08:00",
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "复旦大学智库楼106室",
-          "registration_url": "https://mp.weixin.qq.com/s?__biz=MzU1ODgxMDYyNg==&mid=2247492331&idx=1&sn=df1b7794f66ec0c7ce626c5b48a776a3&scene=21#wechat_redirect",
-          "registration_method": "",
-          "fee": "",
-          "organizer": "",
-          "audience": "",
-          "departments": [
-            "马克思主义学院"
-          ],
-          "campus": "",
-          "summary": "常成主讲，章可主持，地点智库楼106室。",
-          "sources": [
-            "复小马"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T18:08:24+08:00",
-          "review_status": "needs_review",
-          "review_reason": "拆分基本合理，但部分讲座主办方原文未明确，且会议征文缺少报名链接；需人工确认主办方与链接。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "讲座"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-9117099218790376762",
-          "manual_edited": false,
-          "title": "迎新春写福字活动",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzY5MTAyMzA0NA==&mid=2247570299&idx=1&sn=2d8807396f93a3f7b84f0034d8462d46",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "2026年12月30日（星期三）11:00—13:30",
-          "start_at": "2026-12-30T11:00:00+08:00",
-          "end_at": "2026-12-30T13:30:00+08:00",
-          "end_text": "2026年12月30日（星期三）11:00—13:30",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "江湾新园区广场",
-          "registration_url": "",
-          "registration_method": "现场",
-          "fee": "未注明",
-          "organizer": "江湾园委会",
-          "audience": "书法爱好者及想亲手写福字的新手",
-          "departments": [],
-          "campus": "",
-          "summary": "江湾园委会在江湾新园区广场举办迎新春写福字活动，现场提供笔墨红纸，可自由创作并带走作品。",
-          "sources": [
-            "复旦江湾生活园区"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T18:07:32+08:00",
-          "review_status": "needs_review",
-          "review_reason": "活动信息基本明确，但原文未明确写出举办地点所属校区，需人工补录校区。",
-          "tags": {
-            "kinds": [
-              "休闲社团"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-11044682905922352524",
-          "manual_edited": false,
-          "title": "新年新春送福进万家——大众篆刻进校园系列活动",
-          "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798304612&ver=7172&signature=TcMwhpcEBmYUhK-YcvGrok3DdLV9L3iHNmQcnuMnkiqLdPRPVjpCqmfPjMic1QLaxY0Aa11F7u85pVKiRgSbpOAdVzOi-7WFdxpASCWr-bmRxqSCHJ2votLfh-sQXwRP&new=1",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "综合",
-          "start_text": "2026年12月30日（周三）12:00-14:00",
-          "start_at": "2026-12-30T12:00:00+08:00",
-          "end_at": "2026-12-30T14:00:00+08:00",
-          "end_text": "2026年12月30日（周三）12:00-14:00",
-          "deadline_text": "于2027年1月5日前提交",
-          "deadline": "2027-01-05",
-          "location": "复旦大学管理学院国顺院区李达三楼大堂",
-          "registration_url": "",
-          "registration_method": "扫码提交",
-          "fee": "未注明",
-          "organizer": "复旦大学管理学院",
-          "audience": "全校师生及读者",
-          "departments": [
-            "管理学院"
-          ],
-          "campus": "",
-          "summary": "复旦管院举办大众篆刻进校园送福活动，现场写福字、钤福印、录祝福视频，线上晒图可获纪念品。",
-          "sources": [
-            "复旦管院"
-          ],
-          "confidence": 0.9,
-          "is_new": false,
-          "created_at": "2026-12-27T00:14:10+08:00",
-          "review_status": "approved",
-          "review_reason": "管理员手动提交 AI 转为活动",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "其他"
             ],
             "disciplines": [
               "综合"
@@ -8484,26 +8548,26 @@
           "start_text": "第一场 2027年1月2日 19:30-21:30",
           "start_at": "2027-01-02T19:30:00+08:00",
           "end_at": "2027-01-02T21:30:00+08:00",
-          "end_text": "2027-01-02 21:30",
+          "end_text": "2027年1月3日 14:30",
           "deadline_text": "",
           "deadline": null,
           "location": "复旦大学邯郸校区相辉堂郑裕彤剧场（北堂）",
           "registration_url": "",
-          "registration_method": "",
+          "registration_method": "微信内搜索“复旦文化校历小程序”或点击二维码跳转对应场次，登录后选择“立即报名”并选座",
           "fee": "未注明",
           "organizer": "共青团复旦大学委员会、复旦大学数学科学学院（承办：复旦团委校园文化中心）",
-          "audience": "",
+          "audience": "复旦师生",
           "departments": [
             "数学科学学院"
           ],
           "campus": "邯郸校区",
-          "summary": "",
+          "summary": "大师剧《步青》于2027年1月2日、3日在邯郸校区相辉堂北堂演出，需通过复旦文化校历小程序报名。",
           "sources": [
             "团团在复旦",
             "复旦大数院帝国"
           ],
-          "confidence": 0.7,
-          "is_new": false,
+          "confidence": 0.9,
+          "is_new": true,
           "created_at": "2026-12-27T00:14:10+08:00",
           "review_status": "needs_review",
           "review_reason": "管理员识图转活动；待人工确认",
@@ -8909,7 +8973,7 @@
             "计苑菁英"
           ],
           "confidence": 0.7,
-          "is_new": true,
+          "is_new": false,
           "created_at": "2026-12-29T18:07:01+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为寒假社会实践招募，报名截止与链接明确；原文未提院系与校区，需人工补录校区。",
@@ -8952,7 +9016,7 @@
             "复旦团委实践部"
           ],
           "confidence": 0.7,
-          "is_new": true,
+          "is_new": false,
           "created_at": "2026-12-29T18:07:01+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为寒假科创实践招募，报名截止与问卷链接明确；但原文未写明举办校区，需人工补录。",
