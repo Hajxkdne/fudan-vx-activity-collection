@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T18:07:57+08:00",
+  "generated_at": "2027-01-01T18:10:00+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3577,9 +3577,233 @@
       }
     }
   ],
-  "new_count": 1,
-  "total": 19,
+  "new_count": 0,
+  "total": 18,
   "articles": [
+    {
+      "article_key": "id:doc-15151357287241623810",
+      "title": "锥面之上,家国为答丨大师剧《步青》抢票开启!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797233&ver=7184&signature=ekcVGHdnc420eqh5fXmVy5xr2bljYpXjZNnb9JhDU1*yMZua7i6omyU1z5xoGtERki3TrP2fUPiLjDDi6R34B4dAdejfQfUXkQHsJLgRWQMi*W7OsYDiiCndHxRZNs**&new=1",
+      "account": "复旦大数院帝国",
+      "published_at": "2027-01-01T17:51:45+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1410284310627274032",
+      "title": "2026年复旦大学行知史社年度总结",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797605&ver=7184&signature=sd8DtPKj*aVOjA2wA8N9cHil*X*-ECwVrigAYywPjtYmwy4ZefJIQX6-66PrTUA9XLqgxHt3FtixmBMWwgx17xAIZ*gc*xpuwNKvhtPZZUWqP30kNEENdV8m0Udt-Eaj&new=1",
+      "account": "行知史社",
+      "published_at": "2027-01-01T17:04:49+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3562927825957945155",
+      "title": "讲座预告|2026级科技伦理案例研讨 万象入算-人间有度",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797287&ver=7184&signature=2l5EYv4lMspGa2p9x-7ADobIDRpIZIZa4aYZsOKktWJkkMJMgvA7B8ksGvcjB97QGs1sQes8tJ5o-on9fMscpJjka9DvWwnOqe3OYyDXIkV9c8KkkctMAZDReVYAZ7aD&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2027-01-01T13:29:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12113459652816860015",
+      "title": "元启新程,旦逢美好丨祝法学院师生新年快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797723&ver=7184&signature=8MRM6zc50-6JVS1aidsblyn4iIKU4zNHEpm6ILkLfYQAnxfP8O0W9E3cGSAaZXtGDMMH8VX4J1Waqj89SN4KLdUDV8qtGiVprm97hA1uaJXS8Z5k4EifmfI2DNGIQzF0&new=1",
+      "account": "复旦法学青年",
+      "published_at": "2027-01-01T13:03:03+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12636652115353758499",
+      "title": "元旦特辑丨惠风钟文与你共赴新岁!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797719&ver=7184&signature=juGLL7i1iosKnWFu67dT3AxCRp8Dqu74OL5u7Y1h5pWYpqlHEULOnnoij2NfomC9dkfFSsISS3TQ*5ergsznbrjXQiYp5t4dROqGLTohiJl*4-m48tib02nlHyGF03A8&new=1",
+      "account": "惠风钟文",
+      "published_at": "2027-01-01T13:00:56+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-3309756824831427536",
+      "title": "实践招募丨复旦大学2027年寒假 “千企百巷”专项科创实践项目招募启动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797763&ver=7184&signature=FiYMdlbhel9fhe4WxeUD9TUhLmL9FP7as44dyIVLkVec09co47e6YTsOUveUPYuW8PJoRlBOwuG3IYP6b37sdbTfkgs4hecFDxs1P8Dtze3*fvphDAaBim5Ib4Mkx9Zb&new=1",
+      "account": "FDUpharmacy",
+      "published_at": "2027-01-01T12:01:08+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1563715083220268629",
+      "title": "复旦大学财务与国资处祝您元旦快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797267&ver=7184&signature=eD9qGZdSr95cTbbstnNmBNXiMNkvllSsgLA-RjXice3KhDgVRrvsCppnF3s6vqPTts-cFLQaIk*NxMQcYByls1RzlSmhRRv0FhLC1uP59Ai-v6pfzP12gjtNIRtITO8k&new=1",
+      "account": "复旦大学财务与国资处",
+      "published_at": "2027-01-01T10:31:48+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4523970682593248903",
+      "title": "宣讲会丨魔搭AI公开赛2027走进复旦,邀你与一线开源Maintainer共解AI前沿难题!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797188&ver=7184&signature=pSlRNktsoz77CdC5jD9l42s5mk5tKQ3J-0aD1v9UvM4kmcoPtISEAHizwQc999QLmHuNJBg6lA0DNOzrhs-NcMFsPtFd2bLvC6xwtG3JPiQmvZ6ZQaFXVxB3kx-WZSug&new=1",
+      "account": "计苑菁英",
+      "published_at": "2027-01-01T10:01:42+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1110885496491798204",
+      "title": "你好,2027!复旦学生祝你元旦快乐~",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797608&ver=7184&signature=1VzeeeZfSXe*5zwGlDtoBzz1Aktb7cNaCO0*HIEiUmqMonj-r*dapZ3kJy4C7PK9cA8JrzSu0r2lkt9Pp2UeTkpLHtSJwuX2N*6LLkvtVyWP3NzrLrl2AbSSTGRbiIMS&new=1",
+      "account": "复旦学生",
+      "published_at": "2027-01-01T09:20:07+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10121910995464769815",
+      "title": "喜迎元旦丨一元复始,万象更“芯”",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797741&ver=7184&signature=CeBQVMzmTzZnTwKXJnXFVEugatL37lwNpsiBMYygWkXe-W536JOnbKSvjeDfZuBCXb6W4r*pYVay2l7yRU9n3Dazg71MVc1p2DoE66*zvKbUysVqKmr-pjnBz7t9jVc0&new=1",
+      "account": "复旦芯青年",
+      "published_at": "2027-01-01T09:01:42+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-18184821789723000269",
+      "title": "江湾园委会祝您元旦快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797688&ver=7184&signature=cqGDUgSpYhxDeMJiyWw3jFRNjSTghkESYaCDhWuakRmqmEWhHy4WRu*CS4yV9HVGg5*c5IgnpzcdJ5-Y5H1XJoA75jax9-tzPwXNFSdIcJBn28UfJ8h6WJ4aqqz6pFtX&new=1",
+      "account": "复旦江湾生活园区",
+      "published_at": "2027-01-01T09:01:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11741397537772815467",
+      "title": "大气与海洋科学系恭祝全体师生、海内外校友、各界朋友元旦快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797347&ver=7184&signature=g1lIBO4e3VVBJFW6l8*aZ-fZK6NUOxtaTyuXGNRXQAXPdNn3WaUlgSpkZZ7EV2pUCWIFgns-XVNzwOlVfiIXuGYJZ*TIbYy4m7nobxnbUqcr*GkGrNRbS3NAqGRSGq4u&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2027-01-01T09:00:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-950235616751489554",
+      "title": "复旦大学现代物理研究所聚变学科团队及孵化企业东昇聚变多项科研项目获批立项",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797345&ver=7184&signature=LN5JgsPCsx9XPYJb2lhU2aW*yDYMNEUzInMrXqRW5GxbGS*LE*S3ZD*TLvXXiyZe3SJypU*iIh6Nw8dSa-W45*pIvzID7lXQTY482qW6wtGitDpsCHe4PYl76Z1iO4M0&new=1",
+      "account": "旦核旦微",
+      "published_at": "2027-01-01T09:00:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13023737925333489274",
+      "title": "七秩薪火映初心 智创未来启新程 | 计算与智能创新学院2027年新年贺词",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797335&ver=7184&signature=VpogC85UeHofRbfM1weZJWqBtGXtJJlONsoR-bx7B9VteU0lsh8p82DpfEbD1Pcz0lGpTKMVqMDFuTqMc0YP0qLsbfUaO6a06LJiOKXlihBFZkTWdZ9OT2vfwyP0Xvvd&new=1",
+      "account": "复旦大学计算与智能创新学院",
+      "published_at": "2027-01-01T08:57:29+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11540290871212409695",
+      "title": "岁启新章,“围”爱同行!复旦国务院友专属新年福利来袭",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797338&ver=7184&signature=r4u8BweBDFvGeRf3cM58-fr7UaouqueSVgwLuCSnmozjiGFP5QTM-8kKzwZK9edGxL1ogxvsf-RXLsCERrt49dIe3Puaz2YpXzC3u-keXoRF3M8tsQwXcpdcju86LJiV&new=1",
+      "account": "复旦国务学院",
+      "published_at": "2027-01-01T08:33:52+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11750709625946308515",
+      "title": "你好2027丨我们共处同一个世界",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797779&ver=7184&signature=zhIFHtJSOVCV-7C-QQSn9z0IEstVeMGnh2v8DoaO89-Q8UQNNXkhCPYSE5eT8pPdah8NtKFA3OSvrOOqCEz-ghLfF-qJjdeRckQFRHsZd8BrjHnOnWSApudO1lkAKcef&new=1",
+      "account": "复旦青年",
+      "published_at": "2027-01-01T08:33:40+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11700209778016444703",
+      "title": "元旦快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797289&ver=7184&signature=J2SgrsnjQ2iCgUdygyy94YD87eyT*8ITalLvqGUisJr*d47gMAvHrXgTi9bTkaiCxJmpMvlhokjGwNXe1-cS7OaFdu2ovXc-0Hlv5ia6-cPKtJ*w3wcqfegXwdzEDBP-&new=1",
+      "account": "复旦大学药学院",
+      "published_at": "2027-01-01T08:11:28+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-14226312393369462687",
+      "title": "复旦大学法学院祝您元旦快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797240&ver=7184&signature=MxySINvwbYZG9*3idHPY0DdnjwDTwIonLAxboqHmo90kPbz80V7eYE04DrMzma69Ff1Js*gjzCs*tlDipEkFade20INWp2U*9m6gfndvMNpDdx9yFPmuZo9RVMAMyzx7&new=1",
+      "account": "复旦大学法学院",
+      "published_at": "2027-01-01T08:02:02+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-18344672645224375559",
+      "title": "新岁启新知·笃行向未来 | 复旦大学终身教育学院恭祝大家2027新年快乐!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797301&ver=7184&signature=i7NRhHFU*7W620UTsrgOhC9R4OD*ACm97KcUIoHwuw0qXvqJLlUni*WV5nbBCnevaxfDyTbctYEtN6XgFq-0eRaelxN9GCtMNejF6IGozXlU3H8l11EyGURRZUwe1aFC&new=1",
+      "account": "复旦大学终身教育学院",
+      "published_at": "2027-01-01T00:12:08+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-16585775136602842528",
+      "title": "百年印记,正式揭晓!复旦大学上海医学院(原上海医科大学)创建100周年主题标识发布!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797212&ver=7184&signature=NVTKplkAs1SjW3coLk27P1f-JLYt21V5Boi5UDSdbaDIOli6ZktFaNnnVBkbZmG*3DbgSEXf8KLSR980nhmymHBpxP4enWyYOYGXcYHem0Xkh-jyf7hs077Vj5VlNCDX&new=1",
+      "account": "复旦上医",
+      "published_at": "2027-01-01T00:02:12+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-9689204134402266476",
+      "title": "第三届“复旦大学法学院中夏公法奖学金”获奖名单公示",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797723&ver=7184&signature=8MRM6zc50-6JVS1aidsblyn4iIKU4zNHEpm6ILkLfYSqp8-V7WV4EEm4Q8HALc9iC2spzanZDk3rasjKHt6ud6Fg7BoWSjTyXx4wQKGcY3M11SKBRLw-gAVsaG16*98B&new=1",
+      "account": "复旦法学青年",
+      "published_at": "2026-12-31T20:20:31+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-18012604831326228257",
+      "title": "Riding the Tide of Change, Sailing Toward New Horizons: Fudan University's 2027 New Year Message丨资讯",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797342&ver=7184&signature=85R02bsB40BuYeHiT4eAiSRBwD5YppHqv-0HY*NHmyRRjxdAtSP5pJg9W0q80ec8LC76i8yvUl3RGrsQbdyMEa7gDpDm0zG8Eh3bjmwb-0YWnFtIoUAbFbHHT6nAwHEp&new=1",
+      "account": "复旦大学国际金融学院",
+      "published_at": "2026-12-31T20:15:44+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4266910102675259251",
+      "title": "理论学习丨复旦大学基层就业服务协会开展12月专题学习活动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797685&ver=7184&signature=IoRHQ3lCX9tXXg3f3OKUB19iB3e61CCYg-f1vUhRg-WnOWgxxtpH7g-fyZJXeDrWH9A-IIXrgV6eRaauI35RUSbc61ENGTW3PcnrHVW702C7jIADaelAVaxK*FrLWQWQ&new=1",
+      "account": "复旦基层就业",
+      "published_at": "2026-12-31T20:01:49+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4015647849642228955",
+      "title": "实践部年度总结丨2026,向实而行,向新而进!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797196&ver=7184&signature=qEUX8uO8-ByxAtHDQDLAg9wBQGg8dd74Syo07bBVvVcn7pCIX34IlH6sc4ZhhNwiabTpJ-FeqMO2CmnNidOGVncERB7rAU3T2KL8uhncS8gSlhZnSac4vTC-K-l22d9N&new=1",
+      "account": "复旦团委实践部",
+      "published_at": "2026-12-31T20:01:09+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-10501947371781692957",
+      "title": "九秩为基 向新而行——复旦大学药学院2027年新年贺词",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797289&ver=7184&signature=J2SgrsnjQ2iCgUdygyy94YD87eyT*8ITalLvqGUisJrdWprrgzmeaclWNIUHeNh-abTnfFzvU-wi2l4fmO87vt6rw*7NH7yjv3yX*g5VpOeVslLEzDpYr7N4*aUZoCJ4&new=1",
+      "account": "复旦大学药学院",
+      "published_at": "2026-12-31T20:00:25+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-12397587235286317163",
+      "title": "2026,复旦人的「双向奔赴」|复旦大学校友总会年度回望",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797264&ver=7184&signature=VNJxEM9lWmVTqK2boaJjEwNXzYssf4IxuifbRX6Gi8gICrhbZTkrTVGQyB*JPQFPpw8X10xkxr36j38PSUaXC-1TgPPbtdsXGA*ErEr8ElD5Ha4GQeG3-5E8ZV4Vy2in&new=1",
+      "account": "复旦大学校友总会",
+      "published_at": "2026-12-31T19:45:21+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11445047944828315731",
+      "title": "寰宇融通|在复旦,积蓄走向世界的力量",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797301&ver=7184&signature=i7NRhHFU*7W620UTsrgOhC9R4OD*ACm97KcUIoHwuw35H1VP5aH5*-n-BcEmnowtRtXoVNXv5bFZrX5c*fI7oiYey99u04spD2kqBNNd-hyVSXkHAMnOcnQSiFVtbVuV&new=1",
+      "account": "复旦大学终身教育学院",
+      "published_at": "2026-12-31T18:58:00+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-4797309711738080109",
+      "title": "十年一瞬,山海一新 | 大气与海洋科学系的这一年",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797347&ver=7184&signature=g1lIBO4e3VVBJFW6l8*aZ-fZK6NUOxtaTyuXGNRXQAXrkipYUsIm21nrmZePGNGB3aMFdN9LCWon8uLictmbE53df34vSXqRuJHhtxt1HeKGjoq3WvbSh1wYMtFLB-jK&new=1",
+      "account": "和风沐雨光华复旦",
+      "published_at": "2026-12-31T18:30:35+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-10805222554837070610",
       "title": "复旦大学新年献词|潮涌扬帆 变中向新",
@@ -4850,6 +5074,14 @@
       "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798365239&ver=7174&signature=tDyAIag9QZ39kG9x6-nIODk1tcFs7qDY-skA6lZMfHoq*qg0H7eDWGOqvOS7IDQB-rdTP*i-FX*gn4QIaYkPaL-x3*UpSXewGDErE7wXSOMgMTG*m2DyjAJdkCM1yi0q&new=1",
       "account": "复旦大数院帝国",
       "published_at": "2026-12-23T19:23:06+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-2363888695754959373",
+      "title": "在校生报名 | 2027年寒假复旦校友走访",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798797608&ver=7184&signature=1VzeeeZfSXe*5zwGlDtoBzz1Aktb7cNaCO0*HIEiUmpvp5rE*KeUb*W8EkiCJx54prSf1ZCtmIIeNPAhQPaZ0Y5c1kNf2NR8zdWYv4s7Wy14phfbIMtb-HhjBRlaJJSh&new=1",
+      "account": "复旦学生",
+      "published_at": "2026-12-23T19:04:17+08:00",
       "is_activity": false
     },
     {
@@ -8489,56 +8721,6 @@
       "title": "⏰ 3 天内截止",
       "events": [
         {
-          "article_key": "id:doc-9351644242192169879",
-          "manual_edited": false,
-          "title": "2027寒假数星阁志愿者招募",
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODQ3MjI4MQ==&mid=2649666955&idx=2&sn=590f16c61bdf448d42dea03c80a20871",
-          "source_title": "",
-          "category": "招募",
-          "discipline": "综合",
-          "start_text": "1月初：开展数星阁志愿者培训会，结束后按照商议时间进行辅导。",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "12月31日前：填写报名问卷，并给出心仪的辅导方式（线下/线上）",
-          "deadline": "2026-12-31",
-          "location": "线上使用腾讯会议，线下到社区服务中心或居委会等公共空间提供辅导，少数线下志愿者在小朋友家中教学",
-          "registration_url": "",
-          "registration_method": "填写报名问卷",
-          "fee": "未注明",
-          "organizer": "复旦大学数学科学学院与上海市自强社会服务总社、上海市阳光社区青少年事务中心合作，联合新闻学院、外国语言文学学院、大数据学院、基础医学院和哲学学院",
-          "audience": "复旦大学学生志愿者（不设数学能力限制）",
-          "departments": [
-            "数学科学学院",
-            "新闻学院",
-            "外国语言文学学院",
-            "大数据学院",
-            "基础医学院",
-            "哲学学院"
-          ],
-          "campus": "",
-          "summary": "数星阁招募寒假志愿者，为中小学生提供课业辅导与心理支持，12月31日前填写报名问卷。",
-          "sources": [
-            "复旦大数院帝国"
-          ],
-          "confidence": 0.4,
-          "is_new": false,
-          "created_at": "2026-12-27T18:07:32+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为志愿者招募活动，但原文未明确写出举办校区，需人工补录校区。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "招募"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
           "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
           "manual_edited": false,
           "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
@@ -8578,6 +8760,49 @@
             ],
             "disciplines": [
               "其他"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-3022876574007870394",
+          "manual_edited": false,
+          "title": "2027年上半年复旦大学学生骨干赴杨浦区政务见习项目",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457283&idx=1&sn=6b68a05c3e47940712538216255f9f22",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "2027年1月至6月",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "2027年1月至6月",
+          "deadline_text": "2027年1月4日（周一）23:00前",
+          "deadline": "2027-01-04",
+          "location": "",
+          "registration_url": "https://docs.qq.com/form/page/DQkZLRERsWk5YdU1Y?from_wiki_space=1",
+          "registration_method": "填写腾讯文档信息收集表并扫码加入报名群",
+          "fee": "",
+          "organizer": "复旦大学校团委实践部",
+          "audience": "在沪高校全日制本科及以上在校大学生，大三或研二在读的中共党员或学生干部优先",
+          "departments": [],
+          "campus": "",
+          "summary": "招募在沪高校全日制本科及以上学生赴杨浦区政务见习，2027年1月至6月，1月4日23:00前报名。",
+          "sources": [
+            "复旦团委实践部"
+          ],
+          "confidence": 0.6,
+          "is_new": false,
+          "created_at": "2026-12-31T18:06:09+08:00",
+          "review_status": "needs_review",
+          "review_reason": "确认为政务见习招募活动，时间、报名方式等有依据；但原文未明确写出举办校区，需人工补录。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
+            ],
+            "disciplines": [
+              "综合"
             ]
           }
         }
@@ -8803,49 +9028,6 @@
           "created_at": "2026-12-17T18:53:37+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为寒假社会实践招募活动，但实践起止时间仅写“寒假期间”，无法确定具体日期，需人工复核。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "招募"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-3022876574007870394",
-          "manual_edited": false,
-          "title": "2027年上半年复旦大学学生骨干赴杨浦区政务见习项目",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457283&idx=1&sn=6b68a05c3e47940712538216255f9f22",
-          "source_title": "",
-          "category": "招募",
-          "discipline": "综合",
-          "start_text": "2027年1月至6月",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "2027年1月至6月",
-          "deadline_text": "2027年1月4日（周一）23:00前",
-          "deadline": "2027-01-04",
-          "location": "",
-          "registration_url": "https://docs.qq.com/form/page/DQkZLRERsWk5YdU1Y?from_wiki_space=1",
-          "registration_method": "填写腾讯文档信息收集表并扫码加入报名群",
-          "fee": "",
-          "organizer": "复旦大学校团委实践部",
-          "audience": "在沪高校全日制本科及以上在校大学生，大三或研二在读的中共党员或学生干部优先",
-          "departments": [],
-          "campus": "",
-          "summary": "招募在沪高校全日制本科及以上学生赴杨浦区政务见习，2027年1月至6月，1月4日23:00前报名。",
-          "sources": [
-            "复旦团委实践部"
-          ],
-          "confidence": 0.6,
-          "is_new": true,
-          "created_at": "2026-12-31T18:06:09+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为政务见习招募活动，时间、报名方式等有依据；但原文未明确写出举办校区，需人工补录。",
           "tags": {
             "kinds": [
               "团委"
