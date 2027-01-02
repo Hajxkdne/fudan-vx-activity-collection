@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T18:10:00+08:00",
+  "generated_at": "2027-01-02T18:10:42+08:00",
   "accounts": [
     {
       "name": "计苑菁英",
@@ -3578,8 +3578,56 @@
     }
   ],
   "new_count": 0,
-  "total": 18,
+  "total": 14,
   "articles": [
+    {
+      "article_key": "id:doc-11174657552503912767",
+      "title": "2027新岁启封,复旦园内年味正浓!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798884014&ver=7186&signature=a85Ir3R8nEry9FHNZ5kfa2j4xshWnSOnUoOW9i9mURDh8N0VCvheNodko7s-V9-Zihfs1olqqL9N0Sgsms2*6q5M8ZpweBuepRb3Txli6LBRjNM8aHCol3nkxV5EqLAp&new=1",
+      "account": "复旦学生",
+      "published_at": "2027-01-02T15:23:33+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-11341653228487243358",
+      "title": "宣讲会丨魔搭AI公开赛2027走进复旦,邀你与一线开源Maintainer共解AI前沿难题!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798884166&ver=7186&signature=t4HJXlC3YEeN8GSrKRJhWQ2ZdKTPtM6LKuWyuvs3Tr*-48l3xsBImvqZrxoHwPosEV1sNd3RDPdhdu92vCsmFCmf-PgmnWnlGdov-ccValNk7tsZkzE4Uh07TYLFpYN5&new=1",
+      "account": "复旦信院学生",
+      "published_at": "2027-01-02T11:32:19+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-1573464126308525405",
+      "title": "活动回顾|园来有暖,福启新岁:在江湾集市收下岁末的温暖",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798884098&ver=7186&signature=h28sAeIWxTcJMThKkakJb4U-dpIFWizQoKSHv6VmRnWPjoCmtWcV7oohTj6hbgvvDYuvMppHujjLgR-GPoAnfAndad9Nj0gUGpeCsgsD-j82Aj2cM5wyfG2VR2YVMRCL&new=1",
+      "account": "复旦江湾生活园区",
+      "published_at": "2027-01-02T09:00:22+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-7947734563772108027",
+      "title": "亲爱的复旦人,新年好呀!",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798884189&ver=7186&signature=pVCw1HcOfm6jcGAUOen31W41uXAZtR1jT59K1trQiN8l3KEpwru05zzxUS7CiSYpkvOO5amJTAErA6wwnArwjmufG5T-6XZj9lfie2qoUO*x1SQMvM1v4MC7h7QSNU3w&new=1",
+      "account": "复旦大学",
+      "published_at": "2027-01-02T08:30:59+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-13720911140982628236",
+      "title": "辞旧迎新聚茶室 桑榆同心贺新岁——药学院退教协开展迎新年活动",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798883693&ver=7186&signature=*mseffrKCigHACKV**2WwoEn4TmAIuDnk-eCjTP50cv4VgdXhZCr9p2wlp3UMxYQ5ucNNTrHSnLIVNMwAb5nmAv3YgL8MUASfTnewBxdmLJs00*6ShcDp4yp51kqYV2I&new=1",
+      "account": "复旦大学药学院",
+      "published_at": "2027-01-02T08:12:06+08:00",
+      "is_activity": false
+    },
+    {
+      "article_key": "id:doc-947107489553656717",
+      "title": "一周就业指北 | 哲院就业信息分享第204期",
+      "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1798883690&ver=7186&signature=MdJkphCF9MQ6z9KhUsVDc1-VslWilx47zCp*zqYQQF8L2zmyCE9o-KEjvOjXmnZEOF*xBtb0XXJEs1wycusGCrSubD5Xg7W*DCcvjx*zL7a-UazbHQbSb5Ha5ePmEsdn&new=1",
+      "account": "复旦大学哲学学院",
+      "published_at": "2027-01-01T20:53:36+08:00",
+      "is_activity": false
+    },
     {
       "article_key": "id:doc-15151357287241623810",
       "title": "锥面之上,家国为答丨大师剧《步青》抢票开启!",
@@ -8721,49 +8769,6 @@
       "title": "⏰ 3 天内截止",
       "events": [
         {
-          "article_key": "id:Mzg3MjU5NDEzNg==-2247506726-1",
-          "manual_edited": false,
-          "title": "1.5-9轻装海南|一起去拥抱冬天的风吧",
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MjU5NDEzNg==&mid=2247506726&idx=1&sn=d000b2abf01c18ec121f96dc43642ae6&chksm=cf27c431e96408bf1bc5c80a584d92a2fdd9ca78bd42b60cd79f3e0ffb82ce199b125c101052",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "其他",
-          "start_text": "活动时间：1.5-1.9；Day 0 1.5 20：00 陵水住宿点集合",
-          "start_at": "2027-01-05T20:00:00+08:00",
-          "end_at": "2027-01-09T12:30:00+08:00",
-          "end_text": "Day 4 1.9 12:30 结束线路",
-          "deadline_text": "1月1日23:59截止",
-          "deadline": "2027-01-01",
-          "location": "海南陵水-万宁",
-          "registration_url": "",
-          "registration_method": "关注公众号并转发推送，注册登协小程序填写报名问卷，加入预报名群，添加领压微信（备注：海南+真名+花名）",
-          "fee": "1120RMB/人（多退少补）",
-          "organizer": "复旦大学登山探险协会",
-          "audience": "本校及本社成员优先，需征得家人同意",
-          "departments": [],
-          "campus": "",
-          "summary": "复旦大学登山探险协会组织1月5日至9日海南陵水-万宁轻装徒步线路，16+2人，费用1120元，1月1日23:59报名截止。",
-          "sources": [
-            "复旦大学登山探险协会"
-          ],
-          "confidence": 0.65,
-          "is_new": false,
-          "created_at": "2026-12-17T21:44:31+08:00",
-          "review_status": "approved",
-          "review_reason": "确认为登协海南轻装徒步招募活动，时间、费用、报名方式等字段均有原文依据，院系未提及故为空。",
-          "tags": {
-            "kinds": [
-              "休闲社团"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "其他"
-            ]
-          }
-        },
-        {
           "article_key": "id:doc-3022876574007870394",
           "manual_edited": false,
           "title": "2027年上半年复旦大学学生骨干赴杨浦区政务见习项目",
@@ -8794,6 +8799,94 @@
           "created_at": "2026-12-31T18:06:09+08:00",
           "review_status": "needs_review",
           "review_reason": "确认为政务见习招募活动，时间、报名方式等有依据；但原文未明确写出举办校区，需人工补录。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-13956621777671463606",
+          "manual_edited": false,
+          "title": "复旦大学2027年寒假“千企百巷”专项科创实践项目招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804711&idx=1&sn=d72dfa4607e48ce9b947ba1c76916d47",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "2027年寒假",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "2027年寒假",
+          "deadline_text": "报名截止时间：2027年1月5日20时",
+          "deadline": "2027-01-05",
+          "location": "",
+          "registration_url": "https://v.wjx.cn/vm/rfV8WGh.aspx#",
+          "registration_method": "填写报名问卷（链接或扫描二维码）",
+          "fee": "未注明",
+          "organizer": "复旦大学校团委（团委实践部）",
+          "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
+          "departments": [
+            "计算与智能创新学院"
+          ],
+          "campus": "",
+          "summary": "校团委招募复旦学生组队参与2027年寒假“千企百巷”科创社会实践，1月5日20时截止报名。",
+          "sources": [
+            "计苑菁英"
+          ],
+          "confidence": 0.7,
+          "is_new": false,
+          "created_at": "2026-12-29T18:07:01+08:00",
+          "review_status": "needs_review",
+          "review_reason": "确认为寒假社会实践招募，报名截止与链接明确；原文未提院系与校区，需人工补录校区。",
+          "tags": {
+            "kinds": [
+              "团委"
+            ],
+            "categories": [
+              "招募"
+            ],
+            "disciplines": [
+              "综合"
+            ]
+          }
+        },
+        {
+          "article_key": "id:doc-11950623890169197804",
+          "manual_edited": false,
+          "title": "复旦大学2027年寒假“千企百巷”专项科创实践项目招募",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457278&idx=1&sn=e9de44f1c4f65fbfeb8aa9ae708752b6",
+          "source_title": "",
+          "category": "招募",
+          "discipline": "综合",
+          "start_text": "2027年寒假",
+          "start_at": null,
+          "end_at": null,
+          "end_text": "",
+          "deadline_text": "报名截止时间：2027年1月5日20时",
+          "deadline": "2027-01-05",
+          "location": "",
+          "registration_url": "https://v.wjx.cn/vm/rfV8WGh.aspx#",
+          "registration_method": "填写报名问卷（链接或扫描二维码）",
+          "fee": "",
+          "organizer": "复旦大学校团委（团委实践部）",
+          "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
+          "departments": [],
+          "campus": "",
+          "summary": "校团委招募复旦学生组队参与2027年寒假“千企百巷”科创实践，1月5日20时截止报名。",
+          "sources": [
+            "复旦团委实践部"
+          ],
+          "confidence": 0.7,
+          "is_new": false,
+          "created_at": "2026-12-29T18:07:01+08:00",
+          "review_status": "needs_review",
+          "review_reason": "确认为寒假科创实践招募，报名截止与问卷链接明确；但原文未写明举办校区，需人工补录。",
           "tags": {
             "kinds": [
               "团委"
@@ -8949,94 +9042,6 @@
             ],
             "disciplines": [
               "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MzI1ODkzODgzOA==-2247707329-1",
-          "manual_edited": false,
-          "title": "2027FISF校友新春大会",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI1ODkzODgzOA==&mid=2247707329&idx=1&sn=4cd71fb12510bfcf2dc5b5d72b5c7ace&chksm=eb3b2ab660a06d6bdc428014acc3d7c3826df180696f12b6475a1a3c27dadaef818385299a17",
-          "source_title": "",
-          "category": "其他",
-          "discipline": "综合",
-          "start_text": "2027校友新春大会已定档",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "",
-          "registration_url": "",
-          "registration_method": "",
-          "fee": "未注明",
-          "organizer": "复旦大学国际金融学院校友事务部",
-          "audience": "FISF校友",
-          "departments": [
-            "国际金融学院"
-          ],
-          "campus": "",
-          "summary": "复旦国金宣布2027校友新春大会定档，报名通道即将开启，并邀请校友参与筹备。",
-          "sources": [
-            "复旦大学国际金融学院"
-          ],
-          "confidence": 0.75,
-          "is_new": false,
-          "created_at": "2026-12-17T21:44:31+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为校友新春大会预告，但具体时间、地点、报名方式均未公布，需人工复核。",
-          "tags": {
-            "kinds": [
-              "学院"
-            ],
-            "categories": [
-              "其他"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MzA4NzM4MDIyNA==-2655457273-1",
-          "manual_edited": false,
-          "title": "2027年“逐梦强国建设，勇当青春先锋”寒假社会实践活动",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457273&idx=1&sn=98e8cab653de2e58f2a2b58684b8dbd4&chksm=8aa8d9f6c4528f1e4f62954636de5f0c8c3ee0f9ecee7964d8d5960c106839b643d8f6541573",
-          "source_title": "",
-          "category": "招募",
-          "discipline": "综合",
-          "start_text": "2026-2027学年寒假期间",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "2026-2027学年寒假期间",
-          "deadline_text": "2026年12月28日（周一）24:00前",
-          "deadline": null,
-          "location": "",
-          "registration_url": "",
-          "registration_method": "eHall系统线上立项申报",
-          "fee": "未注明",
-          "organizer": "校团委（复旦团委实践部）",
-          "audience": "复旦青年学生（各二级团组织、基层团支部组队）",
-          "departments": [],
-          "campus": "",
-          "summary": "校团委发布2027年寒假社会实践通知，含“千企百巷”科创、返校宣讲、先锋实践团等专题，需在eHall系统申报立项。",
-          "sources": [
-            "复旦团委实践部"
-          ],
-          "confidence": 0.55,
-          "is_new": false,
-          "created_at": "2026-12-17T18:53:37+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为寒假社会实践招募活动，但实践起止时间仅写“寒假期间”，无法确定具体日期，需人工复核。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "招募"
-            ],
-            "disciplines": [
-              "综合"
             ]
           }
         },
@@ -9219,94 +9224,6 @@
           }
         },
         {
-          "article_key": "id:doc-13956621777671463606",
-          "manual_edited": false,
-          "title": "复旦大学2027年寒假“千企百巷”专项科创实践项目招募",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA3OTI1MTEwMA==&mid=2650804711&idx=1&sn=d72dfa4607e48ce9b947ba1c76916d47",
-          "source_title": "",
-          "category": "招募",
-          "discipline": "综合",
-          "start_text": "2027年寒假",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "2027年寒假",
-          "deadline_text": "报名截止时间：2027年1月5日20时",
-          "deadline": "2027-01-05",
-          "location": "",
-          "registration_url": "https://v.wjx.cn/vm/rfV8WGh.aspx#",
-          "registration_method": "填写报名问卷（链接或扫描二维码）",
-          "fee": "未注明",
-          "organizer": "复旦大学校团委（团委实践部）",
-          "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
-          "departments": [
-            "计算与智能创新学院"
-          ],
-          "campus": "",
-          "summary": "校团委招募复旦学生组队参与2027年寒假“千企百巷”科创社会实践，1月5日20时截止报名。",
-          "sources": [
-            "计苑菁英"
-          ],
-          "confidence": 0.7,
-          "is_new": false,
-          "created_at": "2026-12-29T18:07:01+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为寒假社会实践招募，报名截止与链接明确；原文未提院系与校区，需人工补录校区。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "招募"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
-          "article_key": "id:doc-11950623890169197804",
-          "manual_edited": false,
-          "title": "复旦大学2027年寒假“千企百巷”专项科创实践项目招募",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA4NzM4MDIyNA==&mid=2655457278&idx=1&sn=e9de44f1c4f65fbfeb8aa9ae708752b6",
-          "source_title": "",
-          "category": "招募",
-          "discipline": "综合",
-          "start_text": "2027年寒假",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "报名截止时间：2027年1月5日20时",
-          "deadline": "2027-01-05",
-          "location": "",
-          "registration_url": "https://v.wjx.cn/vm/rfV8WGh.aspx#",
-          "registration_method": "填写报名问卷（链接或扫描二维码）",
-          "fee": "",
-          "organizer": "复旦大学校团委（团委实践部）",
-          "audience": "复旦大学全体在读本科生、硕士研究生和博士研究生",
-          "departments": [],
-          "campus": "",
-          "summary": "校团委招募复旦学生组队参与2027年寒假“千企百巷”科创实践，1月5日20时截止报名。",
-          "sources": [
-            "复旦团委实践部"
-          ],
-          "confidence": 0.7,
-          "is_new": false,
-          "created_at": "2026-12-29T18:07:01+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为寒假科创实践招募，报名截止与问卷链接明确；但原文未写明举办校区，需人工补录。",
-          "tags": {
-            "kinds": [
-              "团委"
-            ],
-            "categories": [
-              "招募"
-            ],
-            "disciplines": [
-              "综合"
-            ]
-          }
-        },
-        {
           "article_key": "id:doc-15224031138582723780",
           "manual_edited": false,
           "title": "复旦大学江湾园委会招新",
@@ -9430,49 +9347,6 @@
           "tags": {
             "kinds": [
               "团委"
-            ],
-            "categories": [
-              "会议"
-            ],
-            "disciplines": [
-              "文社"
-            ]
-          }
-        },
-        {
-          "article_key": "id:MzkxNjI4ODk0Nw==-2247499233-1",
-          "manual_edited": false,
-          "title": "第六届复旦大学教育研究国际博士生论坛",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkxNjI4ODk0Nw==&mid=2247499233&idx=1&sn=f20ce2a5785742a4941da30cafba487c&chksm=c0e565149ca2185d7ae7f9a46a6bf0557507393862f3d39c018ae810c9bd7c0eef1df2844915",
-          "source_title": "",
-          "category": "会议",
-          "discipline": "文社",
-          "start_text": "",
-          "start_at": null,
-          "end_at": null,
-          "end_text": "",
-          "deadline_text": "",
-          "deadline": null,
-          "location": "",
-          "registration_url": "",
-          "registration_method": "填写信息收集表",
-          "fee": "未注明",
-          "organizer": "复旦大学高等教育研究所",
-          "audience": "关注论坛的学友（可线下参会旁听）",
-          "departments": [],
-          "campus": "",
-          "summary": "第六届复旦大学教育研究国际博士生论坛即将召开，欢迎学友填写信息收集表线下参会旁听。",
-          "sources": [
-            "复旦大学高等教育研究所"
-          ],
-          "confidence": 0.75,
-          "is_new": false,
-          "created_at": "2026-12-17T21:44:31+08:00",
-          "review_status": "needs_review",
-          "review_reason": "确认为可报名旁听的论坛活动，但原文未给出时间、地点及报名链接，需人工复核。",
-          "tags": {
-            "kinds": [
-              "学院"
             ],
             "categories": [
               "会议"
